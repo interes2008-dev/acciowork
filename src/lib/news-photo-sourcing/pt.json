@@ -1,0 +1,80 @@
+{
+  "title": "Como encontrar produtos por foto na China e comparar fornecedores com Accio",
+  "lede": "Uma foto é um ponto de partida, não uma prova de correspondência. Encontre ofertas e confira especificações, condições e custo total antes de pagar.",
+  "introTitle": "Busca por imagem no Accio: novidades",
+  "intro": "O Accio Work 0.40.0 de 25 de novembro de 2026 documenta o envio de imagens para buscar produtos iguais ou semelhantes. O perfil de compras lembra seu negócio, mercado e requisitos. Aparência semelhante não comprova a mesma fábrica ou qualidade.",
+  "stepsTitle": "Quatro passos da foto à seleção",
+  "steps": [
+    {
+      "title": "Prepare a imagem",
+      "body": "Mostre um produto e informe medidas, material, uso e características obrigatórias. Não copie marcas protegidas."
+    },
+    {
+      "title": "Configure o perfil de compras",
+      "body": "Indique país de destino, orçamento, quantidade e requisitos de conformidade. Diga se aceita alternativas."
+    },
+    {
+      "title": "Envie e peça uma comparação",
+      "body": "Solicite ofertas com links das fontes. Pergunte ao fornecedor os dados ausentes, em vez de permitir suposições."
+    },
+    {
+      "title": "Verifique antes de comprar",
+      "body": "Confira a empresa, peça amostra e especificações por escrito e confirme pagamento, produção e entrega."
+    }
+  ],
+  "compareTitle": "Compare fornecedores nas mesmas condições",
+  "columns": [
+    "Critério",
+    "O que solicitar"
+  ],
+  "rows": [
+    [
+      "Correspondência",
+      "Medidas, material, modelo e diferenças da foto"
+    ],
+    [
+      "Preço e MOQ",
+      "Moeda, faixas de preço e mínimo por variante"
+    ],
+    [
+      "Amostra e prazos",
+      "Custo da amostra, produção e validade da oferta"
+    ],
+    [
+      "Evidências do fornecedor",
+      "Dados da empresa, documentos e fontes"
+    ],
+    [
+      "Custo total",
+      "Mercadoria, frete, tarifas, impostos e condições de entrega"
+    ]
+  ],
+  "promptTitle": "Prompt para sua foto de produto",
+  "prompt": "Encontre produtos iguais ou semelhantes na China com base na foto anexa. Pergunte primeiro destino, quantidade, orçamento e especificações obrigatórias. Compare fornecedores em tabela: fonte, características iguais, diferenças, preço, MOQ, amostra, prazo e evidências de verificação. Marque dados ausentes como desconhecidos. Separe ofertas confirmadas de estimativas. Não compre, pague nem contate fornecedores sem minha aprovação.",
+  "safetyTitle": "O que verificar antes do pagamento",
+  "safety": "Semelhança visual não verifica uma fábrica. Compare a mesma especificação, quantidade, moeda e condições de entrega. Peça provas de conformidade para o mercado de destino e confira documentos críticos independentemente. Estimativas de frete e tarifas não são ofertas finais. Fontes, cotas e ações pagas dependem da conta.",
+  "ctaTitle": "Experimente a busca por foto no Accio",
+  "ctaText": "Anexe uma foto e comece comparando ofertas, não comprando.",
+  "cta": "Abrir Accio",
+  "moreTitle": "Mais guias de compras",
+  "sourceLabel": "Notas oficiais · 25 de novembro de 2026",
+  "imageAlt": "Verificação de fornecedores no Accio — ilustração existente do site",
+  "badge": "Guia prático",
+  "seoTitle": "Como encontrar produtos por foto na China e comparar fornecedores com Accio",
+  "description": "Uma foto é um ponto de partida, não uma prova de correspondência. Encontre ofertas e confira especificações, condições e custo total antes de pagar.",
+  "keywords": [
+    "Como encontrar produtos por foto na China e comparar fornecedores com Accio",
+    "Accio",
+    "1688"
+  ],
+  "faq": [
+    {
+      "q": "Uma foto identifica a fábrica original?",
+      "a": "Não de forma confiável sozinha. Resultados semelhantes exigem verificação da empresa, amostras e especificações."
+    },
+    {
+      "q": "E se preço ou MOQ não estiverem disponíveis?",
+      "a": "Marque como desconhecido e peça uma oferta por escrito. Uma estimativa não é compromisso do fornecedor."
+    }
+  ]
+}

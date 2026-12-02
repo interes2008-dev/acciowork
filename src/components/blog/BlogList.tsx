@@ -7,6 +7,7 @@ import { EUROPE_PACK_PATH, europePackNews } from "@/lib/news-europe-pack";
 import { WEBINARS_PATH, webinarsEvent } from "@/lib/events-webinars";
 import { CNY_PATH, cnyNews } from "@/lib/news-cny-2027";
 import { SELL_PATH, sellNews } from "@/lib/news-sell-2027";
+import { PHOTO_PATH, photoNews } from "@/lib/news-photo-sourcing";
 import { ZH_SELLER_ARTICLES, ZH_SELLER_SERIES, zhSellerPath } from "@/lib/news-zh-sellers";
 
 const COPY: Record<
@@ -128,6 +129,11 @@ export function BlogList({
         const arrow = lang === "ar" ? "←" : "→";
         return (
           <div className="mb-12 grid gap-4 md:grid-cols-2">
+            <a href={localizedPath(PHOTO_PATH, lang)} className="flex flex-col gap-2 rounded-lg border border-primary/30 bg-primary/5 p-6 transition hover:border-primary md:p-8">
+              <span className="text-xs font-semibold text-primary">{photoNews(lang).badge}</span>
+              <span className="text-2xl font-bold text-foreground">{photoNews(lang).title}</span>
+              <span className="text-foreground/70">{copy.read} {arrow}</span>
+            </a>
             {lang === "zh" && (
               <div className="flex flex-col gap-4 rounded-[32px] border border-primary/30 bg-primary/5 p-6 md:col-span-2 md:p-8">
                 <span className="text-xs font-semibold uppercase tracking-wider text-primary">{ZH_SELLER_SERIES.badge}</span>

@@ -1,0 +1,80 @@
+{
+  "title": "How to find products by photo in China and compare suppliers with Accio",
+  "lede": "A photo is a starting point, not proof of a match. Turn a product image into a supplier shortlist, then check specifications, order terms and total cost before paying.",
+  "introTitle": "Image search in Accio: what is new",
+  "intro": "Accio Work 0.40.0 (25 November 2026) documents image uploads to find identical or similar products. Its Sourcing Profile remembers your business model, market and requirements. Similar appearance does not establish the same manufacturer or quality.",
+  "stepsTitle": "Four steps from photo to shortlist",
+  "steps": [
+    {
+      "title": "Prepare a clear image",
+      "body": "Crop to one product. Add dimensions, material, intended use and features that must match; avoid copying protected branding."
+    },
+    {
+      "title": "Set your sourcing profile",
+      "body": "Specify the destination country, budget, quantity and compliance requirements. State whether alternatives are acceptable."
+    },
+    {
+      "title": "Upload and request comparison",
+      "body": "Ask the Sourcing Expert for candidate offers with source links. Request missing details from suppliers instead of letting the agent guess."
+    },
+    {
+      "title": "Verify before ordering",
+      "body": "Check the supplier, obtain a sample and written specifications, then confirm payment, production and delivery terms."
+    }
+  ],
+  "compareTitle": "Compare suppliers on equal terms",
+  "columns": [
+    "Criterion",
+    "What to request"
+  ],
+  "rows": [
+    [
+      "Product match",
+      "Dimensions, material, model and differences from the photo"
+    ],
+    [
+      "Price and MOQ",
+      "Currency, price tiers and minimum order per variant"
+    ],
+    [
+      "Samples and lead time",
+      "Sample cost, production time and quote validity"
+    ],
+    [
+      "Supplier evidence",
+      "Company details, supporting documents and source links"
+    ],
+    [
+      "Total cost",
+      "Goods, freight, duties, tax and delivery terms"
+    ]
+  ],
+  "promptTitle": "Prompt to use with your image",
+  "prompt": "Find identical or similar products in China using the attached photo. First ask for my destination, quantity, budget and required specifications. Compare candidate suppliers in a table: source link, matching features, differences, price, MOQ, sample, lead time and verification evidence. Mark unavailable data as unknown. Separate confirmed quotes from estimates. Do not order, pay or contact suppliers without my approval.",
+  "safetyTitle": "Checks that protect your purchase",
+  "safety": "An image match is not a verified factory. Compare quotes for the same specification, quantity, currency and delivery terms. Request evidence for certificates and destination-market compliance; independently check critical documents. Estimates of duties and freight are not final quotes. Available sources, quotas and paid actions depend on your account.",
+  "ctaTitle": "Try photo sourcing with Accio",
+  "ctaText": "Open Accio, attach one product photo and start with a comparison request—not a purchase.",
+  "cta": "Open Accio",
+  "moreTitle": "Related sourcing guides",
+  "sourceLabel": "Official release notes · 25 November 2026",
+  "imageAlt": "Supplier verification in Accio — illustration from our existing site",
+  "badge": "Practical sourcing guide",
+  "seoTitle": "How to find products by photo in China and compare suppliers with Accio",
+  "description": "A photo is a starting point, not proof of a match. Turn a product image into a supplier shortlist, then check specifications, order terms and total cost before paying.",
+  "keywords": [
+    "How to find products by photo in China and compare suppliers with Accio",
+    "Accio",
+    "1688"
+  ],
+  "faq": [
+    {
+      "q": "Can a photo identify the original factory?",
+      "a": "Not reliably on its own. It finds visually similar candidates; company verification, samples and specifications are separate checks."
+    },
+    {
+      "q": "What if the agent cannot find a price or MOQ?",
+      "a": "Keep the field unknown and request a written quote. Do not treat an estimated figure as a supplier commitment."
+    }
+  ]
+}

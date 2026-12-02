@@ -54,6 +54,7 @@ import { Route as BlogChatgptVsAccioSourcingAgentsRouteImport } from './routes/b
 import { Route as BlogChinaImportRiskAuditLandedCostRouteImport } from './routes/blog.china-import-risk-audit-landed-cost'
 import { Route as BlogChinaSourcingRouteImport } from './routes/blog.china-sourcing'
 import { Route as BlogChineseNewYear2027OrderDeadlinesRouteImport } from './routes/blog.chinese-new-year-2027-order-deadlines'
+import { Route as BlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport } from './routes/blog.find-products-by-photo-china-compare-suppliers-accio'
 import { Route as BlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './routes/blog.how-to-find-verified-china-suppliers-ai'
 import { Route as BlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/blog.what-to-sell-2027-trending-products-europe'
 import { Route as CompareIndexRouteImport } from './routes/compare.index'
@@ -164,6 +165,7 @@ import { Route as ArBlogChatgptVsAccioSourcingAgentsRouteImport } from './routes
 import { Route as ArBlogChinaImportRiskAuditLandedCostRouteImport } from './routes/ar.blog.china-import-risk-audit-landed-cost'
 import { Route as ArBlogChinaSourcingRouteImport } from './routes/ar.blog.china-sourcing'
 import { Route as ArBlogChineseNewYear2027OrderDeadlinesRouteImport } from './routes/ar.blog.chinese-new-year-2027-order-deadlines'
+import { Route as ArBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport } from './routes/ar.blog.find-products-by-photo-china-compare-suppliers-accio'
 import { Route as ArBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './routes/ar.blog.how-to-find-verified-china-suppliers-ai'
 import { Route as ArBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/ar.blog.what-to-sell-2027-trending-products-europe'
 import { Route as ArCompareIndexRouteImport } from './routes/ar.compare.index'
@@ -185,6 +187,7 @@ import { Route as DeBlogChatgptVsAccioSourcingAgentsRouteImport } from './routes
 import { Route as DeBlogChinaImportRiskAuditLandedCostRouteImport } from './routes/de.blog.china-import-risk-audit-landed-cost'
 import { Route as DeBlogChinaSourcingRouteImport } from './routes/de.blog.china-sourcing'
 import { Route as DeBlogChineseNewYear2027OrderDeadlinesRouteImport } from './routes/de.blog.chinese-new-year-2027-order-deadlines'
+import { Route as DeBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport } from './routes/de.blog.find-products-by-photo-china-compare-suppliers-accio'
 import { Route as DeBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './routes/de.blog.how-to-find-verified-china-suppliers-ai'
 import { Route as DeBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/de.blog.what-to-sell-2027-trending-products-europe'
 import { Route as DeCompareIndexRouteImport } from './routes/de.compare.index'
@@ -206,6 +209,7 @@ import { Route as EsBlogChatgptVsAccioSourcingAgentsRouteImport } from './routes
 import { Route as EsBlogChinaImportRiskAuditLandedCostRouteImport } from './routes/es.blog.china-import-risk-audit-landed-cost'
 import { Route as EsBlogChinaSourcingRouteImport } from './routes/es.blog.china-sourcing'
 import { Route as EsBlogChineseNewYear2027OrderDeadlinesRouteImport } from './routes/es.blog.chinese-new-year-2027-order-deadlines'
+import { Route as EsBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport } from './routes/es.blog.find-products-by-photo-china-compare-suppliers-accio'
 import { Route as EsBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './routes/es.blog.how-to-find-verified-china-suppliers-ai'
 import { Route as EsBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/es.blog.what-to-sell-2027-trending-products-europe'
 import { Route as EsCompareIndexRouteImport } from './routes/es.compare.index'
@@ -227,6 +231,7 @@ import { Route as FrBlogChatgptVsAccioSourcingAgentsRouteImport } from './routes
 import { Route as FrBlogChinaImportRiskAuditLandedCostRouteImport } from './routes/fr.blog.china-import-risk-audit-landed-cost'
 import { Route as FrBlogChinaSourcingRouteImport } from './routes/fr.blog.china-sourcing'
 import { Route as FrBlogChineseNewYear2027OrderDeadlinesRouteImport } from './routes/fr.blog.chinese-new-year-2027-order-deadlines'
+import { Route as FrBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport } from './routes/fr.blog.find-products-by-photo-china-compare-suppliers-accio'
 import { Route as FrBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './routes/fr.blog.how-to-find-verified-china-suppliers-ai'
 import { Route as FrBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/fr.blog.what-to-sell-2027-trending-products-europe'
 import { Route as FrCompareIndexRouteImport } from './routes/fr.compare.index'
@@ -248,6 +253,7 @@ import { Route as HiBlogChatgptVsAccioSourcingAgentsRouteImport } from './routes
 import { Route as HiBlogChinaImportRiskAuditLandedCostRouteImport } from './routes/hi.blog.china-import-risk-audit-landed-cost'
 import { Route as HiBlogChinaSourcingRouteImport } from './routes/hi.blog.china-sourcing'
 import { Route as HiBlogChineseNewYear2027OrderDeadlinesRouteImport } from './routes/hi.blog.chinese-new-year-2027-order-deadlines'
+import { Route as HiBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport } from './routes/hi.blog.find-products-by-photo-china-compare-suppliers-accio'
 import { Route as HiBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './routes/hi.blog.how-to-find-verified-china-suppliers-ai'
 import { Route as HiBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/hi.blog.what-to-sell-2027-trending-products-europe'
 import { Route as HiCompareIndexRouteImport } from './routes/hi.compare.index'
@@ -269,6 +275,7 @@ import { Route as ItBlogChatgptVsAccioSourcingAgentsRouteImport } from './routes
 import { Route as ItBlogChinaImportRiskAuditLandedCostRouteImport } from './routes/it.blog.china-import-risk-audit-landed-cost'
 import { Route as ItBlogChinaSourcingRouteImport } from './routes/it.blog.china-sourcing'
 import { Route as ItBlogChineseNewYear2027OrderDeadlinesRouteImport } from './routes/it.blog.chinese-new-year-2027-order-deadlines'
+import { Route as ItBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport } from './routes/it.blog.find-products-by-photo-china-compare-suppliers-accio'
 import { Route as ItBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './routes/it.blog.how-to-find-verified-china-suppliers-ai'
 import { Route as ItBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/it.blog.what-to-sell-2027-trending-products-europe'
 import { Route as ItCompareIndexRouteImport } from './routes/it.compare.index'
@@ -290,6 +297,7 @@ import { Route as PtBlogChatgptVsAccioSourcingAgentsRouteImport } from './routes
 import { Route as PtBlogChinaImportRiskAuditLandedCostRouteImport } from './routes/pt.blog.china-import-risk-audit-landed-cost'
 import { Route as PtBlogChinaSourcingRouteImport } from './routes/pt.blog.china-sourcing'
 import { Route as PtBlogChineseNewYear2027OrderDeadlinesRouteImport } from './routes/pt.blog.chinese-new-year-2027-order-deadlines'
+import { Route as PtBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport } from './routes/pt.blog.find-products-by-photo-china-compare-suppliers-accio'
 import { Route as PtBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './routes/pt.blog.how-to-find-verified-china-suppliers-ai'
 import { Route as PtBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/pt.blog.what-to-sell-2027-trending-products-europe'
 import { Route as PtCompareIndexRouteImport } from './routes/pt.compare.index'
@@ -311,6 +319,7 @@ import { Route as RuBlogChatgptVsAccioSourcingAgentsRouteImport } from './routes
 import { Route as RuBlogChinaImportRiskAuditLandedCostRouteImport } from './routes/ru.blog.china-import-risk-audit-landed-cost'
 import { Route as RuBlogChinaSourcingRouteImport } from './routes/ru.blog.china-sourcing'
 import { Route as RuBlogChineseNewYear2027OrderDeadlinesRouteImport } from './routes/ru.blog.chinese-new-year-2027-order-deadlines'
+import { Route as RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport } from './routes/ru.blog.find-products-by-photo-china-compare-suppliers-accio'
 import { Route as RuBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './routes/ru.blog.how-to-find-verified-china-suppliers-ai'
 import { Route as RuBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/ru.blog.what-to-sell-2027-trending-products-europe'
 import { Route as RuCompareIndexRouteImport } from './routes/ru.compare.index'
@@ -335,6 +344,7 @@ import { Route as ZhBlogChatgptVsAccioSourcingAgentsRouteImport } from './routes
 import { Route as ZhBlogChinaImportRiskAuditLandedCostRouteImport } from './routes/zh.blog.china-import-risk-audit-landed-cost'
 import { Route as ZhBlogChinaSourcingRouteImport } from './routes/zh.blog.china-sourcing'
 import { Route as ZhBlogChineseNewYear2027OrderDeadlinesRouteImport } from './routes/zh.blog.chinese-new-year-2027-order-deadlines'
+import { Route as ZhBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport } from './routes/zh.blog.find-products-by-photo-china-compare-suppliers-accio'
 import { Route as ZhBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './routes/zh.blog.how-to-find-verified-china-suppliers-ai'
 import { Route as ZhBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/zh.blog.what-to-sell-2027-trending-products-europe'
 import { Route as ZhCompareIndexRouteImport } from './routes/zh.compare.index'
@@ -580,6 +590,12 @@ const BlogChineseNewYear2027OrderDeadlinesRoute =
   BlogChineseNewYear2027OrderDeadlinesRouteImport.update({
     id: '/blog/chinese-new-year-2027-order-deadlines',
     path: '/blog/chinese-new-year-2027-order-deadlines',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BlogFindProductsByPhotoChinaCompareSuppliersAccioRoute =
+  BlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport.update({
+    id: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    path: '/blog/find-products-by-photo-china-compare-suppliers-accio',
     getParentRoute: () => rootRouteImport,
   } as any)
 const BlogHowToFindVerifiedChinaSuppliersAiRoute =
@@ -1142,6 +1158,12 @@ const ArBlogChineseNewYear2027OrderDeadlinesRoute =
     path: '/blog/chinese-new-year-2027-order-deadlines',
     getParentRoute: () => ArRoute,
   } as any)
+const ArBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute =
+  ArBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport.update({
+    id: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    path: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    getParentRoute: () => ArRoute,
+  } as any)
 const ArBlogHowToFindVerifiedChinaSuppliersAiRoute =
   ArBlogHowToFindVerifiedChinaSuppliersAiRouteImport.update({
     id: '/blog/how-to-find-verified-china-suppliers-ai',
@@ -1256,6 +1278,12 @@ const DeBlogChineseNewYear2027OrderDeadlinesRoute =
   DeBlogChineseNewYear2027OrderDeadlinesRouteImport.update({
     id: '/blog/chinese-new-year-2027-order-deadlines',
     path: '/blog/chinese-new-year-2027-order-deadlines',
+    getParentRoute: () => DeRoute,
+  } as any)
+const DeBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute =
+  DeBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport.update({
+    id: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    path: '/blog/find-products-by-photo-china-compare-suppliers-accio',
     getParentRoute: () => DeRoute,
   } as any)
 const DeBlogHowToFindVerifiedChinaSuppliersAiRoute =
@@ -1374,6 +1402,12 @@ const EsBlogChineseNewYear2027OrderDeadlinesRoute =
     path: '/blog/chinese-new-year-2027-order-deadlines',
     getParentRoute: () => EsRoute,
   } as any)
+const EsBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute =
+  EsBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport.update({
+    id: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    path: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    getParentRoute: () => EsRoute,
+  } as any)
 const EsBlogHowToFindVerifiedChinaSuppliersAiRoute =
   EsBlogHowToFindVerifiedChinaSuppliersAiRouteImport.update({
     id: '/blog/how-to-find-verified-china-suppliers-ai',
@@ -1488,6 +1522,12 @@ const FrBlogChineseNewYear2027OrderDeadlinesRoute =
   FrBlogChineseNewYear2027OrderDeadlinesRouteImport.update({
     id: '/blog/chinese-new-year-2027-order-deadlines',
     path: '/blog/chinese-new-year-2027-order-deadlines',
+    getParentRoute: () => FrRoute,
+  } as any)
+const FrBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute =
+  FrBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport.update({
+    id: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    path: '/blog/find-products-by-photo-china-compare-suppliers-accio',
     getParentRoute: () => FrRoute,
   } as any)
 const FrBlogHowToFindVerifiedChinaSuppliersAiRoute =
@@ -1606,6 +1646,12 @@ const HiBlogChineseNewYear2027OrderDeadlinesRoute =
     path: '/blog/chinese-new-year-2027-order-deadlines',
     getParentRoute: () => HiRoute,
   } as any)
+const HiBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute =
+  HiBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport.update({
+    id: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    path: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    getParentRoute: () => HiRoute,
+  } as any)
 const HiBlogHowToFindVerifiedChinaSuppliersAiRoute =
   HiBlogHowToFindVerifiedChinaSuppliersAiRouteImport.update({
     id: '/blog/how-to-find-verified-china-suppliers-ai',
@@ -1720,6 +1766,12 @@ const ItBlogChineseNewYear2027OrderDeadlinesRoute =
   ItBlogChineseNewYear2027OrderDeadlinesRouteImport.update({
     id: '/blog/chinese-new-year-2027-order-deadlines',
     path: '/blog/chinese-new-year-2027-order-deadlines',
+    getParentRoute: () => ItRoute,
+  } as any)
+const ItBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute =
+  ItBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport.update({
+    id: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    path: '/blog/find-products-by-photo-china-compare-suppliers-accio',
     getParentRoute: () => ItRoute,
   } as any)
 const ItBlogHowToFindVerifiedChinaSuppliersAiRoute =
@@ -1838,6 +1890,12 @@ const PtBlogChineseNewYear2027OrderDeadlinesRoute =
     path: '/blog/chinese-new-year-2027-order-deadlines',
     getParentRoute: () => PtRoute,
   } as any)
+const PtBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute =
+  PtBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport.update({
+    id: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    path: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    getParentRoute: () => PtRoute,
+  } as any)
 const PtBlogHowToFindVerifiedChinaSuppliersAiRoute =
   PtBlogHowToFindVerifiedChinaSuppliersAiRouteImport.update({
     id: '/blog/how-to-find-verified-china-suppliers-ai',
@@ -1952,6 +2010,12 @@ const RuBlogChineseNewYear2027OrderDeadlinesRoute =
   RuBlogChineseNewYear2027OrderDeadlinesRouteImport.update({
     id: '/blog/chinese-new-year-2027-order-deadlines',
     path: '/blog/chinese-new-year-2027-order-deadlines',
+    getParentRoute: () => RuRoute,
+  } as any)
+const RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute =
+  RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport.update({
+    id: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    path: '/blog/find-products-by-photo-china-compare-suppliers-accio',
     getParentRoute: () => RuRoute,
   } as any)
 const RuBlogHowToFindVerifiedChinaSuppliersAiRoute =
@@ -2088,6 +2152,12 @@ const ZhBlogChineseNewYear2027OrderDeadlinesRoute =
     path: '/blog/chinese-new-year-2027-order-deadlines',
     getParentRoute: () => ZhRoute,
   } as any)
+const ZhBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute =
+  ZhBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport.update({
+    id: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    path: '/blog/find-products-by-photo-china-compare-suppliers-accio',
+    getParentRoute: () => ZhRoute,
+  } as any)
 const ZhBlogHowToFindVerifiedChinaSuppliersAiRoute =
   ZhBlogHowToFindVerifiedChinaSuppliersAiRouteImport.update({
     id: '/blog/how-to-find-verified-china-suppliers-ai',
@@ -2202,6 +2272,7 @@ export interface FileRoutesByFullPath {
   '/blog/china-import-risk-audit-landed-cost': typeof BlogChinaImportRiskAuditLandedCostRoute
   '/blog/china-sourcing': typeof BlogChinaSourcingRoute
   '/blog/chinese-new-year-2027-order-deadlines': typeof BlogChineseNewYear2027OrderDeadlinesRoute
+  '/blog/find-products-by-photo-china-compare-suppliers-accio': typeof BlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/blog/how-to-find-verified-china-suppliers-ai': typeof BlogHowToFindVerifiedChinaSuppliersAiRoute
   '/blog/what-to-sell-2027-trending-products-europe': typeof BlogWhatToSell2027TrendingProductsEuropeRoute
   '/compare/$competitor': typeof CompareCompetitorRoute
@@ -2313,6 +2384,7 @@ export interface FileRoutesByFullPath {
   '/ar/blog/china-import-risk-audit-landed-cost': typeof ArBlogChinaImportRiskAuditLandedCostRoute
   '/ar/blog/china-sourcing': typeof ArBlogChinaSourcingRoute
   '/ar/blog/chinese-new-year-2027-order-deadlines': typeof ArBlogChineseNewYear2027OrderDeadlinesRoute
+  '/ar/blog/find-products-by-photo-china-compare-suppliers-accio': typeof ArBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/ar/blog/how-to-find-verified-china-suppliers-ai': typeof ArBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ar/blog/what-to-sell-2027-trending-products-europe': typeof ArBlogWhatToSell2027TrendingProductsEuropeRoute
   '/ar/compare/$competitor': typeof ArCompareCompetitorRoute
@@ -2330,6 +2402,7 @@ export interface FileRoutesByFullPath {
   '/de/blog/china-import-risk-audit-landed-cost': typeof DeBlogChinaImportRiskAuditLandedCostRoute
   '/de/blog/china-sourcing': typeof DeBlogChinaSourcingRoute
   '/de/blog/chinese-new-year-2027-order-deadlines': typeof DeBlogChineseNewYear2027OrderDeadlinesRoute
+  '/de/blog/find-products-by-photo-china-compare-suppliers-accio': typeof DeBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/de/blog/how-to-find-verified-china-suppliers-ai': typeof DeBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/de/blog/what-to-sell-2027-trending-products-europe': typeof DeBlogWhatToSell2027TrendingProductsEuropeRoute
   '/de/compare/$competitor': typeof DeCompareCompetitorRoute
@@ -2347,6 +2420,7 @@ export interface FileRoutesByFullPath {
   '/es/blog/china-import-risk-audit-landed-cost': typeof EsBlogChinaImportRiskAuditLandedCostRoute
   '/es/blog/china-sourcing': typeof EsBlogChinaSourcingRoute
   '/es/blog/chinese-new-year-2027-order-deadlines': typeof EsBlogChineseNewYear2027OrderDeadlinesRoute
+  '/es/blog/find-products-by-photo-china-compare-suppliers-accio': typeof EsBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/es/blog/how-to-find-verified-china-suppliers-ai': typeof EsBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/es/blog/what-to-sell-2027-trending-products-europe': typeof EsBlogWhatToSell2027TrendingProductsEuropeRoute
   '/es/compare/$competitor': typeof EsCompareCompetitorRoute
@@ -2364,6 +2438,7 @@ export interface FileRoutesByFullPath {
   '/fr/blog/china-import-risk-audit-landed-cost': typeof FrBlogChinaImportRiskAuditLandedCostRoute
   '/fr/blog/china-sourcing': typeof FrBlogChinaSourcingRoute
   '/fr/blog/chinese-new-year-2027-order-deadlines': typeof FrBlogChineseNewYear2027OrderDeadlinesRoute
+  '/fr/blog/find-products-by-photo-china-compare-suppliers-accio': typeof FrBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/fr/blog/how-to-find-verified-china-suppliers-ai': typeof FrBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/fr/blog/what-to-sell-2027-trending-products-europe': typeof FrBlogWhatToSell2027TrendingProductsEuropeRoute
   '/fr/compare/$competitor': typeof FrCompareCompetitorRoute
@@ -2381,6 +2456,7 @@ export interface FileRoutesByFullPath {
   '/hi/blog/china-import-risk-audit-landed-cost': typeof HiBlogChinaImportRiskAuditLandedCostRoute
   '/hi/blog/china-sourcing': typeof HiBlogChinaSourcingRoute
   '/hi/blog/chinese-new-year-2027-order-deadlines': typeof HiBlogChineseNewYear2027OrderDeadlinesRoute
+  '/hi/blog/find-products-by-photo-china-compare-suppliers-accio': typeof HiBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/hi/blog/how-to-find-verified-china-suppliers-ai': typeof HiBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/hi/blog/what-to-sell-2027-trending-products-europe': typeof HiBlogWhatToSell2027TrendingProductsEuropeRoute
   '/hi/compare/$competitor': typeof HiCompareCompetitorRoute
@@ -2398,6 +2474,7 @@ export interface FileRoutesByFullPath {
   '/it/blog/china-import-risk-audit-landed-cost': typeof ItBlogChinaImportRiskAuditLandedCostRoute
   '/it/blog/china-sourcing': typeof ItBlogChinaSourcingRoute
   '/it/blog/chinese-new-year-2027-order-deadlines': typeof ItBlogChineseNewYear2027OrderDeadlinesRoute
+  '/it/blog/find-products-by-photo-china-compare-suppliers-accio': typeof ItBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/it/blog/how-to-find-verified-china-suppliers-ai': typeof ItBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/it/blog/what-to-sell-2027-trending-products-europe': typeof ItBlogWhatToSell2027TrendingProductsEuropeRoute
   '/it/compare/$competitor': typeof ItCompareCompetitorRoute
@@ -2415,6 +2492,7 @@ export interface FileRoutesByFullPath {
   '/pt/blog/china-import-risk-audit-landed-cost': typeof PtBlogChinaImportRiskAuditLandedCostRoute
   '/pt/blog/china-sourcing': typeof PtBlogChinaSourcingRoute
   '/pt/blog/chinese-new-year-2027-order-deadlines': typeof PtBlogChineseNewYear2027OrderDeadlinesRoute
+  '/pt/blog/find-products-by-photo-china-compare-suppliers-accio': typeof PtBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/pt/blog/how-to-find-verified-china-suppliers-ai': typeof PtBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/pt/blog/what-to-sell-2027-trending-products-europe': typeof PtBlogWhatToSell2027TrendingProductsEuropeRoute
   '/pt/compare/$competitor': typeof PtCompareCompetitorRoute
@@ -2432,6 +2510,7 @@ export interface FileRoutesByFullPath {
   '/ru/blog/china-import-risk-audit-landed-cost': typeof RuBlogChinaImportRiskAuditLandedCostRoute
   '/ru/blog/china-sourcing': typeof RuBlogChinaSourcingRoute
   '/ru/blog/chinese-new-year-2027-order-deadlines': typeof RuBlogChineseNewYear2027OrderDeadlinesRoute
+  '/ru/blog/find-products-by-photo-china-compare-suppliers-accio': typeof RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/ru/blog/how-to-find-verified-china-suppliers-ai': typeof RuBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ru/blog/what-to-sell-2027-trending-products-europe': typeof RuBlogWhatToSell2027TrendingProductsEuropeRoute
   '/ru/compare/$competitor': typeof RuCompareCompetitorRoute
@@ -2452,6 +2531,7 @@ export interface FileRoutesByFullPath {
   '/zh/blog/china-import-risk-audit-landed-cost': typeof ZhBlogChinaImportRiskAuditLandedCostRoute
   '/zh/blog/china-sourcing': typeof ZhBlogChinaSourcingRoute
   '/zh/blog/chinese-new-year-2027-order-deadlines': typeof ZhBlogChineseNewYear2027OrderDeadlinesRoute
+  '/zh/blog/find-products-by-photo-china-compare-suppliers-accio': typeof ZhBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/zh/blog/how-to-find-verified-china-suppliers-ai': typeof ZhBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/zh/blog/what-to-sell-2027-trending-products-europe': typeof ZhBlogWhatToSell2027TrendingProductsEuropeRoute
   '/zh/compare/$competitor': typeof ZhCompareCompetitorRoute
@@ -2534,6 +2614,7 @@ export interface FileRoutesByTo {
   '/blog/china-import-risk-audit-landed-cost': typeof BlogChinaImportRiskAuditLandedCostRoute
   '/blog/china-sourcing': typeof BlogChinaSourcingRoute
   '/blog/chinese-new-year-2027-order-deadlines': typeof BlogChineseNewYear2027OrderDeadlinesRoute
+  '/blog/find-products-by-photo-china-compare-suppliers-accio': typeof BlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/blog/how-to-find-verified-china-suppliers-ai': typeof BlogHowToFindVerifiedChinaSuppliersAiRoute
   '/blog/what-to-sell-2027-trending-products-europe': typeof BlogWhatToSell2027TrendingProductsEuropeRoute
   '/compare/$competitor': typeof CompareCompetitorRoute
@@ -2645,6 +2726,7 @@ export interface FileRoutesByTo {
   '/ar/blog/china-import-risk-audit-landed-cost': typeof ArBlogChinaImportRiskAuditLandedCostRoute
   '/ar/blog/china-sourcing': typeof ArBlogChinaSourcingRoute
   '/ar/blog/chinese-new-year-2027-order-deadlines': typeof ArBlogChineseNewYear2027OrderDeadlinesRoute
+  '/ar/blog/find-products-by-photo-china-compare-suppliers-accio': typeof ArBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/ar/blog/how-to-find-verified-china-suppliers-ai': typeof ArBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ar/blog/what-to-sell-2027-trending-products-europe': typeof ArBlogWhatToSell2027TrendingProductsEuropeRoute
   '/ar/compare/$competitor': typeof ArCompareCompetitorRoute
@@ -2662,6 +2744,7 @@ export interface FileRoutesByTo {
   '/de/blog/china-import-risk-audit-landed-cost': typeof DeBlogChinaImportRiskAuditLandedCostRoute
   '/de/blog/china-sourcing': typeof DeBlogChinaSourcingRoute
   '/de/blog/chinese-new-year-2027-order-deadlines': typeof DeBlogChineseNewYear2027OrderDeadlinesRoute
+  '/de/blog/find-products-by-photo-china-compare-suppliers-accio': typeof DeBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/de/blog/how-to-find-verified-china-suppliers-ai': typeof DeBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/de/blog/what-to-sell-2027-trending-products-europe': typeof DeBlogWhatToSell2027TrendingProductsEuropeRoute
   '/de/compare/$competitor': typeof DeCompareCompetitorRoute
@@ -2679,6 +2762,7 @@ export interface FileRoutesByTo {
   '/es/blog/china-import-risk-audit-landed-cost': typeof EsBlogChinaImportRiskAuditLandedCostRoute
   '/es/blog/china-sourcing': typeof EsBlogChinaSourcingRoute
   '/es/blog/chinese-new-year-2027-order-deadlines': typeof EsBlogChineseNewYear2027OrderDeadlinesRoute
+  '/es/blog/find-products-by-photo-china-compare-suppliers-accio': typeof EsBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/es/blog/how-to-find-verified-china-suppliers-ai': typeof EsBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/es/blog/what-to-sell-2027-trending-products-europe': typeof EsBlogWhatToSell2027TrendingProductsEuropeRoute
   '/es/compare/$competitor': typeof EsCompareCompetitorRoute
@@ -2696,6 +2780,7 @@ export interface FileRoutesByTo {
   '/fr/blog/china-import-risk-audit-landed-cost': typeof FrBlogChinaImportRiskAuditLandedCostRoute
   '/fr/blog/china-sourcing': typeof FrBlogChinaSourcingRoute
   '/fr/blog/chinese-new-year-2027-order-deadlines': typeof FrBlogChineseNewYear2027OrderDeadlinesRoute
+  '/fr/blog/find-products-by-photo-china-compare-suppliers-accio': typeof FrBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/fr/blog/how-to-find-verified-china-suppliers-ai': typeof FrBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/fr/blog/what-to-sell-2027-trending-products-europe': typeof FrBlogWhatToSell2027TrendingProductsEuropeRoute
   '/fr/compare/$competitor': typeof FrCompareCompetitorRoute
@@ -2713,6 +2798,7 @@ export interface FileRoutesByTo {
   '/hi/blog/china-import-risk-audit-landed-cost': typeof HiBlogChinaImportRiskAuditLandedCostRoute
   '/hi/blog/china-sourcing': typeof HiBlogChinaSourcingRoute
   '/hi/blog/chinese-new-year-2027-order-deadlines': typeof HiBlogChineseNewYear2027OrderDeadlinesRoute
+  '/hi/blog/find-products-by-photo-china-compare-suppliers-accio': typeof HiBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/hi/blog/how-to-find-verified-china-suppliers-ai': typeof HiBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/hi/blog/what-to-sell-2027-trending-products-europe': typeof HiBlogWhatToSell2027TrendingProductsEuropeRoute
   '/hi/compare/$competitor': typeof HiCompareCompetitorRoute
@@ -2730,6 +2816,7 @@ export interface FileRoutesByTo {
   '/it/blog/china-import-risk-audit-landed-cost': typeof ItBlogChinaImportRiskAuditLandedCostRoute
   '/it/blog/china-sourcing': typeof ItBlogChinaSourcingRoute
   '/it/blog/chinese-new-year-2027-order-deadlines': typeof ItBlogChineseNewYear2027OrderDeadlinesRoute
+  '/it/blog/find-products-by-photo-china-compare-suppliers-accio': typeof ItBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/it/blog/how-to-find-verified-china-suppliers-ai': typeof ItBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/it/blog/what-to-sell-2027-trending-products-europe': typeof ItBlogWhatToSell2027TrendingProductsEuropeRoute
   '/it/compare/$competitor': typeof ItCompareCompetitorRoute
@@ -2747,6 +2834,7 @@ export interface FileRoutesByTo {
   '/pt/blog/china-import-risk-audit-landed-cost': typeof PtBlogChinaImportRiskAuditLandedCostRoute
   '/pt/blog/china-sourcing': typeof PtBlogChinaSourcingRoute
   '/pt/blog/chinese-new-year-2027-order-deadlines': typeof PtBlogChineseNewYear2027OrderDeadlinesRoute
+  '/pt/blog/find-products-by-photo-china-compare-suppliers-accio': typeof PtBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/pt/blog/how-to-find-verified-china-suppliers-ai': typeof PtBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/pt/blog/what-to-sell-2027-trending-products-europe': typeof PtBlogWhatToSell2027TrendingProductsEuropeRoute
   '/pt/compare/$competitor': typeof PtCompareCompetitorRoute
@@ -2764,6 +2852,7 @@ export interface FileRoutesByTo {
   '/ru/blog/china-import-risk-audit-landed-cost': typeof RuBlogChinaImportRiskAuditLandedCostRoute
   '/ru/blog/china-sourcing': typeof RuBlogChinaSourcingRoute
   '/ru/blog/chinese-new-year-2027-order-deadlines': typeof RuBlogChineseNewYear2027OrderDeadlinesRoute
+  '/ru/blog/find-products-by-photo-china-compare-suppliers-accio': typeof RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/ru/blog/how-to-find-verified-china-suppliers-ai': typeof RuBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ru/blog/what-to-sell-2027-trending-products-europe': typeof RuBlogWhatToSell2027TrendingProductsEuropeRoute
   '/ru/compare/$competitor': typeof RuCompareCompetitorRoute
@@ -2784,6 +2873,7 @@ export interface FileRoutesByTo {
   '/zh/blog/china-import-risk-audit-landed-cost': typeof ZhBlogChinaImportRiskAuditLandedCostRoute
   '/zh/blog/china-sourcing': typeof ZhBlogChinaSourcingRoute
   '/zh/blog/chinese-new-year-2027-order-deadlines': typeof ZhBlogChineseNewYear2027OrderDeadlinesRoute
+  '/zh/blog/find-products-by-photo-china-compare-suppliers-accio': typeof ZhBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/zh/blog/how-to-find-verified-china-suppliers-ai': typeof ZhBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/zh/blog/what-to-sell-2027-trending-products-europe': typeof ZhBlogWhatToSell2027TrendingProductsEuropeRoute
   '/zh/compare/$competitor': typeof ZhCompareCompetitorRoute
@@ -2876,6 +2966,7 @@ export interface FileRoutesById {
   '/blog/china-import-risk-audit-landed-cost': typeof BlogChinaImportRiskAuditLandedCostRoute
   '/blog/china-sourcing': typeof BlogChinaSourcingRoute
   '/blog/chinese-new-year-2027-order-deadlines': typeof BlogChineseNewYear2027OrderDeadlinesRoute
+  '/blog/find-products-by-photo-china-compare-suppliers-accio': typeof BlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/blog/how-to-find-verified-china-suppliers-ai': typeof BlogHowToFindVerifiedChinaSuppliersAiRoute
   '/blog/what-to-sell-2027-trending-products-europe': typeof BlogWhatToSell2027TrendingProductsEuropeRoute
   '/compare/$competitor': typeof CompareCompetitorRoute
@@ -2987,6 +3078,7 @@ export interface FileRoutesById {
   '/ar/blog/china-import-risk-audit-landed-cost': typeof ArBlogChinaImportRiskAuditLandedCostRoute
   '/ar/blog/china-sourcing': typeof ArBlogChinaSourcingRoute
   '/ar/blog/chinese-new-year-2027-order-deadlines': typeof ArBlogChineseNewYear2027OrderDeadlinesRoute
+  '/ar/blog/find-products-by-photo-china-compare-suppliers-accio': typeof ArBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/ar/blog/how-to-find-verified-china-suppliers-ai': typeof ArBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ar/blog/what-to-sell-2027-trending-products-europe': typeof ArBlogWhatToSell2027TrendingProductsEuropeRoute
   '/ar/compare/$competitor': typeof ArCompareCompetitorRoute
@@ -3004,6 +3096,7 @@ export interface FileRoutesById {
   '/de/blog/china-import-risk-audit-landed-cost': typeof DeBlogChinaImportRiskAuditLandedCostRoute
   '/de/blog/china-sourcing': typeof DeBlogChinaSourcingRoute
   '/de/blog/chinese-new-year-2027-order-deadlines': typeof DeBlogChineseNewYear2027OrderDeadlinesRoute
+  '/de/blog/find-products-by-photo-china-compare-suppliers-accio': typeof DeBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/de/blog/how-to-find-verified-china-suppliers-ai': typeof DeBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/de/blog/what-to-sell-2027-trending-products-europe': typeof DeBlogWhatToSell2027TrendingProductsEuropeRoute
   '/de/compare/$competitor': typeof DeCompareCompetitorRoute
@@ -3021,6 +3114,7 @@ export interface FileRoutesById {
   '/es/blog/china-import-risk-audit-landed-cost': typeof EsBlogChinaImportRiskAuditLandedCostRoute
   '/es/blog/china-sourcing': typeof EsBlogChinaSourcingRoute
   '/es/blog/chinese-new-year-2027-order-deadlines': typeof EsBlogChineseNewYear2027OrderDeadlinesRoute
+  '/es/blog/find-products-by-photo-china-compare-suppliers-accio': typeof EsBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/es/blog/how-to-find-verified-china-suppliers-ai': typeof EsBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/es/blog/what-to-sell-2027-trending-products-europe': typeof EsBlogWhatToSell2027TrendingProductsEuropeRoute
   '/es/compare/$competitor': typeof EsCompareCompetitorRoute
@@ -3038,6 +3132,7 @@ export interface FileRoutesById {
   '/fr/blog/china-import-risk-audit-landed-cost': typeof FrBlogChinaImportRiskAuditLandedCostRoute
   '/fr/blog/china-sourcing': typeof FrBlogChinaSourcingRoute
   '/fr/blog/chinese-new-year-2027-order-deadlines': typeof FrBlogChineseNewYear2027OrderDeadlinesRoute
+  '/fr/blog/find-products-by-photo-china-compare-suppliers-accio': typeof FrBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/fr/blog/how-to-find-verified-china-suppliers-ai': typeof FrBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/fr/blog/what-to-sell-2027-trending-products-europe': typeof FrBlogWhatToSell2027TrendingProductsEuropeRoute
   '/fr/compare/$competitor': typeof FrCompareCompetitorRoute
@@ -3055,6 +3150,7 @@ export interface FileRoutesById {
   '/hi/blog/china-import-risk-audit-landed-cost': typeof HiBlogChinaImportRiskAuditLandedCostRoute
   '/hi/blog/china-sourcing': typeof HiBlogChinaSourcingRoute
   '/hi/blog/chinese-new-year-2027-order-deadlines': typeof HiBlogChineseNewYear2027OrderDeadlinesRoute
+  '/hi/blog/find-products-by-photo-china-compare-suppliers-accio': typeof HiBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/hi/blog/how-to-find-verified-china-suppliers-ai': typeof HiBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/hi/blog/what-to-sell-2027-trending-products-europe': typeof HiBlogWhatToSell2027TrendingProductsEuropeRoute
   '/hi/compare/$competitor': typeof HiCompareCompetitorRoute
@@ -3072,6 +3168,7 @@ export interface FileRoutesById {
   '/it/blog/china-import-risk-audit-landed-cost': typeof ItBlogChinaImportRiskAuditLandedCostRoute
   '/it/blog/china-sourcing': typeof ItBlogChinaSourcingRoute
   '/it/blog/chinese-new-year-2027-order-deadlines': typeof ItBlogChineseNewYear2027OrderDeadlinesRoute
+  '/it/blog/find-products-by-photo-china-compare-suppliers-accio': typeof ItBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/it/blog/how-to-find-verified-china-suppliers-ai': typeof ItBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/it/blog/what-to-sell-2027-trending-products-europe': typeof ItBlogWhatToSell2027TrendingProductsEuropeRoute
   '/it/compare/$competitor': typeof ItCompareCompetitorRoute
@@ -3089,6 +3186,7 @@ export interface FileRoutesById {
   '/pt/blog/china-import-risk-audit-landed-cost': typeof PtBlogChinaImportRiskAuditLandedCostRoute
   '/pt/blog/china-sourcing': typeof PtBlogChinaSourcingRoute
   '/pt/blog/chinese-new-year-2027-order-deadlines': typeof PtBlogChineseNewYear2027OrderDeadlinesRoute
+  '/pt/blog/find-products-by-photo-china-compare-suppliers-accio': typeof PtBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/pt/blog/how-to-find-verified-china-suppliers-ai': typeof PtBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/pt/blog/what-to-sell-2027-trending-products-europe': typeof PtBlogWhatToSell2027TrendingProductsEuropeRoute
   '/pt/compare/$competitor': typeof PtCompareCompetitorRoute
@@ -3106,6 +3204,7 @@ export interface FileRoutesById {
   '/ru/blog/china-import-risk-audit-landed-cost': typeof RuBlogChinaImportRiskAuditLandedCostRoute
   '/ru/blog/china-sourcing': typeof RuBlogChinaSourcingRoute
   '/ru/blog/chinese-new-year-2027-order-deadlines': typeof RuBlogChineseNewYear2027OrderDeadlinesRoute
+  '/ru/blog/find-products-by-photo-china-compare-suppliers-accio': typeof RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/ru/blog/how-to-find-verified-china-suppliers-ai': typeof RuBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ru/blog/what-to-sell-2027-trending-products-europe': typeof RuBlogWhatToSell2027TrendingProductsEuropeRoute
   '/ru/compare/$competitor': typeof RuCompareCompetitorRoute
@@ -3126,6 +3225,7 @@ export interface FileRoutesById {
   '/zh/blog/china-import-risk-audit-landed-cost': typeof ZhBlogChinaImportRiskAuditLandedCostRoute
   '/zh/blog/china-sourcing': typeof ZhBlogChinaSourcingRoute
   '/zh/blog/chinese-new-year-2027-order-deadlines': typeof ZhBlogChineseNewYear2027OrderDeadlinesRoute
+  '/zh/blog/find-products-by-photo-china-compare-suppliers-accio': typeof ZhBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/zh/blog/how-to-find-verified-china-suppliers-ai': typeof ZhBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/zh/blog/what-to-sell-2027-trending-products-europe': typeof ZhBlogWhatToSell2027TrendingProductsEuropeRoute
   '/zh/compare/$competitor': typeof ZhCompareCompetitorRoute
@@ -3219,6 +3319,7 @@ export interface FileRouteTypes {
     | '/blog/china-import-risk-audit-landed-cost'
     | '/blog/china-sourcing'
     | '/blog/chinese-new-year-2027-order-deadlines'
+    | '/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/blog/how-to-find-verified-china-suppliers-ai'
     | '/blog/what-to-sell-2027-trending-products-europe'
     | '/compare/$competitor'
@@ -3330,6 +3431,7 @@ export interface FileRouteTypes {
     | '/ar/blog/china-import-risk-audit-landed-cost'
     | '/ar/blog/china-sourcing'
     | '/ar/blog/chinese-new-year-2027-order-deadlines'
+    | '/ar/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/ar/blog/how-to-find-verified-china-suppliers-ai'
     | '/ar/blog/what-to-sell-2027-trending-products-europe'
     | '/ar/compare/$competitor'
@@ -3347,6 +3449,7 @@ export interface FileRouteTypes {
     | '/de/blog/china-import-risk-audit-landed-cost'
     | '/de/blog/china-sourcing'
     | '/de/blog/chinese-new-year-2027-order-deadlines'
+    | '/de/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/de/blog/how-to-find-verified-china-suppliers-ai'
     | '/de/blog/what-to-sell-2027-trending-products-europe'
     | '/de/compare/$competitor'
@@ -3364,6 +3467,7 @@ export interface FileRouteTypes {
     | '/es/blog/china-import-risk-audit-landed-cost'
     | '/es/blog/china-sourcing'
     | '/es/blog/chinese-new-year-2027-order-deadlines'
+    | '/es/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/es/blog/how-to-find-verified-china-suppliers-ai'
     | '/es/blog/what-to-sell-2027-trending-products-europe'
     | '/es/compare/$competitor'
@@ -3381,6 +3485,7 @@ export interface FileRouteTypes {
     | '/fr/blog/china-import-risk-audit-landed-cost'
     | '/fr/blog/china-sourcing'
     | '/fr/blog/chinese-new-year-2027-order-deadlines'
+    | '/fr/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/fr/blog/how-to-find-verified-china-suppliers-ai'
     | '/fr/blog/what-to-sell-2027-trending-products-europe'
     | '/fr/compare/$competitor'
@@ -3398,6 +3503,7 @@ export interface FileRouteTypes {
     | '/hi/blog/china-import-risk-audit-landed-cost'
     | '/hi/blog/china-sourcing'
     | '/hi/blog/chinese-new-year-2027-order-deadlines'
+    | '/hi/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/hi/blog/how-to-find-verified-china-suppliers-ai'
     | '/hi/blog/what-to-sell-2027-trending-products-europe'
     | '/hi/compare/$competitor'
@@ -3415,6 +3521,7 @@ export interface FileRouteTypes {
     | '/it/blog/china-import-risk-audit-landed-cost'
     | '/it/blog/china-sourcing'
     | '/it/blog/chinese-new-year-2027-order-deadlines'
+    | '/it/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/it/blog/how-to-find-verified-china-suppliers-ai'
     | '/it/blog/what-to-sell-2027-trending-products-europe'
     | '/it/compare/$competitor'
@@ -3432,6 +3539,7 @@ export interface FileRouteTypes {
     | '/pt/blog/china-import-risk-audit-landed-cost'
     | '/pt/blog/china-sourcing'
     | '/pt/blog/chinese-new-year-2027-order-deadlines'
+    | '/pt/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/pt/blog/how-to-find-verified-china-suppliers-ai'
     | '/pt/blog/what-to-sell-2027-trending-products-europe'
     | '/pt/compare/$competitor'
@@ -3449,6 +3557,7 @@ export interface FileRouteTypes {
     | '/ru/blog/china-import-risk-audit-landed-cost'
     | '/ru/blog/china-sourcing'
     | '/ru/blog/chinese-new-year-2027-order-deadlines'
+    | '/ru/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/ru/blog/how-to-find-verified-china-suppliers-ai'
     | '/ru/blog/what-to-sell-2027-trending-products-europe'
     | '/ru/compare/$competitor'
@@ -3469,6 +3578,7 @@ export interface FileRouteTypes {
     | '/zh/blog/china-import-risk-audit-landed-cost'
     | '/zh/blog/china-sourcing'
     | '/zh/blog/chinese-new-year-2027-order-deadlines'
+    | '/zh/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/zh/blog/how-to-find-verified-china-suppliers-ai'
     | '/zh/blog/what-to-sell-2027-trending-products-europe'
     | '/zh/compare/$competitor'
@@ -3551,6 +3661,7 @@ export interface FileRouteTypes {
     | '/blog/china-import-risk-audit-landed-cost'
     | '/blog/china-sourcing'
     | '/blog/chinese-new-year-2027-order-deadlines'
+    | '/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/blog/how-to-find-verified-china-suppliers-ai'
     | '/blog/what-to-sell-2027-trending-products-europe'
     | '/compare/$competitor'
@@ -3662,6 +3773,7 @@ export interface FileRouteTypes {
     | '/ar/blog/china-import-risk-audit-landed-cost'
     | '/ar/blog/china-sourcing'
     | '/ar/blog/chinese-new-year-2027-order-deadlines'
+    | '/ar/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/ar/blog/how-to-find-verified-china-suppliers-ai'
     | '/ar/blog/what-to-sell-2027-trending-products-europe'
     | '/ar/compare/$competitor'
@@ -3679,6 +3791,7 @@ export interface FileRouteTypes {
     | '/de/blog/china-import-risk-audit-landed-cost'
     | '/de/blog/china-sourcing'
     | '/de/blog/chinese-new-year-2027-order-deadlines'
+    | '/de/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/de/blog/how-to-find-verified-china-suppliers-ai'
     | '/de/blog/what-to-sell-2027-trending-products-europe'
     | '/de/compare/$competitor'
@@ -3696,6 +3809,7 @@ export interface FileRouteTypes {
     | '/es/blog/china-import-risk-audit-landed-cost'
     | '/es/blog/china-sourcing'
     | '/es/blog/chinese-new-year-2027-order-deadlines'
+    | '/es/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/es/blog/how-to-find-verified-china-suppliers-ai'
     | '/es/blog/what-to-sell-2027-trending-products-europe'
     | '/es/compare/$competitor'
@@ -3713,6 +3827,7 @@ export interface FileRouteTypes {
     | '/fr/blog/china-import-risk-audit-landed-cost'
     | '/fr/blog/china-sourcing'
     | '/fr/blog/chinese-new-year-2027-order-deadlines'
+    | '/fr/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/fr/blog/how-to-find-verified-china-suppliers-ai'
     | '/fr/blog/what-to-sell-2027-trending-products-europe'
     | '/fr/compare/$competitor'
@@ -3730,6 +3845,7 @@ export interface FileRouteTypes {
     | '/hi/blog/china-import-risk-audit-landed-cost'
     | '/hi/blog/china-sourcing'
     | '/hi/blog/chinese-new-year-2027-order-deadlines'
+    | '/hi/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/hi/blog/how-to-find-verified-china-suppliers-ai'
     | '/hi/blog/what-to-sell-2027-trending-products-europe'
     | '/hi/compare/$competitor'
@@ -3747,6 +3863,7 @@ export interface FileRouteTypes {
     | '/it/blog/china-import-risk-audit-landed-cost'
     | '/it/blog/china-sourcing'
     | '/it/blog/chinese-new-year-2027-order-deadlines'
+    | '/it/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/it/blog/how-to-find-verified-china-suppliers-ai'
     | '/it/blog/what-to-sell-2027-trending-products-europe'
     | '/it/compare/$competitor'
@@ -3764,6 +3881,7 @@ export interface FileRouteTypes {
     | '/pt/blog/china-import-risk-audit-landed-cost'
     | '/pt/blog/china-sourcing'
     | '/pt/blog/chinese-new-year-2027-order-deadlines'
+    | '/pt/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/pt/blog/how-to-find-verified-china-suppliers-ai'
     | '/pt/blog/what-to-sell-2027-trending-products-europe'
     | '/pt/compare/$competitor'
@@ -3781,6 +3899,7 @@ export interface FileRouteTypes {
     | '/ru/blog/china-import-risk-audit-landed-cost'
     | '/ru/blog/china-sourcing'
     | '/ru/blog/chinese-new-year-2027-order-deadlines'
+    | '/ru/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/ru/blog/how-to-find-verified-china-suppliers-ai'
     | '/ru/blog/what-to-sell-2027-trending-products-europe'
     | '/ru/compare/$competitor'
@@ -3801,6 +3920,7 @@ export interface FileRouteTypes {
     | '/zh/blog/china-import-risk-audit-landed-cost'
     | '/zh/blog/china-sourcing'
     | '/zh/blog/chinese-new-year-2027-order-deadlines'
+    | '/zh/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/zh/blog/how-to-find-verified-china-suppliers-ai'
     | '/zh/blog/what-to-sell-2027-trending-products-europe'
     | '/zh/compare/$competitor'
@@ -3892,6 +4012,7 @@ export interface FileRouteTypes {
     | '/blog/china-import-risk-audit-landed-cost'
     | '/blog/china-sourcing'
     | '/blog/chinese-new-year-2027-order-deadlines'
+    | '/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/blog/how-to-find-verified-china-suppliers-ai'
     | '/blog/what-to-sell-2027-trending-products-europe'
     | '/compare/$competitor'
@@ -4003,6 +4124,7 @@ export interface FileRouteTypes {
     | '/ar/blog/china-import-risk-audit-landed-cost'
     | '/ar/blog/china-sourcing'
     | '/ar/blog/chinese-new-year-2027-order-deadlines'
+    | '/ar/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/ar/blog/how-to-find-verified-china-suppliers-ai'
     | '/ar/blog/what-to-sell-2027-trending-products-europe'
     | '/ar/compare/$competitor'
@@ -4020,6 +4142,7 @@ export interface FileRouteTypes {
     | '/de/blog/china-import-risk-audit-landed-cost'
     | '/de/blog/china-sourcing'
     | '/de/blog/chinese-new-year-2027-order-deadlines'
+    | '/de/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/de/blog/how-to-find-verified-china-suppliers-ai'
     | '/de/blog/what-to-sell-2027-trending-products-europe'
     | '/de/compare/$competitor'
@@ -4037,6 +4160,7 @@ export interface FileRouteTypes {
     | '/es/blog/china-import-risk-audit-landed-cost'
     | '/es/blog/china-sourcing'
     | '/es/blog/chinese-new-year-2027-order-deadlines'
+    | '/es/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/es/blog/how-to-find-verified-china-suppliers-ai'
     | '/es/blog/what-to-sell-2027-trending-products-europe'
     | '/es/compare/$competitor'
@@ -4054,6 +4178,7 @@ export interface FileRouteTypes {
     | '/fr/blog/china-import-risk-audit-landed-cost'
     | '/fr/blog/china-sourcing'
     | '/fr/blog/chinese-new-year-2027-order-deadlines'
+    | '/fr/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/fr/blog/how-to-find-verified-china-suppliers-ai'
     | '/fr/blog/what-to-sell-2027-trending-products-europe'
     | '/fr/compare/$competitor'
@@ -4071,6 +4196,7 @@ export interface FileRouteTypes {
     | '/hi/blog/china-import-risk-audit-landed-cost'
     | '/hi/blog/china-sourcing'
     | '/hi/blog/chinese-new-year-2027-order-deadlines'
+    | '/hi/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/hi/blog/how-to-find-verified-china-suppliers-ai'
     | '/hi/blog/what-to-sell-2027-trending-products-europe'
     | '/hi/compare/$competitor'
@@ -4088,6 +4214,7 @@ export interface FileRouteTypes {
     | '/it/blog/china-import-risk-audit-landed-cost'
     | '/it/blog/china-sourcing'
     | '/it/blog/chinese-new-year-2027-order-deadlines'
+    | '/it/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/it/blog/how-to-find-verified-china-suppliers-ai'
     | '/it/blog/what-to-sell-2027-trending-products-europe'
     | '/it/compare/$competitor'
@@ -4105,6 +4232,7 @@ export interface FileRouteTypes {
     | '/pt/blog/china-import-risk-audit-landed-cost'
     | '/pt/blog/china-sourcing'
     | '/pt/blog/chinese-new-year-2027-order-deadlines'
+    | '/pt/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/pt/blog/how-to-find-verified-china-suppliers-ai'
     | '/pt/blog/what-to-sell-2027-trending-products-europe'
     | '/pt/compare/$competitor'
@@ -4122,6 +4250,7 @@ export interface FileRouteTypes {
     | '/ru/blog/china-import-risk-audit-landed-cost'
     | '/ru/blog/china-sourcing'
     | '/ru/blog/chinese-new-year-2027-order-deadlines'
+    | '/ru/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/ru/blog/how-to-find-verified-china-suppliers-ai'
     | '/ru/blog/what-to-sell-2027-trending-products-europe'
     | '/ru/compare/$competitor'
@@ -4142,6 +4271,7 @@ export interface FileRouteTypes {
     | '/zh/blog/china-import-risk-audit-landed-cost'
     | '/zh/blog/china-sourcing'
     | '/zh/blog/chinese-new-year-2027-order-deadlines'
+    | '/zh/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/zh/blog/how-to-find-verified-china-suppliers-ai'
     | '/zh/blog/what-to-sell-2027-trending-products-europe'
     | '/zh/compare/$competitor'
@@ -4224,6 +4354,7 @@ export interface RootRouteChildren {
   BlogChinaImportRiskAuditLandedCostRoute: typeof BlogChinaImportRiskAuditLandedCostRoute
   BlogChinaSourcingRoute: typeof BlogChinaSourcingRoute
   BlogChineseNewYear2027OrderDeadlinesRoute: typeof BlogChineseNewYear2027OrderDeadlinesRoute
+  BlogFindProductsByPhotoChinaCompareSuppliersAccioRoute: typeof BlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   BlogHowToFindVerifiedChinaSuppliersAiRoute: typeof BlogHowToFindVerifiedChinaSuppliersAiRoute
   BlogWhatToSell2027TrendingProductsEuropeRoute: typeof BlogWhatToSell2027TrendingProductsEuropeRoute
   CompareCompetitorRoute: typeof CompareCompetitorRoute
@@ -4556,6 +4687,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/chinese-new-year-2027-order-deadlines'
       fullPath: '/blog/chinese-new-year-2027-order-deadlines'
       preLoaderRoute: typeof BlogChineseNewYear2027OrderDeadlinesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/find-products-by-photo-china-compare-suppliers-accio': {
+      id: '/blog/find-products-by-photo-china-compare-suppliers-accio'
+      path: '/blog/find-products-by-photo-china-compare-suppliers-accio'
+      fullPath: '/blog/find-products-by-photo-china-compare-suppliers-accio'
+      preLoaderRoute: typeof BlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/how-to-find-verified-china-suppliers-ai': {
@@ -5328,6 +5466,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArBlogChineseNewYear2027OrderDeadlinesRouteImport
       parentRoute: typeof ArRoute
     }
+    '/ar/blog/find-products-by-photo-china-compare-suppliers-accio': {
+      id: '/ar/blog/find-products-by-photo-china-compare-suppliers-accio'
+      path: '/blog/find-products-by-photo-china-compare-suppliers-accio'
+      fullPath: '/ar/blog/find-products-by-photo-china-compare-suppliers-accio'
+      preLoaderRoute: typeof ArBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport
+      parentRoute: typeof ArRoute
+    }
     '/ar/blog/how-to-find-verified-china-suppliers-ai': {
       id: '/ar/blog/how-to-find-verified-china-suppliers-ai'
       path: '/blog/how-to-find-verified-china-suppliers-ai'
@@ -5473,6 +5618,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/chinese-new-year-2027-order-deadlines'
       fullPath: '/de/blog/chinese-new-year-2027-order-deadlines'
       preLoaderRoute: typeof DeBlogChineseNewYear2027OrderDeadlinesRouteImport
+      parentRoute: typeof DeRoute
+    }
+    '/de/blog/find-products-by-photo-china-compare-suppliers-accio': {
+      id: '/de/blog/find-products-by-photo-china-compare-suppliers-accio'
+      path: '/blog/find-products-by-photo-china-compare-suppliers-accio'
+      fullPath: '/de/blog/find-products-by-photo-china-compare-suppliers-accio'
+      preLoaderRoute: typeof DeBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport
       parentRoute: typeof DeRoute
     }
     '/de/blog/how-to-find-verified-china-suppliers-ai': {
@@ -5622,6 +5774,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EsBlogChineseNewYear2027OrderDeadlinesRouteImport
       parentRoute: typeof EsRoute
     }
+    '/es/blog/find-products-by-photo-china-compare-suppliers-accio': {
+      id: '/es/blog/find-products-by-photo-china-compare-suppliers-accio'
+      path: '/blog/find-products-by-photo-china-compare-suppliers-accio'
+      fullPath: '/es/blog/find-products-by-photo-china-compare-suppliers-accio'
+      preLoaderRoute: typeof EsBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport
+      parentRoute: typeof EsRoute
+    }
     '/es/blog/how-to-find-verified-china-suppliers-ai': {
       id: '/es/blog/how-to-find-verified-china-suppliers-ai'
       path: '/blog/how-to-find-verified-china-suppliers-ai'
@@ -5767,6 +5926,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/chinese-new-year-2027-order-deadlines'
       fullPath: '/fr/blog/chinese-new-year-2027-order-deadlines'
       preLoaderRoute: typeof FrBlogChineseNewYear2027OrderDeadlinesRouteImport
+      parentRoute: typeof FrRoute
+    }
+    '/fr/blog/find-products-by-photo-china-compare-suppliers-accio': {
+      id: '/fr/blog/find-products-by-photo-china-compare-suppliers-accio'
+      path: '/blog/find-products-by-photo-china-compare-suppliers-accio'
+      fullPath: '/fr/blog/find-products-by-photo-china-compare-suppliers-accio'
+      preLoaderRoute: typeof FrBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport
       parentRoute: typeof FrRoute
     }
     '/fr/blog/how-to-find-verified-china-suppliers-ai': {
@@ -5916,6 +6082,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HiBlogChineseNewYear2027OrderDeadlinesRouteImport
       parentRoute: typeof HiRoute
     }
+    '/hi/blog/find-products-by-photo-china-compare-suppliers-accio': {
+      id: '/hi/blog/find-products-by-photo-china-compare-suppliers-accio'
+      path: '/blog/find-products-by-photo-china-compare-suppliers-accio'
+      fullPath: '/hi/blog/find-products-by-photo-china-compare-suppliers-accio'
+      preLoaderRoute: typeof HiBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport
+      parentRoute: typeof HiRoute
+    }
     '/hi/blog/how-to-find-verified-china-suppliers-ai': {
       id: '/hi/blog/how-to-find-verified-china-suppliers-ai'
       path: '/blog/how-to-find-verified-china-suppliers-ai'
@@ -6061,6 +6234,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/chinese-new-year-2027-order-deadlines'
       fullPath: '/it/blog/chinese-new-year-2027-order-deadlines'
       preLoaderRoute: typeof ItBlogChineseNewYear2027OrderDeadlinesRouteImport
+      parentRoute: typeof ItRoute
+    }
+    '/it/blog/find-products-by-photo-china-compare-suppliers-accio': {
+      id: '/it/blog/find-products-by-photo-china-compare-suppliers-accio'
+      path: '/blog/find-products-by-photo-china-compare-suppliers-accio'
+      fullPath: '/it/blog/find-products-by-photo-china-compare-suppliers-accio'
+      preLoaderRoute: typeof ItBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport
       parentRoute: typeof ItRoute
     }
     '/it/blog/how-to-find-verified-china-suppliers-ai': {
@@ -6210,6 +6390,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PtBlogChineseNewYear2027OrderDeadlinesRouteImport
       parentRoute: typeof PtRoute
     }
+    '/pt/blog/find-products-by-photo-china-compare-suppliers-accio': {
+      id: '/pt/blog/find-products-by-photo-china-compare-suppliers-accio'
+      path: '/blog/find-products-by-photo-china-compare-suppliers-accio'
+      fullPath: '/pt/blog/find-products-by-photo-china-compare-suppliers-accio'
+      preLoaderRoute: typeof PtBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport
+      parentRoute: typeof PtRoute
+    }
     '/pt/blog/how-to-find-verified-china-suppliers-ai': {
       id: '/pt/blog/how-to-find-verified-china-suppliers-ai'
       path: '/blog/how-to-find-verified-china-suppliers-ai'
@@ -6355,6 +6542,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/chinese-new-year-2027-order-deadlines'
       fullPath: '/ru/blog/chinese-new-year-2027-order-deadlines'
       preLoaderRoute: typeof RuBlogChineseNewYear2027OrderDeadlinesRouteImport
+      parentRoute: typeof RuRoute
+    }
+    '/ru/blog/find-products-by-photo-china-compare-suppliers-accio': {
+      id: '/ru/blog/find-products-by-photo-china-compare-suppliers-accio'
+      path: '/blog/find-products-by-photo-china-compare-suppliers-accio'
+      fullPath: '/ru/blog/find-products-by-photo-china-compare-suppliers-accio'
+      preLoaderRoute: typeof RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport
       parentRoute: typeof RuRoute
     }
     '/ru/blog/how-to-find-verified-china-suppliers-ai': {
@@ -6525,6 +6719,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ZhBlogChineseNewYear2027OrderDeadlinesRouteImport
       parentRoute: typeof ZhRoute
     }
+    '/zh/blog/find-products-by-photo-china-compare-suppliers-accio': {
+      id: '/zh/blog/find-products-by-photo-china-compare-suppliers-accio'
+      path: '/blog/find-products-by-photo-china-compare-suppliers-accio'
+      fullPath: '/zh/blog/find-products-by-photo-china-compare-suppliers-accio'
+      preLoaderRoute: typeof ZhBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport
+      parentRoute: typeof ZhRoute
+    }
     '/zh/blog/how-to-find-verified-china-suppliers-ai': {
       id: '/zh/blog/how-to-find-verified-china-suppliers-ai'
       path: '/blog/how-to-find-verified-china-suppliers-ai'
@@ -6641,6 +6842,7 @@ interface ArRouteChildren {
   ArBlogChinaImportRiskAuditLandedCostRoute: typeof ArBlogChinaImportRiskAuditLandedCostRoute
   ArBlogChinaSourcingRoute: typeof ArBlogChinaSourcingRoute
   ArBlogChineseNewYear2027OrderDeadlinesRoute: typeof ArBlogChineseNewYear2027OrderDeadlinesRoute
+  ArBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute: typeof ArBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   ArBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof ArBlogHowToFindVerifiedChinaSuppliersAiRoute
   ArBlogWhatToSell2027TrendingProductsEuropeRoute: typeof ArBlogWhatToSell2027TrendingProductsEuropeRoute
   ArCompareCompetitorRoute: typeof ArCompareCompetitorRoute
@@ -6683,6 +6885,8 @@ const ArRouteChildren: ArRouteChildren = {
   ArBlogChinaSourcingRoute: ArBlogChinaSourcingRoute,
   ArBlogChineseNewYear2027OrderDeadlinesRoute:
     ArBlogChineseNewYear2027OrderDeadlinesRoute,
+  ArBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute:
+    ArBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute,
   ArBlogHowToFindVerifiedChinaSuppliersAiRoute:
     ArBlogHowToFindVerifiedChinaSuppliersAiRoute,
   ArBlogWhatToSell2027TrendingProductsEuropeRoute:
@@ -6722,6 +6926,7 @@ interface DeRouteChildren {
   DeBlogChinaImportRiskAuditLandedCostRoute: typeof DeBlogChinaImportRiskAuditLandedCostRoute
   DeBlogChinaSourcingRoute: typeof DeBlogChinaSourcingRoute
   DeBlogChineseNewYear2027OrderDeadlinesRoute: typeof DeBlogChineseNewYear2027OrderDeadlinesRoute
+  DeBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute: typeof DeBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   DeBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof DeBlogHowToFindVerifiedChinaSuppliersAiRoute
   DeBlogWhatToSell2027TrendingProductsEuropeRoute: typeof DeBlogWhatToSell2027TrendingProductsEuropeRoute
   DeCompareCompetitorRoute: typeof DeCompareCompetitorRoute
@@ -6764,6 +6969,8 @@ const DeRouteChildren: DeRouteChildren = {
   DeBlogChinaSourcingRoute: DeBlogChinaSourcingRoute,
   DeBlogChineseNewYear2027OrderDeadlinesRoute:
     DeBlogChineseNewYear2027OrderDeadlinesRoute,
+  DeBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute:
+    DeBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute,
   DeBlogHowToFindVerifiedChinaSuppliersAiRoute:
     DeBlogHowToFindVerifiedChinaSuppliersAiRoute,
   DeBlogWhatToSell2027TrendingProductsEuropeRoute:
@@ -6803,6 +7010,7 @@ interface EsRouteChildren {
   EsBlogChinaImportRiskAuditLandedCostRoute: typeof EsBlogChinaImportRiskAuditLandedCostRoute
   EsBlogChinaSourcingRoute: typeof EsBlogChinaSourcingRoute
   EsBlogChineseNewYear2027OrderDeadlinesRoute: typeof EsBlogChineseNewYear2027OrderDeadlinesRoute
+  EsBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute: typeof EsBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   EsBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof EsBlogHowToFindVerifiedChinaSuppliersAiRoute
   EsBlogWhatToSell2027TrendingProductsEuropeRoute: typeof EsBlogWhatToSell2027TrendingProductsEuropeRoute
   EsCompareCompetitorRoute: typeof EsCompareCompetitorRoute
@@ -6845,6 +7053,8 @@ const EsRouteChildren: EsRouteChildren = {
   EsBlogChinaSourcingRoute: EsBlogChinaSourcingRoute,
   EsBlogChineseNewYear2027OrderDeadlinesRoute:
     EsBlogChineseNewYear2027OrderDeadlinesRoute,
+  EsBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute:
+    EsBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute,
   EsBlogHowToFindVerifiedChinaSuppliersAiRoute:
     EsBlogHowToFindVerifiedChinaSuppliersAiRoute,
   EsBlogWhatToSell2027TrendingProductsEuropeRoute:
@@ -6884,6 +7094,7 @@ interface FrRouteChildren {
   FrBlogChinaImportRiskAuditLandedCostRoute: typeof FrBlogChinaImportRiskAuditLandedCostRoute
   FrBlogChinaSourcingRoute: typeof FrBlogChinaSourcingRoute
   FrBlogChineseNewYear2027OrderDeadlinesRoute: typeof FrBlogChineseNewYear2027OrderDeadlinesRoute
+  FrBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute: typeof FrBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   FrBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof FrBlogHowToFindVerifiedChinaSuppliersAiRoute
   FrBlogWhatToSell2027TrendingProductsEuropeRoute: typeof FrBlogWhatToSell2027TrendingProductsEuropeRoute
   FrCompareCompetitorRoute: typeof FrCompareCompetitorRoute
@@ -6926,6 +7137,8 @@ const FrRouteChildren: FrRouteChildren = {
   FrBlogChinaSourcingRoute: FrBlogChinaSourcingRoute,
   FrBlogChineseNewYear2027OrderDeadlinesRoute:
     FrBlogChineseNewYear2027OrderDeadlinesRoute,
+  FrBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute:
+    FrBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute,
   FrBlogHowToFindVerifiedChinaSuppliersAiRoute:
     FrBlogHowToFindVerifiedChinaSuppliersAiRoute,
   FrBlogWhatToSell2027TrendingProductsEuropeRoute:
@@ -6965,6 +7178,7 @@ interface HiRouteChildren {
   HiBlogChinaImportRiskAuditLandedCostRoute: typeof HiBlogChinaImportRiskAuditLandedCostRoute
   HiBlogChinaSourcingRoute: typeof HiBlogChinaSourcingRoute
   HiBlogChineseNewYear2027OrderDeadlinesRoute: typeof HiBlogChineseNewYear2027OrderDeadlinesRoute
+  HiBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute: typeof HiBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   HiBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof HiBlogHowToFindVerifiedChinaSuppliersAiRoute
   HiBlogWhatToSell2027TrendingProductsEuropeRoute: typeof HiBlogWhatToSell2027TrendingProductsEuropeRoute
   HiCompareCompetitorRoute: typeof HiCompareCompetitorRoute
@@ -7007,6 +7221,8 @@ const HiRouteChildren: HiRouteChildren = {
   HiBlogChinaSourcingRoute: HiBlogChinaSourcingRoute,
   HiBlogChineseNewYear2027OrderDeadlinesRoute:
     HiBlogChineseNewYear2027OrderDeadlinesRoute,
+  HiBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute:
+    HiBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute,
   HiBlogHowToFindVerifiedChinaSuppliersAiRoute:
     HiBlogHowToFindVerifiedChinaSuppliersAiRoute,
   HiBlogWhatToSell2027TrendingProductsEuropeRoute:
@@ -7046,6 +7262,7 @@ interface ItRouteChildren {
   ItBlogChinaImportRiskAuditLandedCostRoute: typeof ItBlogChinaImportRiskAuditLandedCostRoute
   ItBlogChinaSourcingRoute: typeof ItBlogChinaSourcingRoute
   ItBlogChineseNewYear2027OrderDeadlinesRoute: typeof ItBlogChineseNewYear2027OrderDeadlinesRoute
+  ItBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute: typeof ItBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   ItBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof ItBlogHowToFindVerifiedChinaSuppliersAiRoute
   ItBlogWhatToSell2027TrendingProductsEuropeRoute: typeof ItBlogWhatToSell2027TrendingProductsEuropeRoute
   ItCompareCompetitorRoute: typeof ItCompareCompetitorRoute
@@ -7088,6 +7305,8 @@ const ItRouteChildren: ItRouteChildren = {
   ItBlogChinaSourcingRoute: ItBlogChinaSourcingRoute,
   ItBlogChineseNewYear2027OrderDeadlinesRoute:
     ItBlogChineseNewYear2027OrderDeadlinesRoute,
+  ItBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute:
+    ItBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute,
   ItBlogHowToFindVerifiedChinaSuppliersAiRoute:
     ItBlogHowToFindVerifiedChinaSuppliersAiRoute,
   ItBlogWhatToSell2027TrendingProductsEuropeRoute:
@@ -7127,6 +7346,7 @@ interface PtRouteChildren {
   PtBlogChinaImportRiskAuditLandedCostRoute: typeof PtBlogChinaImportRiskAuditLandedCostRoute
   PtBlogChinaSourcingRoute: typeof PtBlogChinaSourcingRoute
   PtBlogChineseNewYear2027OrderDeadlinesRoute: typeof PtBlogChineseNewYear2027OrderDeadlinesRoute
+  PtBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute: typeof PtBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   PtBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof PtBlogHowToFindVerifiedChinaSuppliersAiRoute
   PtBlogWhatToSell2027TrendingProductsEuropeRoute: typeof PtBlogWhatToSell2027TrendingProductsEuropeRoute
   PtCompareCompetitorRoute: typeof PtCompareCompetitorRoute
@@ -7169,6 +7389,8 @@ const PtRouteChildren: PtRouteChildren = {
   PtBlogChinaSourcingRoute: PtBlogChinaSourcingRoute,
   PtBlogChineseNewYear2027OrderDeadlinesRoute:
     PtBlogChineseNewYear2027OrderDeadlinesRoute,
+  PtBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute:
+    PtBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute,
   PtBlogHowToFindVerifiedChinaSuppliersAiRoute:
     PtBlogHowToFindVerifiedChinaSuppliersAiRoute,
   PtBlogWhatToSell2027TrendingProductsEuropeRoute:
@@ -7208,6 +7430,7 @@ interface RuRouteChildren {
   RuBlogChinaImportRiskAuditLandedCostRoute: typeof RuBlogChinaImportRiskAuditLandedCostRoute
   RuBlogChinaSourcingRoute: typeof RuBlogChinaSourcingRoute
   RuBlogChineseNewYear2027OrderDeadlinesRoute: typeof RuBlogChineseNewYear2027OrderDeadlinesRoute
+  RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute: typeof RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   RuBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof RuBlogHowToFindVerifiedChinaSuppliersAiRoute
   RuBlogWhatToSell2027TrendingProductsEuropeRoute: typeof RuBlogWhatToSell2027TrendingProductsEuropeRoute
   RuCompareCompetitorRoute: typeof RuCompareCompetitorRoute
@@ -7250,6 +7473,8 @@ const RuRouteChildren: RuRouteChildren = {
   RuBlogChinaSourcingRoute: RuBlogChinaSourcingRoute,
   RuBlogChineseNewYear2027OrderDeadlinesRoute:
     RuBlogChineseNewYear2027OrderDeadlinesRoute,
+  RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute:
+    RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute,
   RuBlogHowToFindVerifiedChinaSuppliersAiRoute:
     RuBlogHowToFindVerifiedChinaSuppliersAiRoute,
   RuBlogWhatToSell2027TrendingProductsEuropeRoute:
@@ -7292,6 +7517,7 @@ interface ZhRouteChildren {
   ZhBlogChinaImportRiskAuditLandedCostRoute: typeof ZhBlogChinaImportRiskAuditLandedCostRoute
   ZhBlogChinaSourcingRoute: typeof ZhBlogChinaSourcingRoute
   ZhBlogChineseNewYear2027OrderDeadlinesRoute: typeof ZhBlogChineseNewYear2027OrderDeadlinesRoute
+  ZhBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute: typeof ZhBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   ZhBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof ZhBlogHowToFindVerifiedChinaSuppliersAiRoute
   ZhBlogWhatToSell2027TrendingProductsEuropeRoute: typeof ZhBlogWhatToSell2027TrendingProductsEuropeRoute
   ZhCompareCompetitorRoute: typeof ZhCompareCompetitorRoute
@@ -7340,6 +7566,8 @@ const ZhRouteChildren: ZhRouteChildren = {
   ZhBlogChinaSourcingRoute: ZhBlogChinaSourcingRoute,
   ZhBlogChineseNewYear2027OrderDeadlinesRoute:
     ZhBlogChineseNewYear2027OrderDeadlinesRoute,
+  ZhBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute:
+    ZhBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute,
   ZhBlogHowToFindVerifiedChinaSuppliersAiRoute:
     ZhBlogHowToFindVerifiedChinaSuppliersAiRoute,
   ZhBlogWhatToSell2027TrendingProductsEuropeRoute:
@@ -7396,6 +7624,8 @@ const rootRouteChildren: RootRouteChildren = {
   BlogChinaSourcingRoute: BlogChinaSourcingRoute,
   BlogChineseNewYear2027OrderDeadlinesRoute:
     BlogChineseNewYear2027OrderDeadlinesRoute,
+  BlogFindProductsByPhotoChinaCompareSuppliersAccioRoute:
+    BlogFindProductsByPhotoChinaCompareSuppliersAccioRoute,
   BlogHowToFindVerifiedChinaSuppliersAiRoute:
     BlogHowToFindVerifiedChinaSuppliersAiRoute,
   BlogWhatToSell2027TrendingProductsEuropeRoute:

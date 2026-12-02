@@ -1,0 +1,80 @@
+{
+  "title": "Cómo encontrar productos por foto en China y comparar proveedores con Accio",
+  "lede": "Una foto es un punto de partida, no una prueba de coincidencia. Encuentra ofertas y comprueba especificaciones, condiciones y coste total antes de pagar.",
+  "introTitle": "Búsqueda por imágenes en Accio: novedades",
+  "intro": "Accio Work 0.40.0 del 25 de noviembre de 2026 documenta la carga de imágenes para buscar productos iguales o similares. El perfil de compras recuerda tu negocio, mercado y requisitos. El parecido no demuestra la misma fábrica ni calidad.",
+  "stepsTitle": "Cuatro pasos de la foto a la selección",
+  "steps": [
+    {
+      "title": "Prepara la imagen",
+      "body": "Muestra un producto y añade medidas, material, uso y características obligatorias. No copies marcas protegidas."
+    },
+    {
+      "title": "Configura el perfil de compras",
+      "body": "Indica país de destino, presupuesto, cantidad y requisitos de cumplimiento. Aclara si aceptas alternativas."
+    },
+    {
+      "title": "Carga y solicita comparación",
+      "body": "Pide ofertas con enlaces a las fuentes. Consulta los datos que faltan al proveedor, no permitas que se inventen."
+    },
+    {
+      "title": "Verifica antes de comprar",
+      "body": "Comprueba la empresa, pide una muestra y especificaciones escritas; confirma pago, producción y entrega."
+    }
+  ],
+  "compareTitle": "Comparar proveedores en igualdad de condiciones",
+  "columns": [
+    "Criterio",
+    "Qué solicitar"
+  ],
+  "rows": [
+    [
+      "Coincidencia",
+      "Medidas, material, modelo y diferencias con la foto"
+    ],
+    [
+      "Precio y MOQ",
+      "Moneda, tramos de precio y mínimo por variante"
+    ],
+    [
+      "Muestras y plazos",
+      "Coste de muestra, producción y vigencia de oferta"
+    ],
+    [
+      "Pruebas del proveedor",
+      "Datos de empresa, documentos y fuentes"
+    ],
+    [
+      "Coste total",
+      "Producto, transporte, aranceles, impuestos y condiciones de entrega"
+    ]
+  ],
+  "promptTitle": "Prompt para tu foto de producto",
+  "prompt": "Busca productos iguales o similares en China a partir de la foto adjunta. Pregunta primero por destino, cantidad, presupuesto y especificaciones obligatorias. Compara proveedores en una tabla: fuente, coincidencias, diferencias, precio, MOQ, muestra, plazo y pruebas de verificación. Marca los datos ausentes como desconocidos. Separa ofertas confirmadas de estimaciones. No compres, pagues ni contactes proveedores sin mi aprobación.",
+  "safetyTitle": "Qué comprobar antes de pagar",
+  "safety": "El parecido visual no verifica una fábrica. Compara la misma especificación, cantidad, moneda y condiciones de entrega. Solicita pruebas de conformidad para el mercado de destino y comprueba documentos críticos de forma independiente. Las estimaciones de transporte y aranceles no son ofertas definitivas. Fuentes, cuotas y acciones de pago dependen de la cuenta.",
+  "ctaTitle": "Prueba la búsqueda por foto con Accio",
+  "ctaText": "Adjunta una foto y empieza comparando ofertas, no comprando.",
+  "cta": "Abrir Accio",
+  "moreTitle": "Más guías de compras",
+  "sourceLabel": "Notas oficiales · 25 de noviembre de 2026",
+  "imageAlt": "Verificación de proveedores en Accio — ilustración existente del sitio",
+  "badge": "Guía práctica",
+  "seoTitle": "Cómo encontrar productos por foto en China y comparar proveedores con Accio",
+  "description": "Una foto es un punto de partida, no una prueba de coincidencia. Encuentra ofertas y comprueba especificaciones, condiciones y coste total antes de pagar.",
+  "keywords": [
+    "Cómo encontrar productos por foto en China y comparar proveedores con Accio",
+    "Accio",
+    "1688"
+  ],
+  "faq": [
+    {
+      "q": "¿Una foto identifica la fábrica original?",
+      "a": "Por sí sola, no de forma fiable. Los resultados similares requieren verificación de empresa, muestras y especificaciones."
+    },
+    {
+      "q": "¿Y si faltan precio o MOQ?",
+      "a": "Marca el dato como desconocido y pide una oferta escrita. Una estimación no compromete al proveedor."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Trouver un produit par photo en Chine et comparer les fournisseurs avec Accio",
+  "lede": "Une photo est un point de départ, pas une preuve de correspondance. Trouvez des offres, puis vérifiez spécifications, conditions et coût total avant de payer.",
+  "introTitle": "Recherche par image avec Accio : les nouveautés",
+  "intro": "Accio Work 0.40.0 du 25 novembre 2026 décrit l’envoi d’images pour trouver des produits identiques ou similaires. Le profil d’achat mémorise activité, marché et exigences. Une apparence similaire ne prouve ni la même usine ni la même qualité.",
+  "stepsTitle": "Quatre étapes de la photo à la sélection",
+  "steps": [
+    {
+      "title": "Préparer l’image",
+      "body": "Montrez un produit et précisez dimensions, matériau, usage et caractéristiques obligatoires. Ne copiez pas de marques protégées."
+    },
+    {
+      "title": "Configurer le profil d’achat",
+      "body": "Indiquez destination, budget, quantité et exigences de conformité. Précisez si les alternatives conviennent."
+    },
+    {
+      "title": "Importer et demander une comparaison",
+      "body": "Demandez des offres avec leurs sources. Les données manquantes doivent être demandées au fournisseur, pas inventées."
+    },
+    {
+      "title": "Vérifier avant de commander",
+      "body": "Contrôlez l’entreprise, demandez un échantillon et des spécifications écrites, confirmez paiement, production et livraison."
+    }
+  ],
+  "compareTitle": "Comparer les fournisseurs à conditions égales",
+  "columns": [
+    "Critère",
+    "Informations à demander"
+  ],
+  "rows": [
+    [
+      "Correspondance",
+      "Dimensions, matériau, modèle et différences avec la photo"
+    ],
+    [
+      "Prix et MOQ",
+      "Devise, paliers tarifaires et minimum par variante"
+    ],
+    [
+      "Échantillon et délais",
+      "Coût, durée de production et validité de l’offre"
+    ],
+    [
+      "Preuves fournisseur",
+      "Identité de l’entreprise, documents et sources"
+    ],
+    [
+      "Coût total",
+      "Marchandise, transport, droits, taxes et conditions de livraison"
+    ]
+  ],
+  "promptTitle": "Prompt à utiliser avec votre photo",
+  "prompt": "Trouve des produits identiques ou similaires en Chine à partir de la photo jointe. Demande d’abord destination, quantité, budget et caractéristiques obligatoires. Compare les fournisseurs dans un tableau : source, correspondances, différences, prix, MOQ, échantillon, délai et preuves de vérification. Marque les données absentes comme inconnues. Sépare offres confirmées et estimations. Ne commande, ne paie et ne contacte aucun fournisseur sans mon accord.",
+  "safetyTitle": "Vérifications avant paiement",
+  "safety": "Une ressemblance visuelle ne vérifie pas une usine. Comparez les mêmes spécifications, quantités, devises et conditions de livraison. Demandez les preuves de conformité du marché de destination et vérifiez indépendamment les documents critiques. Les estimations de transport et de droits ne sont pas des devis définitifs. Sources, quotas et actions payantes dépendent du compte.",
+  "ctaTitle": "Essayez la recherche par photo avec Accio",
+  "ctaText": "Joignez une photo et commencez par comparer les offres, pas par acheter.",
+  "cta": "Ouvrir Accio",
+  "moreTitle": "Autres guides d’achat",
+  "sourceLabel": "Notes officielles · 25 novembre 2026",
+  "imageAlt": "Vérification des fournisseurs dans Accio — illustration existante du site",
+  "badge": "Guide pratique",
+  "seoTitle": "Trouver un produit par photo en Chine et comparer les fournisseurs avec Accio",
+  "description": "Une photo est un point de départ, pas une preuve de correspondance. Trouvez des offres, puis vérifiez spécifications, conditions et coût total avant de payer.",
+  "keywords": [
+    "Trouver un produit par photo en Chine et comparer les fournisseurs avec Accio",
+    "Accio",
+    "1688"
+  ],
+  "faq": [
+    {
+      "q": "Une photo identifie-t-elle l’usine d’origine ?",
+      "a": "Pas de manière fiable à elle seule. Les résultats similaires nécessitent vérification de l’entreprise, échantillons et spécifications."
+    },
+    {
+      "q": "Que faire si le prix ou le MOQ manque ?",
+      "a": "Laissez la donnée inconnue et demandez une offre écrite. Une estimation n’engage pas le fournisseur."
+    }
+  ]
+}

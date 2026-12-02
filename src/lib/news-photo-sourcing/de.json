@@ -1,0 +1,80 @@
+{
+  "title": "Produkte per Foto in China finden und Lieferanten mit Accio vergleichen",
+  "lede": "Ein Foto ist ein Ausgangspunkt, kein Nachweis einer Übereinstimmung. Finden Sie Angebote und prüfen Sie Spezifikationen, Bestellbedingungen und Gesamtkosten vor der Zahlung.",
+  "introTitle": "Bildsuche mit Accio: Was ist neu?",
+  "intro": "Accio Work 0.40.0 vom 25. November 2026 beschreibt Bild-Uploads zur Suche nach gleichen oder ähnlichen Produkten. Das Sourcing-Profil merkt sich Geschäftsmodell, Zielmarkt und Anforderungen. Ähnliches Aussehen belegt weder dieselbe Fabrik noch dieselbe Qualität.",
+  "stepsTitle": "Vier Schritte vom Foto zur Lieferantenauswahl",
+  "steps": [
+    {
+      "title": "Bild vorbereiten",
+      "body": "Zeigen Sie ein Produkt und ergänzen Sie Maße, Material, Verwendungszweck und Pflichtmerkmale. Kopieren Sie keine geschützten Marken."
+    },
+    {
+      "title": "Sourcing-Profil festlegen",
+      "body": "Nennen Sie Zielland, Budget, Menge und Konformitätsanforderungen. Sind Alternativen zulässig?"
+    },
+    {
+      "title": "Foto hochladen und vergleichen",
+      "body": "Fordern Sie Angebote mit Quellenlinks an. Fehlende Angaben beim Lieferanten erfragen, nicht schätzen lassen."
+    },
+    {
+      "title": "Vor der Bestellung prüfen",
+      "body": "Unternehmen überprüfen, Muster und schriftliche Spezifikation anfordern sowie Zahlung, Fertigung und Lieferung bestätigen."
+    }
+  ],
+  "compareTitle": "Lieferanten unter gleichen Bedingungen vergleichen",
+  "columns": [
+    "Kriterium",
+    "Benötigte Angaben"
+  ],
+  "rows": [
+    [
+      "Produktübereinstimmung",
+      "Maße, Material, Modell und Abweichungen vom Foto"
+    ],
+    [
+      "Preis und MOQ",
+      "Währung, Preisstaffeln und Mindestmenge je Variante"
+    ],
+    [
+      "Muster und Fristen",
+      "Musterkosten, Produktionszeit und Angebotsgültigkeit"
+    ],
+    [
+      "Lieferantennachweise",
+      "Unternehmensdaten, Dokumente und Quellenlinks"
+    ],
+    [
+      "Gesamtkosten",
+      "Ware, Fracht, Zoll, Steuern und Lieferbedingungen"
+    ]
+  ],
+  "promptTitle": "Prompt für Ihr Produktfoto",
+  "prompt": "Finde gleiche oder ähnliche Produkte in China anhand des angehängten Fotos. Frage zuerst nach Zielland, Menge, Budget und Pflichtmerkmalen. Vergleiche Lieferanten tabellarisch: Quellenlink, Übereinstimmungen, Unterschiede, Preis, MOQ, Muster, Produktionszeit und Prüfnachweise. Markiere fehlende Daten als unbekannt. Trenne bestätigte Angebote von Schätzungen. Bestelle, bezahle oder kontaktiere Lieferanten nicht ohne meine Zustimmung.",
+  "safetyTitle": "Prüfungen vor der Zahlung",
+  "safety": "Bildähnlichkeit ist keine Fabrikprüfung. Vergleichen Sie dieselbe Spezifikation, Menge, Währung und Lieferbedingungen. Fordern Sie Konformitätsnachweise für den Zielmarkt an und prüfen Sie wichtige Dokumente unabhängig. Fracht- und Zollschätzungen sind keine verbindlichen Angebote. Quellen, Kontingente und kostenpflichtige Aktionen hängen vom Konto ab.",
+  "ctaTitle": "Bildsuche mit Accio ausprobieren",
+  "ctaText": "Laden Sie ein Produktfoto hoch und beginnen Sie mit einem Vergleich, nicht mit einem Kauf.",
+  "cta": "Accio öffnen",
+  "moreTitle": "Weitere Sourcing-Leitfäden",
+  "sourceLabel": "Offizielle Versionshinweise · 25. November 2026",
+  "imageAlt": "Lieferantenprüfung in Accio — vorhandene Website-Illustration",
+  "badge": "Praxisleitfaden",
+  "seoTitle": "Produkte per Foto in China finden und Lieferanten mit Accio vergleichen",
+  "description": "Ein Foto ist ein Ausgangspunkt, kein Nachweis einer Übereinstimmung. Finden Sie Angebote und prüfen Sie Spezifikationen, Bestellbedingungen und Gesamtkosten vor der Zahlung.",
+  "keywords": [
+    "Produkte per Foto in China finden und Lieferanten mit Accio vergleichen",
+    "Accio",
+    "1688"
+  ],
+  "faq": [
+    {
+      "q": "Findet ein Foto die ursprüngliche Fabrik?",
+      "a": "Allein nicht zuverlässig. Visuell ähnliche Treffer benötigen eine separate Unternehmensprüfung, Muster und Spezifikationen."
+    },
+    {
+      "q": "Was tun, wenn Preis oder MOQ fehlen?",
+      "a": "Als unbekannt markieren und ein schriftliches Angebot anfordern. Eine Schätzung ist keine Lieferantenzusage."
+    }
+  ]
+}

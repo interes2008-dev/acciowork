@@ -1,0 +1,80 @@
+{
+  "title": "Trovare prodotti in Cina da una foto e confrontare fornitori con Accio",
+  "lede": "Una foto è un punto di partenza, non una prova di corrispondenza. Trova offerte e verifica specifiche, condizioni di acquisto e costo totale prima di pagare.",
+  "introTitle": "Ricerca per immagini con Accio: le novità",
+  "intro": "Accio Work 0.40.0 del 25 novembre 2026 documenta il caricamento di immagini per trovare prodotti identici o simili. Il profilo acquisti memorizza attività, mercato e requisiti. La somiglianza non dimostra la stessa fabbrica o qualità.",
+  "stepsTitle": "Quattro passi dalla foto alla selezione",
+  "steps": [
+    {
+      "title": "Prepara la foto",
+      "body": "Inquadra un solo prodotto e aggiungi dimensioni, materiale, uso e requisiti obbligatori. Non copiare marchi protetti."
+    },
+    {
+      "title": "Imposta il profilo acquisti",
+      "body": "Indica paese di destinazione, budget, quantità e conformità richiesta. Specifica se accetti alternative."
+    },
+    {
+      "title": "Carica e chiedi un confronto",
+      "body": "Richiedi offerte con collegamenti alle fonti. I dati mancanti vanno chiesti al fornitore, non inventati."
+    },
+    {
+      "title": "Verifica prima di ordinare",
+      "body": "Controlla la società, richiedi un campione e specifiche scritte, conferma pagamento, produzione e consegna."
+    }
+  ],
+  "compareTitle": "Confrontare fornitori alle stesse condizioni",
+  "columns": [
+    "Criterio",
+    "Dati da richiedere"
+  ],
+  "rows": [
+    [
+      "Corrispondenza",
+      "Dimensioni, materiale, modello e differenze dalla foto"
+    ],
+    [
+      "Prezzo e MOQ",
+      "Valuta, scaglioni e minimo per variante"
+    ],
+    [
+      "Campione e tempi",
+      "Costo campione, produzione e validità offerta"
+    ],
+    [
+      "Prove sul fornitore",
+      "Dati societari, documenti e fonti"
+    ],
+    [
+      "Costo totale",
+      "Merce, trasporto, dazi, imposte e resa"
+    ]
+  ],
+  "promptTitle": "Prompt da usare con la foto",
+  "prompt": "Trova prodotti identici o simili in Cina dalla foto allegata. Chiedi prima destinazione, quantità, budget e specifiche obbligatorie. Confronta i fornitori in tabella: fonte, caratteristiche coincidenti, differenze, prezzo, MOQ, campione, tempi e prove di verifica. Segna i dati mancanti come sconosciuti. Separa preventivi confermati e stime. Non ordinare, pagare o contattare fornitori senza il mio consenso.",
+  "safetyTitle": "Controlli prima del pagamento",
+  "safety": "La somiglianza visiva non verifica una fabbrica. Confronta specifiche, quantità, valuta e resa equivalenti. Richiedi prove di conformità per il mercato di destinazione e verifica indipendentemente i documenti importanti. Le stime di trasporto e dazi non sono preventivi definitivi. Fonti, limiti e azioni a pagamento dipendono dall’account.",
+  "ctaTitle": "Prova la ricerca per foto con Accio",
+  "ctaText": "Allega una foto e inizia confrontando le offerte, non acquistando.",
+  "cta": "Apri Accio",
+  "moreTitle": "Altre guide agli acquisti",
+  "sourceLabel": "Note ufficiali · 25 novembre 2026",
+  "imageAlt": "Verifica fornitori in Accio — illustrazione già presente sul sito",
+  "badge": "Guida pratica",
+  "seoTitle": "Trovare prodotti in Cina da una foto e confrontare fornitori con Accio",
+  "description": "Una foto è un punto di partenza, non una prova di corrispondenza. Trova offerte e verifica specifiche, condizioni di acquisto e costo totale prima di pagare.",
+  "keywords": [
+    "Trovare prodotti in Cina da una foto e confrontare fornitori con Accio",
+    "Accio",
+    "1688"
+  ],
+  "faq": [
+    {
+      "q": "La foto identifica la fabbrica originale?",
+      "a": "Non in modo affidabile da sola. I risultati simili richiedono verifica aziendale, campioni e specifiche."
+    },
+    {
+      "q": "E se prezzo o MOQ non sono disponibili?",
+      "a": "Lascia il dato sconosciuto e chiedi un preventivo scritto. Una stima non è un impegno del fornitore."
+    }
+  ]
+}
