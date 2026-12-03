@@ -47,6 +47,7 @@ import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as BlogAccioSourcingAgentFreeRouteImport } from './routes/blog.accio-sourcing-agent-free'
 import { Route as BlogAccioSourcingExpertFreeEuropeRouteImport } from './routes/blog.accio-sourcing-expert-free-europe'
+import { Route as BlogAccioWorkDecember2026UpdatesRouteImport } from './routes/blog.accio-work-december-2026-updates'
 import { Route as BlogAccioWorkNovember2026UpdatesRouteImport } from './routes/blog.accio-work-november-2026-updates'
 import { Route as BlogAiSupplierNegotiationMoqPriceRouteImport } from './routes/blog.ai-supplier-negotiation-moq-price'
 import { Route as BlogCaseStudySourcingElectronics48HoursRouteImport } from './routes/blog.case-study-sourcing-electronics-48-hours'
@@ -158,6 +159,7 @@ import { Route as ArBlogIndexRouteImport } from './routes/ar.blog.index'
 import { Route as ArBlogSlugRouteImport } from './routes/ar.blog.$slug'
 import { Route as ArBlogAccioSourcingAgentFreeRouteImport } from './routes/ar.blog.accio-sourcing-agent-free'
 import { Route as ArBlogAccioSourcingExpertFreeEuropeRouteImport } from './routes/ar.blog.accio-sourcing-expert-free-europe'
+import { Route as ArBlogAccioWorkDecember2026UpdatesRouteImport } from './routes/ar.blog.accio-work-december-2026-updates'
 import { Route as ArBlogAccioWorkNovember2026UpdatesRouteImport } from './routes/ar.blog.accio-work-november-2026-updates'
 import { Route as ArBlogAiSupplierNegotiationMoqPriceRouteImport } from './routes/ar.blog.ai-supplier-negotiation-moq-price'
 import { Route as ArBlogCaseStudySourcingElectronics48HoursRouteImport } from './routes/ar.blog.case-study-sourcing-electronics-48-hours'
@@ -180,6 +182,7 @@ import { Route as DeBlogIndexRouteImport } from './routes/de.blog.index'
 import { Route as DeBlogSlugRouteImport } from './routes/de.blog.$slug'
 import { Route as DeBlogAccioSourcingAgentFreeRouteImport } from './routes/de.blog.accio-sourcing-agent-free'
 import { Route as DeBlogAccioSourcingExpertFreeEuropeRouteImport } from './routes/de.blog.accio-sourcing-expert-free-europe'
+import { Route as DeBlogAccioWorkDecember2026UpdatesRouteImport } from './routes/de.blog.accio-work-december-2026-updates'
 import { Route as DeBlogAccioWorkNovember2026UpdatesRouteImport } from './routes/de.blog.accio-work-november-2026-updates'
 import { Route as DeBlogAiSupplierNegotiationMoqPriceRouteImport } from './routes/de.blog.ai-supplier-negotiation-moq-price'
 import { Route as DeBlogCaseStudySourcingElectronics48HoursRouteImport } from './routes/de.blog.case-study-sourcing-electronics-48-hours'
@@ -202,6 +205,7 @@ import { Route as EsBlogIndexRouteImport } from './routes/es.blog.index'
 import { Route as EsBlogSlugRouteImport } from './routes/es.blog.$slug'
 import { Route as EsBlogAccioSourcingAgentFreeRouteImport } from './routes/es.blog.accio-sourcing-agent-free'
 import { Route as EsBlogAccioSourcingExpertFreeEuropeRouteImport } from './routes/es.blog.accio-sourcing-expert-free-europe'
+import { Route as EsBlogAccioWorkDecember2026UpdatesRouteImport } from './routes/es.blog.accio-work-december-2026-updates'
 import { Route as EsBlogAccioWorkNovember2026UpdatesRouteImport } from './routes/es.blog.accio-work-november-2026-updates'
 import { Route as EsBlogAiSupplierNegotiationMoqPriceRouteImport } from './routes/es.blog.ai-supplier-negotiation-moq-price'
 import { Route as EsBlogCaseStudySourcingElectronics48HoursRouteImport } from './routes/es.blog.case-study-sourcing-electronics-48-hours'
@@ -224,6 +228,7 @@ import { Route as FrBlogIndexRouteImport } from './routes/fr.blog.index'
 import { Route as FrBlogSlugRouteImport } from './routes/fr.blog.$slug'
 import { Route as FrBlogAccioSourcingAgentFreeRouteImport } from './routes/fr.blog.accio-sourcing-agent-free'
 import { Route as FrBlogAccioSourcingExpertFreeEuropeRouteImport } from './routes/fr.blog.accio-sourcing-expert-free-europe'
+import { Route as FrBlogAccioWorkDecember2026UpdatesRouteImport } from './routes/fr.blog.accio-work-december-2026-updates'
 import { Route as FrBlogAccioWorkNovember2026UpdatesRouteImport } from './routes/fr.blog.accio-work-november-2026-updates'
 import { Route as FrBlogAiSupplierNegotiationMoqPriceRouteImport } from './routes/fr.blog.ai-supplier-negotiation-moq-price'
 import { Route as FrBlogCaseStudySourcingElectronics48HoursRouteImport } from './routes/fr.blog.case-study-sourcing-electronics-48-hours'
@@ -246,6 +251,7 @@ import { Route as HiBlogIndexRouteImport } from './routes/hi.blog.index'
 import { Route as HiBlogSlugRouteImport } from './routes/hi.blog.$slug'
 import { Route as HiBlogAccioSourcingAgentFreeRouteImport } from './routes/hi.blog.accio-sourcing-agent-free'
 import { Route as HiBlogAccioSourcingExpertFreeEuropeRouteImport } from './routes/hi.blog.accio-sourcing-expert-free-europe'
+import { Route as HiBlogAccioWorkDecember2026UpdatesRouteImport } from './routes/hi.blog.accio-work-december-2026-updates'
 import { Route as HiBlogAccioWorkNovember2026UpdatesRouteImport } from './routes/hi.blog.accio-work-november-2026-updates'
 import { Route as HiBlogAiSupplierNegotiationMoqPriceRouteImport } from './routes/hi.blog.ai-supplier-negotiation-moq-price'
 import { Route as HiBlogCaseStudySourcingElectronics48HoursRouteImport } from './routes/hi.blog.case-study-sourcing-electronics-48-hours'
@@ -268,6 +274,7 @@ import { Route as ItBlogIndexRouteImport } from './routes/it.blog.index'
 import { Route as ItBlogSlugRouteImport } from './routes/it.blog.$slug'
 import { Route as ItBlogAccioSourcingAgentFreeRouteImport } from './routes/it.blog.accio-sourcing-agent-free'
 import { Route as ItBlogAccioSourcingExpertFreeEuropeRouteImport } from './routes/it.blog.accio-sourcing-expert-free-europe'
+import { Route as ItBlogAccioWorkDecember2026UpdatesRouteImport } from './routes/it.blog.accio-work-december-2026-updates'
 import { Route as ItBlogAccioWorkNovember2026UpdatesRouteImport } from './routes/it.blog.accio-work-november-2026-updates'
 import { Route as ItBlogAiSupplierNegotiationMoqPriceRouteImport } from './routes/it.blog.ai-supplier-negotiation-moq-price'
 import { Route as ItBlogCaseStudySourcingElectronics48HoursRouteImport } from './routes/it.blog.case-study-sourcing-electronics-48-hours'
@@ -290,6 +297,7 @@ import { Route as PtBlogIndexRouteImport } from './routes/pt.blog.index'
 import { Route as PtBlogSlugRouteImport } from './routes/pt.blog.$slug'
 import { Route as PtBlogAccioSourcingAgentFreeRouteImport } from './routes/pt.blog.accio-sourcing-agent-free'
 import { Route as PtBlogAccioSourcingExpertFreeEuropeRouteImport } from './routes/pt.blog.accio-sourcing-expert-free-europe'
+import { Route as PtBlogAccioWorkDecember2026UpdatesRouteImport } from './routes/pt.blog.accio-work-december-2026-updates'
 import { Route as PtBlogAccioWorkNovember2026UpdatesRouteImport } from './routes/pt.blog.accio-work-november-2026-updates'
 import { Route as PtBlogAiSupplierNegotiationMoqPriceRouteImport } from './routes/pt.blog.ai-supplier-negotiation-moq-price'
 import { Route as PtBlogCaseStudySourcingElectronics48HoursRouteImport } from './routes/pt.blog.case-study-sourcing-electronics-48-hours'
@@ -312,6 +320,7 @@ import { Route as RuBlogIndexRouteImport } from './routes/ru.blog.index'
 import { Route as RuBlogSlugRouteImport } from './routes/ru.blog.$slug'
 import { Route as RuBlogAccioSourcingAgentFreeRouteImport } from './routes/ru.blog.accio-sourcing-agent-free'
 import { Route as RuBlogAccioSourcingExpertFreeEuropeRouteImport } from './routes/ru.blog.accio-sourcing-expert-free-europe'
+import { Route as RuBlogAccioWorkDecember2026UpdatesRouteImport } from './routes/ru.blog.accio-work-december-2026-updates'
 import { Route as RuBlogAccioWorkNovember2026UpdatesRouteImport } from './routes/ru.blog.accio-work-november-2026-updates'
 import { Route as RuBlogAiSupplierNegotiationMoqPriceRouteImport } from './routes/ru.blog.ai-supplier-negotiation-moq-price'
 import { Route as RuBlogCaseStudySourcingElectronics48HoursRouteImport } from './routes/ru.blog.case-study-sourcing-electronics-48-hours'
@@ -335,6 +344,7 @@ import { Route as ZhBlogSlugRouteImport } from './routes/zh.blog.$slug'
 import { Route as ZhBlog1688ZeroExperienceExportGuideRouteImport } from './routes/zh.blog.1688-zero-experience-export-guide'
 import { Route as ZhBlogAccioSourcingAgentFreeRouteImport } from './routes/zh.blog.accio-sourcing-agent-free'
 import { Route as ZhBlogAccioSourcingExpertFreeEuropeRouteImport } from './routes/zh.blog.accio-sourcing-expert-free-europe'
+import { Route as ZhBlogAccioWorkDecember2026UpdatesRouteImport } from './routes/zh.blog.accio-work-december-2026-updates'
 import { Route as ZhBlogAccioWorkNovember2026UpdatesRouteImport } from './routes/zh.blog.accio-work-november-2026-updates'
 import { Route as ZhBlogAiFriendlySupplyFactoryGuideRouteImport } from './routes/zh.blog.ai-friendly-supply-factory-guide'
 import { Route as ZhBlogAiSupplierNegotiationMoqPriceRouteImport } from './routes/zh.blog.ai-supplier-negotiation-moq-price'
@@ -549,6 +559,12 @@ const BlogAccioSourcingExpertFreeEuropeRoute =
   BlogAccioSourcingExpertFreeEuropeRouteImport.update({
     id: '/blog/accio-sourcing-expert-free-europe',
     path: '/blog/accio-sourcing-expert-free-europe',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BlogAccioWorkDecember2026UpdatesRoute =
+  BlogAccioWorkDecember2026UpdatesRouteImport.update({
+    id: '/blog/accio-work-december-2026-updates',
+    path: '/blog/accio-work-december-2026-updates',
     getParentRoute: () => rootRouteImport,
   } as any)
 const BlogAccioWorkNovember2026UpdatesRoute =
@@ -1117,6 +1133,12 @@ const ArBlogAccioSourcingExpertFreeEuropeRoute =
     path: '/blog/accio-sourcing-expert-free-europe',
     getParentRoute: () => ArRoute,
   } as any)
+const ArBlogAccioWorkDecember2026UpdatesRoute =
+  ArBlogAccioWorkDecember2026UpdatesRouteImport.update({
+    id: '/blog/accio-work-december-2026-updates',
+    path: '/blog/accio-work-december-2026-updates',
+    getParentRoute: () => ArRoute,
+  } as any)
 const ArBlogAccioWorkNovember2026UpdatesRoute =
   ArBlogAccioWorkNovember2026UpdatesRouteImport.update({
     id: '/blog/accio-work-november-2026-updates',
@@ -1237,6 +1259,12 @@ const DeBlogAccioSourcingExpertFreeEuropeRoute =
   DeBlogAccioSourcingExpertFreeEuropeRouteImport.update({
     id: '/blog/accio-sourcing-expert-free-europe',
     path: '/blog/accio-sourcing-expert-free-europe',
+    getParentRoute: () => DeRoute,
+  } as any)
+const DeBlogAccioWorkDecember2026UpdatesRoute =
+  DeBlogAccioWorkDecember2026UpdatesRouteImport.update({
+    id: '/blog/accio-work-december-2026-updates',
+    path: '/blog/accio-work-december-2026-updates',
     getParentRoute: () => DeRoute,
   } as any)
 const DeBlogAccioWorkNovember2026UpdatesRoute =
@@ -1361,6 +1389,12 @@ const EsBlogAccioSourcingExpertFreeEuropeRoute =
     path: '/blog/accio-sourcing-expert-free-europe',
     getParentRoute: () => EsRoute,
   } as any)
+const EsBlogAccioWorkDecember2026UpdatesRoute =
+  EsBlogAccioWorkDecember2026UpdatesRouteImport.update({
+    id: '/blog/accio-work-december-2026-updates',
+    path: '/blog/accio-work-december-2026-updates',
+    getParentRoute: () => EsRoute,
+  } as any)
 const EsBlogAccioWorkNovember2026UpdatesRoute =
   EsBlogAccioWorkNovember2026UpdatesRouteImport.update({
     id: '/blog/accio-work-november-2026-updates',
@@ -1481,6 +1515,12 @@ const FrBlogAccioSourcingExpertFreeEuropeRoute =
   FrBlogAccioSourcingExpertFreeEuropeRouteImport.update({
     id: '/blog/accio-sourcing-expert-free-europe',
     path: '/blog/accio-sourcing-expert-free-europe',
+    getParentRoute: () => FrRoute,
+  } as any)
+const FrBlogAccioWorkDecember2026UpdatesRoute =
+  FrBlogAccioWorkDecember2026UpdatesRouteImport.update({
+    id: '/blog/accio-work-december-2026-updates',
+    path: '/blog/accio-work-december-2026-updates',
     getParentRoute: () => FrRoute,
   } as any)
 const FrBlogAccioWorkNovember2026UpdatesRoute =
@@ -1605,6 +1645,12 @@ const HiBlogAccioSourcingExpertFreeEuropeRoute =
     path: '/blog/accio-sourcing-expert-free-europe',
     getParentRoute: () => HiRoute,
   } as any)
+const HiBlogAccioWorkDecember2026UpdatesRoute =
+  HiBlogAccioWorkDecember2026UpdatesRouteImport.update({
+    id: '/blog/accio-work-december-2026-updates',
+    path: '/blog/accio-work-december-2026-updates',
+    getParentRoute: () => HiRoute,
+  } as any)
 const HiBlogAccioWorkNovember2026UpdatesRoute =
   HiBlogAccioWorkNovember2026UpdatesRouteImport.update({
     id: '/blog/accio-work-november-2026-updates',
@@ -1725,6 +1771,12 @@ const ItBlogAccioSourcingExpertFreeEuropeRoute =
   ItBlogAccioSourcingExpertFreeEuropeRouteImport.update({
     id: '/blog/accio-sourcing-expert-free-europe',
     path: '/blog/accio-sourcing-expert-free-europe',
+    getParentRoute: () => ItRoute,
+  } as any)
+const ItBlogAccioWorkDecember2026UpdatesRoute =
+  ItBlogAccioWorkDecember2026UpdatesRouteImport.update({
+    id: '/blog/accio-work-december-2026-updates',
+    path: '/blog/accio-work-december-2026-updates',
     getParentRoute: () => ItRoute,
   } as any)
 const ItBlogAccioWorkNovember2026UpdatesRoute =
@@ -1849,6 +1901,12 @@ const PtBlogAccioSourcingExpertFreeEuropeRoute =
     path: '/blog/accio-sourcing-expert-free-europe',
     getParentRoute: () => PtRoute,
   } as any)
+const PtBlogAccioWorkDecember2026UpdatesRoute =
+  PtBlogAccioWorkDecember2026UpdatesRouteImport.update({
+    id: '/blog/accio-work-december-2026-updates',
+    path: '/blog/accio-work-december-2026-updates',
+    getParentRoute: () => PtRoute,
+  } as any)
 const PtBlogAccioWorkNovember2026UpdatesRoute =
   PtBlogAccioWorkNovember2026UpdatesRouteImport.update({
     id: '/blog/accio-work-november-2026-updates',
@@ -1969,6 +2027,12 @@ const RuBlogAccioSourcingExpertFreeEuropeRoute =
   RuBlogAccioSourcingExpertFreeEuropeRouteImport.update({
     id: '/blog/accio-sourcing-expert-free-europe',
     path: '/blog/accio-sourcing-expert-free-europe',
+    getParentRoute: () => RuRoute,
+  } as any)
+const RuBlogAccioWorkDecember2026UpdatesRoute =
+  RuBlogAccioWorkDecember2026UpdatesRouteImport.update({
+    id: '/blog/accio-work-december-2026-updates',
+    path: '/blog/accio-work-december-2026-updates',
     getParentRoute: () => RuRoute,
   } as any)
 const RuBlogAccioWorkNovember2026UpdatesRoute =
@@ -2097,6 +2161,12 @@ const ZhBlogAccioSourcingExpertFreeEuropeRoute =
   ZhBlogAccioSourcingExpertFreeEuropeRouteImport.update({
     id: '/blog/accio-sourcing-expert-free-europe',
     path: '/blog/accio-sourcing-expert-free-europe',
+    getParentRoute: () => ZhRoute,
+  } as any)
+const ZhBlogAccioWorkDecember2026UpdatesRoute =
+  ZhBlogAccioWorkDecember2026UpdatesRouteImport.update({
+    id: '/blog/accio-work-december-2026-updates',
+    path: '/blog/accio-work-december-2026-updates',
     getParentRoute: () => ZhRoute,
   } as any)
 const ZhBlogAccioWorkNovember2026UpdatesRoute =
@@ -2265,6 +2335,7 @@ export interface FileRoutesByFullPath {
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/accio-sourcing-agent-free': typeof BlogAccioSourcingAgentFreeRoute
   '/blog/accio-sourcing-expert-free-europe': typeof BlogAccioSourcingExpertFreeEuropeRoute
+  '/blog/accio-work-december-2026-updates': typeof BlogAccioWorkDecember2026UpdatesRoute
   '/blog/accio-work-november-2026-updates': typeof BlogAccioWorkNovember2026UpdatesRoute
   '/blog/ai-supplier-negotiation-moq-price': typeof BlogAiSupplierNegotiationMoqPriceRoute
   '/blog/case-study-sourcing-electronics-48-hours': typeof BlogCaseStudySourcingElectronics48HoursRoute
@@ -2377,6 +2448,7 @@ export interface FileRoutesByFullPath {
   '/ar/blog/$slug': typeof ArBlogSlugRoute
   '/ar/blog/accio-sourcing-agent-free': typeof ArBlogAccioSourcingAgentFreeRoute
   '/ar/blog/accio-sourcing-expert-free-europe': typeof ArBlogAccioSourcingExpertFreeEuropeRoute
+  '/ar/blog/accio-work-december-2026-updates': typeof ArBlogAccioWorkDecember2026UpdatesRoute
   '/ar/blog/accio-work-november-2026-updates': typeof ArBlogAccioWorkNovember2026UpdatesRoute
   '/ar/blog/ai-supplier-negotiation-moq-price': typeof ArBlogAiSupplierNegotiationMoqPriceRoute
   '/ar/blog/case-study-sourcing-electronics-48-hours': typeof ArBlogCaseStudySourcingElectronics48HoursRoute
@@ -2395,6 +2467,7 @@ export interface FileRoutesByFullPath {
   '/de/blog/$slug': typeof DeBlogSlugRoute
   '/de/blog/accio-sourcing-agent-free': typeof DeBlogAccioSourcingAgentFreeRoute
   '/de/blog/accio-sourcing-expert-free-europe': typeof DeBlogAccioSourcingExpertFreeEuropeRoute
+  '/de/blog/accio-work-december-2026-updates': typeof DeBlogAccioWorkDecember2026UpdatesRoute
   '/de/blog/accio-work-november-2026-updates': typeof DeBlogAccioWorkNovember2026UpdatesRoute
   '/de/blog/ai-supplier-negotiation-moq-price': typeof DeBlogAiSupplierNegotiationMoqPriceRoute
   '/de/blog/case-study-sourcing-electronics-48-hours': typeof DeBlogCaseStudySourcingElectronics48HoursRoute
@@ -2413,6 +2486,7 @@ export interface FileRoutesByFullPath {
   '/es/blog/$slug': typeof EsBlogSlugRoute
   '/es/blog/accio-sourcing-agent-free': typeof EsBlogAccioSourcingAgentFreeRoute
   '/es/blog/accio-sourcing-expert-free-europe': typeof EsBlogAccioSourcingExpertFreeEuropeRoute
+  '/es/blog/accio-work-december-2026-updates': typeof EsBlogAccioWorkDecember2026UpdatesRoute
   '/es/blog/accio-work-november-2026-updates': typeof EsBlogAccioWorkNovember2026UpdatesRoute
   '/es/blog/ai-supplier-negotiation-moq-price': typeof EsBlogAiSupplierNegotiationMoqPriceRoute
   '/es/blog/case-study-sourcing-electronics-48-hours': typeof EsBlogCaseStudySourcingElectronics48HoursRoute
@@ -2431,6 +2505,7 @@ export interface FileRoutesByFullPath {
   '/fr/blog/$slug': typeof FrBlogSlugRoute
   '/fr/blog/accio-sourcing-agent-free': typeof FrBlogAccioSourcingAgentFreeRoute
   '/fr/blog/accio-sourcing-expert-free-europe': typeof FrBlogAccioSourcingExpertFreeEuropeRoute
+  '/fr/blog/accio-work-december-2026-updates': typeof FrBlogAccioWorkDecember2026UpdatesRoute
   '/fr/blog/accio-work-november-2026-updates': typeof FrBlogAccioWorkNovember2026UpdatesRoute
   '/fr/blog/ai-supplier-negotiation-moq-price': typeof FrBlogAiSupplierNegotiationMoqPriceRoute
   '/fr/blog/case-study-sourcing-electronics-48-hours': typeof FrBlogCaseStudySourcingElectronics48HoursRoute
@@ -2449,6 +2524,7 @@ export interface FileRoutesByFullPath {
   '/hi/blog/$slug': typeof HiBlogSlugRoute
   '/hi/blog/accio-sourcing-agent-free': typeof HiBlogAccioSourcingAgentFreeRoute
   '/hi/blog/accio-sourcing-expert-free-europe': typeof HiBlogAccioSourcingExpertFreeEuropeRoute
+  '/hi/blog/accio-work-december-2026-updates': typeof HiBlogAccioWorkDecember2026UpdatesRoute
   '/hi/blog/accio-work-november-2026-updates': typeof HiBlogAccioWorkNovember2026UpdatesRoute
   '/hi/blog/ai-supplier-negotiation-moq-price': typeof HiBlogAiSupplierNegotiationMoqPriceRoute
   '/hi/blog/case-study-sourcing-electronics-48-hours': typeof HiBlogCaseStudySourcingElectronics48HoursRoute
@@ -2467,6 +2543,7 @@ export interface FileRoutesByFullPath {
   '/it/blog/$slug': typeof ItBlogSlugRoute
   '/it/blog/accio-sourcing-agent-free': typeof ItBlogAccioSourcingAgentFreeRoute
   '/it/blog/accio-sourcing-expert-free-europe': typeof ItBlogAccioSourcingExpertFreeEuropeRoute
+  '/it/blog/accio-work-december-2026-updates': typeof ItBlogAccioWorkDecember2026UpdatesRoute
   '/it/blog/accio-work-november-2026-updates': typeof ItBlogAccioWorkNovember2026UpdatesRoute
   '/it/blog/ai-supplier-negotiation-moq-price': typeof ItBlogAiSupplierNegotiationMoqPriceRoute
   '/it/blog/case-study-sourcing-electronics-48-hours': typeof ItBlogCaseStudySourcingElectronics48HoursRoute
@@ -2485,6 +2562,7 @@ export interface FileRoutesByFullPath {
   '/pt/blog/$slug': typeof PtBlogSlugRoute
   '/pt/blog/accio-sourcing-agent-free': typeof PtBlogAccioSourcingAgentFreeRoute
   '/pt/blog/accio-sourcing-expert-free-europe': typeof PtBlogAccioSourcingExpertFreeEuropeRoute
+  '/pt/blog/accio-work-december-2026-updates': typeof PtBlogAccioWorkDecember2026UpdatesRoute
   '/pt/blog/accio-work-november-2026-updates': typeof PtBlogAccioWorkNovember2026UpdatesRoute
   '/pt/blog/ai-supplier-negotiation-moq-price': typeof PtBlogAiSupplierNegotiationMoqPriceRoute
   '/pt/blog/case-study-sourcing-electronics-48-hours': typeof PtBlogCaseStudySourcingElectronics48HoursRoute
@@ -2503,6 +2581,7 @@ export interface FileRoutesByFullPath {
   '/ru/blog/$slug': typeof RuBlogSlugRoute
   '/ru/blog/accio-sourcing-agent-free': typeof RuBlogAccioSourcingAgentFreeRoute
   '/ru/blog/accio-sourcing-expert-free-europe': typeof RuBlogAccioSourcingExpertFreeEuropeRoute
+  '/ru/blog/accio-work-december-2026-updates': typeof RuBlogAccioWorkDecember2026UpdatesRoute
   '/ru/blog/accio-work-november-2026-updates': typeof RuBlogAccioWorkNovember2026UpdatesRoute
   '/ru/blog/ai-supplier-negotiation-moq-price': typeof RuBlogAiSupplierNegotiationMoqPriceRoute
   '/ru/blog/case-study-sourcing-electronics-48-hours': typeof RuBlogCaseStudySourcingElectronics48HoursRoute
@@ -2522,6 +2601,7 @@ export interface FileRoutesByFullPath {
   '/zh/blog/1688-zero-experience-export-guide': typeof ZhBlog1688ZeroExperienceExportGuideRoute
   '/zh/blog/accio-sourcing-agent-free': typeof ZhBlogAccioSourcingAgentFreeRoute
   '/zh/blog/accio-sourcing-expert-free-europe': typeof ZhBlogAccioSourcingExpertFreeEuropeRoute
+  '/zh/blog/accio-work-december-2026-updates': typeof ZhBlogAccioWorkDecember2026UpdatesRoute
   '/zh/blog/accio-work-november-2026-updates': typeof ZhBlogAccioWorkNovember2026UpdatesRoute
   '/zh/blog/ai-friendly-supply-factory-guide': typeof ZhBlogAiFriendlySupplyFactoryGuideRoute
   '/zh/blog/ai-supplier-negotiation-moq-price': typeof ZhBlogAiSupplierNegotiationMoqPriceRoute
@@ -2607,6 +2687,7 @@ export interface FileRoutesByTo {
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/accio-sourcing-agent-free': typeof BlogAccioSourcingAgentFreeRoute
   '/blog/accio-sourcing-expert-free-europe': typeof BlogAccioSourcingExpertFreeEuropeRoute
+  '/blog/accio-work-december-2026-updates': typeof BlogAccioWorkDecember2026UpdatesRoute
   '/blog/accio-work-november-2026-updates': typeof BlogAccioWorkNovember2026UpdatesRoute
   '/blog/ai-supplier-negotiation-moq-price': typeof BlogAiSupplierNegotiationMoqPriceRoute
   '/blog/case-study-sourcing-electronics-48-hours': typeof BlogCaseStudySourcingElectronics48HoursRoute
@@ -2719,6 +2800,7 @@ export interface FileRoutesByTo {
   '/ar/blog/$slug': typeof ArBlogSlugRoute
   '/ar/blog/accio-sourcing-agent-free': typeof ArBlogAccioSourcingAgentFreeRoute
   '/ar/blog/accio-sourcing-expert-free-europe': typeof ArBlogAccioSourcingExpertFreeEuropeRoute
+  '/ar/blog/accio-work-december-2026-updates': typeof ArBlogAccioWorkDecember2026UpdatesRoute
   '/ar/blog/accio-work-november-2026-updates': typeof ArBlogAccioWorkNovember2026UpdatesRoute
   '/ar/blog/ai-supplier-negotiation-moq-price': typeof ArBlogAiSupplierNegotiationMoqPriceRoute
   '/ar/blog/case-study-sourcing-electronics-48-hours': typeof ArBlogCaseStudySourcingElectronics48HoursRoute
@@ -2737,6 +2819,7 @@ export interface FileRoutesByTo {
   '/de/blog/$slug': typeof DeBlogSlugRoute
   '/de/blog/accio-sourcing-agent-free': typeof DeBlogAccioSourcingAgentFreeRoute
   '/de/blog/accio-sourcing-expert-free-europe': typeof DeBlogAccioSourcingExpertFreeEuropeRoute
+  '/de/blog/accio-work-december-2026-updates': typeof DeBlogAccioWorkDecember2026UpdatesRoute
   '/de/blog/accio-work-november-2026-updates': typeof DeBlogAccioWorkNovember2026UpdatesRoute
   '/de/blog/ai-supplier-negotiation-moq-price': typeof DeBlogAiSupplierNegotiationMoqPriceRoute
   '/de/blog/case-study-sourcing-electronics-48-hours': typeof DeBlogCaseStudySourcingElectronics48HoursRoute
@@ -2755,6 +2838,7 @@ export interface FileRoutesByTo {
   '/es/blog/$slug': typeof EsBlogSlugRoute
   '/es/blog/accio-sourcing-agent-free': typeof EsBlogAccioSourcingAgentFreeRoute
   '/es/blog/accio-sourcing-expert-free-europe': typeof EsBlogAccioSourcingExpertFreeEuropeRoute
+  '/es/blog/accio-work-december-2026-updates': typeof EsBlogAccioWorkDecember2026UpdatesRoute
   '/es/blog/accio-work-november-2026-updates': typeof EsBlogAccioWorkNovember2026UpdatesRoute
   '/es/blog/ai-supplier-negotiation-moq-price': typeof EsBlogAiSupplierNegotiationMoqPriceRoute
   '/es/blog/case-study-sourcing-electronics-48-hours': typeof EsBlogCaseStudySourcingElectronics48HoursRoute
@@ -2773,6 +2857,7 @@ export interface FileRoutesByTo {
   '/fr/blog/$slug': typeof FrBlogSlugRoute
   '/fr/blog/accio-sourcing-agent-free': typeof FrBlogAccioSourcingAgentFreeRoute
   '/fr/blog/accio-sourcing-expert-free-europe': typeof FrBlogAccioSourcingExpertFreeEuropeRoute
+  '/fr/blog/accio-work-december-2026-updates': typeof FrBlogAccioWorkDecember2026UpdatesRoute
   '/fr/blog/accio-work-november-2026-updates': typeof FrBlogAccioWorkNovember2026UpdatesRoute
   '/fr/blog/ai-supplier-negotiation-moq-price': typeof FrBlogAiSupplierNegotiationMoqPriceRoute
   '/fr/blog/case-study-sourcing-electronics-48-hours': typeof FrBlogCaseStudySourcingElectronics48HoursRoute
@@ -2791,6 +2876,7 @@ export interface FileRoutesByTo {
   '/hi/blog/$slug': typeof HiBlogSlugRoute
   '/hi/blog/accio-sourcing-agent-free': typeof HiBlogAccioSourcingAgentFreeRoute
   '/hi/blog/accio-sourcing-expert-free-europe': typeof HiBlogAccioSourcingExpertFreeEuropeRoute
+  '/hi/blog/accio-work-december-2026-updates': typeof HiBlogAccioWorkDecember2026UpdatesRoute
   '/hi/blog/accio-work-november-2026-updates': typeof HiBlogAccioWorkNovember2026UpdatesRoute
   '/hi/blog/ai-supplier-negotiation-moq-price': typeof HiBlogAiSupplierNegotiationMoqPriceRoute
   '/hi/blog/case-study-sourcing-electronics-48-hours': typeof HiBlogCaseStudySourcingElectronics48HoursRoute
@@ -2809,6 +2895,7 @@ export interface FileRoutesByTo {
   '/it/blog/$slug': typeof ItBlogSlugRoute
   '/it/blog/accio-sourcing-agent-free': typeof ItBlogAccioSourcingAgentFreeRoute
   '/it/blog/accio-sourcing-expert-free-europe': typeof ItBlogAccioSourcingExpertFreeEuropeRoute
+  '/it/blog/accio-work-december-2026-updates': typeof ItBlogAccioWorkDecember2026UpdatesRoute
   '/it/blog/accio-work-november-2026-updates': typeof ItBlogAccioWorkNovember2026UpdatesRoute
   '/it/blog/ai-supplier-negotiation-moq-price': typeof ItBlogAiSupplierNegotiationMoqPriceRoute
   '/it/blog/case-study-sourcing-electronics-48-hours': typeof ItBlogCaseStudySourcingElectronics48HoursRoute
@@ -2827,6 +2914,7 @@ export interface FileRoutesByTo {
   '/pt/blog/$slug': typeof PtBlogSlugRoute
   '/pt/blog/accio-sourcing-agent-free': typeof PtBlogAccioSourcingAgentFreeRoute
   '/pt/blog/accio-sourcing-expert-free-europe': typeof PtBlogAccioSourcingExpertFreeEuropeRoute
+  '/pt/blog/accio-work-december-2026-updates': typeof PtBlogAccioWorkDecember2026UpdatesRoute
   '/pt/blog/accio-work-november-2026-updates': typeof PtBlogAccioWorkNovember2026UpdatesRoute
   '/pt/blog/ai-supplier-negotiation-moq-price': typeof PtBlogAiSupplierNegotiationMoqPriceRoute
   '/pt/blog/case-study-sourcing-electronics-48-hours': typeof PtBlogCaseStudySourcingElectronics48HoursRoute
@@ -2845,6 +2933,7 @@ export interface FileRoutesByTo {
   '/ru/blog/$slug': typeof RuBlogSlugRoute
   '/ru/blog/accio-sourcing-agent-free': typeof RuBlogAccioSourcingAgentFreeRoute
   '/ru/blog/accio-sourcing-expert-free-europe': typeof RuBlogAccioSourcingExpertFreeEuropeRoute
+  '/ru/blog/accio-work-december-2026-updates': typeof RuBlogAccioWorkDecember2026UpdatesRoute
   '/ru/blog/accio-work-november-2026-updates': typeof RuBlogAccioWorkNovember2026UpdatesRoute
   '/ru/blog/ai-supplier-negotiation-moq-price': typeof RuBlogAiSupplierNegotiationMoqPriceRoute
   '/ru/blog/case-study-sourcing-electronics-48-hours': typeof RuBlogCaseStudySourcingElectronics48HoursRoute
@@ -2864,6 +2953,7 @@ export interface FileRoutesByTo {
   '/zh/blog/1688-zero-experience-export-guide': typeof ZhBlog1688ZeroExperienceExportGuideRoute
   '/zh/blog/accio-sourcing-agent-free': typeof ZhBlogAccioSourcingAgentFreeRoute
   '/zh/blog/accio-sourcing-expert-free-europe': typeof ZhBlogAccioSourcingExpertFreeEuropeRoute
+  '/zh/blog/accio-work-december-2026-updates': typeof ZhBlogAccioWorkDecember2026UpdatesRoute
   '/zh/blog/accio-work-november-2026-updates': typeof ZhBlogAccioWorkNovember2026UpdatesRoute
   '/zh/blog/ai-friendly-supply-factory-guide': typeof ZhBlogAiFriendlySupplyFactoryGuideRoute
   '/zh/blog/ai-supplier-negotiation-moq-price': typeof ZhBlogAiSupplierNegotiationMoqPriceRoute
@@ -2959,6 +3049,7 @@ export interface FileRoutesById {
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/accio-sourcing-agent-free': typeof BlogAccioSourcingAgentFreeRoute
   '/blog/accio-sourcing-expert-free-europe': typeof BlogAccioSourcingExpertFreeEuropeRoute
+  '/blog/accio-work-december-2026-updates': typeof BlogAccioWorkDecember2026UpdatesRoute
   '/blog/accio-work-november-2026-updates': typeof BlogAccioWorkNovember2026UpdatesRoute
   '/blog/ai-supplier-negotiation-moq-price': typeof BlogAiSupplierNegotiationMoqPriceRoute
   '/blog/case-study-sourcing-electronics-48-hours': typeof BlogCaseStudySourcingElectronics48HoursRoute
@@ -3071,6 +3162,7 @@ export interface FileRoutesById {
   '/ar/blog/$slug': typeof ArBlogSlugRoute
   '/ar/blog/accio-sourcing-agent-free': typeof ArBlogAccioSourcingAgentFreeRoute
   '/ar/blog/accio-sourcing-expert-free-europe': typeof ArBlogAccioSourcingExpertFreeEuropeRoute
+  '/ar/blog/accio-work-december-2026-updates': typeof ArBlogAccioWorkDecember2026UpdatesRoute
   '/ar/blog/accio-work-november-2026-updates': typeof ArBlogAccioWorkNovember2026UpdatesRoute
   '/ar/blog/ai-supplier-negotiation-moq-price': typeof ArBlogAiSupplierNegotiationMoqPriceRoute
   '/ar/blog/case-study-sourcing-electronics-48-hours': typeof ArBlogCaseStudySourcingElectronics48HoursRoute
@@ -3089,6 +3181,7 @@ export interface FileRoutesById {
   '/de/blog/$slug': typeof DeBlogSlugRoute
   '/de/blog/accio-sourcing-agent-free': typeof DeBlogAccioSourcingAgentFreeRoute
   '/de/blog/accio-sourcing-expert-free-europe': typeof DeBlogAccioSourcingExpertFreeEuropeRoute
+  '/de/blog/accio-work-december-2026-updates': typeof DeBlogAccioWorkDecember2026UpdatesRoute
   '/de/blog/accio-work-november-2026-updates': typeof DeBlogAccioWorkNovember2026UpdatesRoute
   '/de/blog/ai-supplier-negotiation-moq-price': typeof DeBlogAiSupplierNegotiationMoqPriceRoute
   '/de/blog/case-study-sourcing-electronics-48-hours': typeof DeBlogCaseStudySourcingElectronics48HoursRoute
@@ -3107,6 +3200,7 @@ export interface FileRoutesById {
   '/es/blog/$slug': typeof EsBlogSlugRoute
   '/es/blog/accio-sourcing-agent-free': typeof EsBlogAccioSourcingAgentFreeRoute
   '/es/blog/accio-sourcing-expert-free-europe': typeof EsBlogAccioSourcingExpertFreeEuropeRoute
+  '/es/blog/accio-work-december-2026-updates': typeof EsBlogAccioWorkDecember2026UpdatesRoute
   '/es/blog/accio-work-november-2026-updates': typeof EsBlogAccioWorkNovember2026UpdatesRoute
   '/es/blog/ai-supplier-negotiation-moq-price': typeof EsBlogAiSupplierNegotiationMoqPriceRoute
   '/es/blog/case-study-sourcing-electronics-48-hours': typeof EsBlogCaseStudySourcingElectronics48HoursRoute
@@ -3125,6 +3219,7 @@ export interface FileRoutesById {
   '/fr/blog/$slug': typeof FrBlogSlugRoute
   '/fr/blog/accio-sourcing-agent-free': typeof FrBlogAccioSourcingAgentFreeRoute
   '/fr/blog/accio-sourcing-expert-free-europe': typeof FrBlogAccioSourcingExpertFreeEuropeRoute
+  '/fr/blog/accio-work-december-2026-updates': typeof FrBlogAccioWorkDecember2026UpdatesRoute
   '/fr/blog/accio-work-november-2026-updates': typeof FrBlogAccioWorkNovember2026UpdatesRoute
   '/fr/blog/ai-supplier-negotiation-moq-price': typeof FrBlogAiSupplierNegotiationMoqPriceRoute
   '/fr/blog/case-study-sourcing-electronics-48-hours': typeof FrBlogCaseStudySourcingElectronics48HoursRoute
@@ -3143,6 +3238,7 @@ export interface FileRoutesById {
   '/hi/blog/$slug': typeof HiBlogSlugRoute
   '/hi/blog/accio-sourcing-agent-free': typeof HiBlogAccioSourcingAgentFreeRoute
   '/hi/blog/accio-sourcing-expert-free-europe': typeof HiBlogAccioSourcingExpertFreeEuropeRoute
+  '/hi/blog/accio-work-december-2026-updates': typeof HiBlogAccioWorkDecember2026UpdatesRoute
   '/hi/blog/accio-work-november-2026-updates': typeof HiBlogAccioWorkNovember2026UpdatesRoute
   '/hi/blog/ai-supplier-negotiation-moq-price': typeof HiBlogAiSupplierNegotiationMoqPriceRoute
   '/hi/blog/case-study-sourcing-electronics-48-hours': typeof HiBlogCaseStudySourcingElectronics48HoursRoute
@@ -3161,6 +3257,7 @@ export interface FileRoutesById {
   '/it/blog/$slug': typeof ItBlogSlugRoute
   '/it/blog/accio-sourcing-agent-free': typeof ItBlogAccioSourcingAgentFreeRoute
   '/it/blog/accio-sourcing-expert-free-europe': typeof ItBlogAccioSourcingExpertFreeEuropeRoute
+  '/it/blog/accio-work-december-2026-updates': typeof ItBlogAccioWorkDecember2026UpdatesRoute
   '/it/blog/accio-work-november-2026-updates': typeof ItBlogAccioWorkNovember2026UpdatesRoute
   '/it/blog/ai-supplier-negotiation-moq-price': typeof ItBlogAiSupplierNegotiationMoqPriceRoute
   '/it/blog/case-study-sourcing-electronics-48-hours': typeof ItBlogCaseStudySourcingElectronics48HoursRoute
@@ -3179,6 +3276,7 @@ export interface FileRoutesById {
   '/pt/blog/$slug': typeof PtBlogSlugRoute
   '/pt/blog/accio-sourcing-agent-free': typeof PtBlogAccioSourcingAgentFreeRoute
   '/pt/blog/accio-sourcing-expert-free-europe': typeof PtBlogAccioSourcingExpertFreeEuropeRoute
+  '/pt/blog/accio-work-december-2026-updates': typeof PtBlogAccioWorkDecember2026UpdatesRoute
   '/pt/blog/accio-work-november-2026-updates': typeof PtBlogAccioWorkNovember2026UpdatesRoute
   '/pt/blog/ai-supplier-negotiation-moq-price': typeof PtBlogAiSupplierNegotiationMoqPriceRoute
   '/pt/blog/case-study-sourcing-electronics-48-hours': typeof PtBlogCaseStudySourcingElectronics48HoursRoute
@@ -3197,6 +3295,7 @@ export interface FileRoutesById {
   '/ru/blog/$slug': typeof RuBlogSlugRoute
   '/ru/blog/accio-sourcing-agent-free': typeof RuBlogAccioSourcingAgentFreeRoute
   '/ru/blog/accio-sourcing-expert-free-europe': typeof RuBlogAccioSourcingExpertFreeEuropeRoute
+  '/ru/blog/accio-work-december-2026-updates': typeof RuBlogAccioWorkDecember2026UpdatesRoute
   '/ru/blog/accio-work-november-2026-updates': typeof RuBlogAccioWorkNovember2026UpdatesRoute
   '/ru/blog/ai-supplier-negotiation-moq-price': typeof RuBlogAiSupplierNegotiationMoqPriceRoute
   '/ru/blog/case-study-sourcing-electronics-48-hours': typeof RuBlogCaseStudySourcingElectronics48HoursRoute
@@ -3216,6 +3315,7 @@ export interface FileRoutesById {
   '/zh/blog/1688-zero-experience-export-guide': typeof ZhBlog1688ZeroExperienceExportGuideRoute
   '/zh/blog/accio-sourcing-agent-free': typeof ZhBlogAccioSourcingAgentFreeRoute
   '/zh/blog/accio-sourcing-expert-free-europe': typeof ZhBlogAccioSourcingExpertFreeEuropeRoute
+  '/zh/blog/accio-work-december-2026-updates': typeof ZhBlogAccioWorkDecember2026UpdatesRoute
   '/zh/blog/accio-work-november-2026-updates': typeof ZhBlogAccioWorkNovember2026UpdatesRoute
   '/zh/blog/ai-friendly-supply-factory-guide': typeof ZhBlogAiFriendlySupplyFactoryGuideRoute
   '/zh/blog/ai-supplier-negotiation-moq-price': typeof ZhBlogAiSupplierNegotiationMoqPriceRoute
@@ -3312,6 +3412,7 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/blog/accio-sourcing-agent-free'
     | '/blog/accio-sourcing-expert-free-europe'
+    | '/blog/accio-work-december-2026-updates'
     | '/blog/accio-work-november-2026-updates'
     | '/blog/ai-supplier-negotiation-moq-price'
     | '/blog/case-study-sourcing-electronics-48-hours'
@@ -3424,6 +3525,7 @@ export interface FileRouteTypes {
     | '/ar/blog/$slug'
     | '/ar/blog/accio-sourcing-agent-free'
     | '/ar/blog/accio-sourcing-expert-free-europe'
+    | '/ar/blog/accio-work-december-2026-updates'
     | '/ar/blog/accio-work-november-2026-updates'
     | '/ar/blog/ai-supplier-negotiation-moq-price'
     | '/ar/blog/case-study-sourcing-electronics-48-hours'
@@ -3442,6 +3544,7 @@ export interface FileRouteTypes {
     | '/de/blog/$slug'
     | '/de/blog/accio-sourcing-agent-free'
     | '/de/blog/accio-sourcing-expert-free-europe'
+    | '/de/blog/accio-work-december-2026-updates'
     | '/de/blog/accio-work-november-2026-updates'
     | '/de/blog/ai-supplier-negotiation-moq-price'
     | '/de/blog/case-study-sourcing-electronics-48-hours'
@@ -3460,6 +3563,7 @@ export interface FileRouteTypes {
     | '/es/blog/$slug'
     | '/es/blog/accio-sourcing-agent-free'
     | '/es/blog/accio-sourcing-expert-free-europe'
+    | '/es/blog/accio-work-december-2026-updates'
     | '/es/blog/accio-work-november-2026-updates'
     | '/es/blog/ai-supplier-negotiation-moq-price'
     | '/es/blog/case-study-sourcing-electronics-48-hours'
@@ -3478,6 +3582,7 @@ export interface FileRouteTypes {
     | '/fr/blog/$slug'
     | '/fr/blog/accio-sourcing-agent-free'
     | '/fr/blog/accio-sourcing-expert-free-europe'
+    | '/fr/blog/accio-work-december-2026-updates'
     | '/fr/blog/accio-work-november-2026-updates'
     | '/fr/blog/ai-supplier-negotiation-moq-price'
     | '/fr/blog/case-study-sourcing-electronics-48-hours'
@@ -3496,6 +3601,7 @@ export interface FileRouteTypes {
     | '/hi/blog/$slug'
     | '/hi/blog/accio-sourcing-agent-free'
     | '/hi/blog/accio-sourcing-expert-free-europe'
+    | '/hi/blog/accio-work-december-2026-updates'
     | '/hi/blog/accio-work-november-2026-updates'
     | '/hi/blog/ai-supplier-negotiation-moq-price'
     | '/hi/blog/case-study-sourcing-electronics-48-hours'
@@ -3514,6 +3620,7 @@ export interface FileRouteTypes {
     | '/it/blog/$slug'
     | '/it/blog/accio-sourcing-agent-free'
     | '/it/blog/accio-sourcing-expert-free-europe'
+    | '/it/blog/accio-work-december-2026-updates'
     | '/it/blog/accio-work-november-2026-updates'
     | '/it/blog/ai-supplier-negotiation-moq-price'
     | '/it/blog/case-study-sourcing-electronics-48-hours'
@@ -3532,6 +3639,7 @@ export interface FileRouteTypes {
     | '/pt/blog/$slug'
     | '/pt/blog/accio-sourcing-agent-free'
     | '/pt/blog/accio-sourcing-expert-free-europe'
+    | '/pt/blog/accio-work-december-2026-updates'
     | '/pt/blog/accio-work-november-2026-updates'
     | '/pt/blog/ai-supplier-negotiation-moq-price'
     | '/pt/blog/case-study-sourcing-electronics-48-hours'
@@ -3550,6 +3658,7 @@ export interface FileRouteTypes {
     | '/ru/blog/$slug'
     | '/ru/blog/accio-sourcing-agent-free'
     | '/ru/blog/accio-sourcing-expert-free-europe'
+    | '/ru/blog/accio-work-december-2026-updates'
     | '/ru/blog/accio-work-november-2026-updates'
     | '/ru/blog/ai-supplier-negotiation-moq-price'
     | '/ru/blog/case-study-sourcing-electronics-48-hours'
@@ -3569,6 +3678,7 @@ export interface FileRouteTypes {
     | '/zh/blog/1688-zero-experience-export-guide'
     | '/zh/blog/accio-sourcing-agent-free'
     | '/zh/blog/accio-sourcing-expert-free-europe'
+    | '/zh/blog/accio-work-december-2026-updates'
     | '/zh/blog/accio-work-november-2026-updates'
     | '/zh/blog/ai-friendly-supply-factory-guide'
     | '/zh/blog/ai-supplier-negotiation-moq-price'
@@ -3654,6 +3764,7 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/blog/accio-sourcing-agent-free'
     | '/blog/accio-sourcing-expert-free-europe'
+    | '/blog/accio-work-december-2026-updates'
     | '/blog/accio-work-november-2026-updates'
     | '/blog/ai-supplier-negotiation-moq-price'
     | '/blog/case-study-sourcing-electronics-48-hours'
@@ -3766,6 +3877,7 @@ export interface FileRouteTypes {
     | '/ar/blog/$slug'
     | '/ar/blog/accio-sourcing-agent-free'
     | '/ar/blog/accio-sourcing-expert-free-europe'
+    | '/ar/blog/accio-work-december-2026-updates'
     | '/ar/blog/accio-work-november-2026-updates'
     | '/ar/blog/ai-supplier-negotiation-moq-price'
     | '/ar/blog/case-study-sourcing-electronics-48-hours'
@@ -3784,6 +3896,7 @@ export interface FileRouteTypes {
     | '/de/blog/$slug'
     | '/de/blog/accio-sourcing-agent-free'
     | '/de/blog/accio-sourcing-expert-free-europe'
+    | '/de/blog/accio-work-december-2026-updates'
     | '/de/blog/accio-work-november-2026-updates'
     | '/de/blog/ai-supplier-negotiation-moq-price'
     | '/de/blog/case-study-sourcing-electronics-48-hours'
@@ -3802,6 +3915,7 @@ export interface FileRouteTypes {
     | '/es/blog/$slug'
     | '/es/blog/accio-sourcing-agent-free'
     | '/es/blog/accio-sourcing-expert-free-europe'
+    | '/es/blog/accio-work-december-2026-updates'
     | '/es/blog/accio-work-november-2026-updates'
     | '/es/blog/ai-supplier-negotiation-moq-price'
     | '/es/blog/case-study-sourcing-electronics-48-hours'
@@ -3820,6 +3934,7 @@ export interface FileRouteTypes {
     | '/fr/blog/$slug'
     | '/fr/blog/accio-sourcing-agent-free'
     | '/fr/blog/accio-sourcing-expert-free-europe'
+    | '/fr/blog/accio-work-december-2026-updates'
     | '/fr/blog/accio-work-november-2026-updates'
     | '/fr/blog/ai-supplier-negotiation-moq-price'
     | '/fr/blog/case-study-sourcing-electronics-48-hours'
@@ -3838,6 +3953,7 @@ export interface FileRouteTypes {
     | '/hi/blog/$slug'
     | '/hi/blog/accio-sourcing-agent-free'
     | '/hi/blog/accio-sourcing-expert-free-europe'
+    | '/hi/blog/accio-work-december-2026-updates'
     | '/hi/blog/accio-work-november-2026-updates'
     | '/hi/blog/ai-supplier-negotiation-moq-price'
     | '/hi/blog/case-study-sourcing-electronics-48-hours'
@@ -3856,6 +3972,7 @@ export interface FileRouteTypes {
     | '/it/blog/$slug'
     | '/it/blog/accio-sourcing-agent-free'
     | '/it/blog/accio-sourcing-expert-free-europe'
+    | '/it/blog/accio-work-december-2026-updates'
     | '/it/blog/accio-work-november-2026-updates'
     | '/it/blog/ai-supplier-negotiation-moq-price'
     | '/it/blog/case-study-sourcing-electronics-48-hours'
@@ -3874,6 +3991,7 @@ export interface FileRouteTypes {
     | '/pt/blog/$slug'
     | '/pt/blog/accio-sourcing-agent-free'
     | '/pt/blog/accio-sourcing-expert-free-europe'
+    | '/pt/blog/accio-work-december-2026-updates'
     | '/pt/blog/accio-work-november-2026-updates'
     | '/pt/blog/ai-supplier-negotiation-moq-price'
     | '/pt/blog/case-study-sourcing-electronics-48-hours'
@@ -3892,6 +4010,7 @@ export interface FileRouteTypes {
     | '/ru/blog/$slug'
     | '/ru/blog/accio-sourcing-agent-free'
     | '/ru/blog/accio-sourcing-expert-free-europe'
+    | '/ru/blog/accio-work-december-2026-updates'
     | '/ru/blog/accio-work-november-2026-updates'
     | '/ru/blog/ai-supplier-negotiation-moq-price'
     | '/ru/blog/case-study-sourcing-electronics-48-hours'
@@ -3911,6 +4030,7 @@ export interface FileRouteTypes {
     | '/zh/blog/1688-zero-experience-export-guide'
     | '/zh/blog/accio-sourcing-agent-free'
     | '/zh/blog/accio-sourcing-expert-free-europe'
+    | '/zh/blog/accio-work-december-2026-updates'
     | '/zh/blog/accio-work-november-2026-updates'
     | '/zh/blog/ai-friendly-supply-factory-guide'
     | '/zh/blog/ai-supplier-negotiation-moq-price'
@@ -4005,6 +4125,7 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/blog/accio-sourcing-agent-free'
     | '/blog/accio-sourcing-expert-free-europe'
+    | '/blog/accio-work-december-2026-updates'
     | '/blog/accio-work-november-2026-updates'
     | '/blog/ai-supplier-negotiation-moq-price'
     | '/blog/case-study-sourcing-electronics-48-hours'
@@ -4117,6 +4238,7 @@ export interface FileRouteTypes {
     | '/ar/blog/$slug'
     | '/ar/blog/accio-sourcing-agent-free'
     | '/ar/blog/accio-sourcing-expert-free-europe'
+    | '/ar/blog/accio-work-december-2026-updates'
     | '/ar/blog/accio-work-november-2026-updates'
     | '/ar/blog/ai-supplier-negotiation-moq-price'
     | '/ar/blog/case-study-sourcing-electronics-48-hours'
@@ -4135,6 +4257,7 @@ export interface FileRouteTypes {
     | '/de/blog/$slug'
     | '/de/blog/accio-sourcing-agent-free'
     | '/de/blog/accio-sourcing-expert-free-europe'
+    | '/de/blog/accio-work-december-2026-updates'
     | '/de/blog/accio-work-november-2026-updates'
     | '/de/blog/ai-supplier-negotiation-moq-price'
     | '/de/blog/case-study-sourcing-electronics-48-hours'
@@ -4153,6 +4276,7 @@ export interface FileRouteTypes {
     | '/es/blog/$slug'
     | '/es/blog/accio-sourcing-agent-free'
     | '/es/blog/accio-sourcing-expert-free-europe'
+    | '/es/blog/accio-work-december-2026-updates'
     | '/es/blog/accio-work-november-2026-updates'
     | '/es/blog/ai-supplier-negotiation-moq-price'
     | '/es/blog/case-study-sourcing-electronics-48-hours'
@@ -4171,6 +4295,7 @@ export interface FileRouteTypes {
     | '/fr/blog/$slug'
     | '/fr/blog/accio-sourcing-agent-free'
     | '/fr/blog/accio-sourcing-expert-free-europe'
+    | '/fr/blog/accio-work-december-2026-updates'
     | '/fr/blog/accio-work-november-2026-updates'
     | '/fr/blog/ai-supplier-negotiation-moq-price'
     | '/fr/blog/case-study-sourcing-electronics-48-hours'
@@ -4189,6 +4314,7 @@ export interface FileRouteTypes {
     | '/hi/blog/$slug'
     | '/hi/blog/accio-sourcing-agent-free'
     | '/hi/blog/accio-sourcing-expert-free-europe'
+    | '/hi/blog/accio-work-december-2026-updates'
     | '/hi/blog/accio-work-november-2026-updates'
     | '/hi/blog/ai-supplier-negotiation-moq-price'
     | '/hi/blog/case-study-sourcing-electronics-48-hours'
@@ -4207,6 +4333,7 @@ export interface FileRouteTypes {
     | '/it/blog/$slug'
     | '/it/blog/accio-sourcing-agent-free'
     | '/it/blog/accio-sourcing-expert-free-europe'
+    | '/it/blog/accio-work-december-2026-updates'
     | '/it/blog/accio-work-november-2026-updates'
     | '/it/blog/ai-supplier-negotiation-moq-price'
     | '/it/blog/case-study-sourcing-electronics-48-hours'
@@ -4225,6 +4352,7 @@ export interface FileRouteTypes {
     | '/pt/blog/$slug'
     | '/pt/blog/accio-sourcing-agent-free'
     | '/pt/blog/accio-sourcing-expert-free-europe'
+    | '/pt/blog/accio-work-december-2026-updates'
     | '/pt/blog/accio-work-november-2026-updates'
     | '/pt/blog/ai-supplier-negotiation-moq-price'
     | '/pt/blog/case-study-sourcing-electronics-48-hours'
@@ -4243,6 +4371,7 @@ export interface FileRouteTypes {
     | '/ru/blog/$slug'
     | '/ru/blog/accio-sourcing-agent-free'
     | '/ru/blog/accio-sourcing-expert-free-europe'
+    | '/ru/blog/accio-work-december-2026-updates'
     | '/ru/blog/accio-work-november-2026-updates'
     | '/ru/blog/ai-supplier-negotiation-moq-price'
     | '/ru/blog/case-study-sourcing-electronics-48-hours'
@@ -4262,6 +4391,7 @@ export interface FileRouteTypes {
     | '/zh/blog/1688-zero-experience-export-guide'
     | '/zh/blog/accio-sourcing-agent-free'
     | '/zh/blog/accio-sourcing-expert-free-europe'
+    | '/zh/blog/accio-work-december-2026-updates'
     | '/zh/blog/accio-work-november-2026-updates'
     | '/zh/blog/ai-friendly-supply-factory-guide'
     | '/zh/blog/ai-supplier-negotiation-moq-price'
@@ -4347,6 +4477,7 @@ export interface RootRouteChildren {
   BlogSlugRoute: typeof BlogSlugRoute
   BlogAccioSourcingAgentFreeRoute: typeof BlogAccioSourcingAgentFreeRoute
   BlogAccioSourcingExpertFreeEuropeRoute: typeof BlogAccioSourcingExpertFreeEuropeRoute
+  BlogAccioWorkDecember2026UpdatesRoute: typeof BlogAccioWorkDecember2026UpdatesRoute
   BlogAccioWorkNovember2026UpdatesRoute: typeof BlogAccioWorkNovember2026UpdatesRoute
   BlogAiSupplierNegotiationMoqPriceRoute: typeof BlogAiSupplierNegotiationMoqPriceRoute
   BlogCaseStudySourcingElectronics48HoursRoute: typeof BlogCaseStudySourcingElectronics48HoursRoute
@@ -4638,6 +4769,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/accio-sourcing-expert-free-europe'
       fullPath: '/blog/accio-sourcing-expert-free-europe'
       preLoaderRoute: typeof BlogAccioSourcingExpertFreeEuropeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/accio-work-december-2026-updates': {
+      id: '/blog/accio-work-december-2026-updates'
+      path: '/blog/accio-work-december-2026-updates'
+      fullPath: '/blog/accio-work-december-2026-updates'
+      preLoaderRoute: typeof BlogAccioWorkDecember2026UpdatesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/accio-work-november-2026-updates': {
@@ -5417,6 +5555,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArBlogAccioSourcingExpertFreeEuropeRouteImport
       parentRoute: typeof ArRoute
     }
+    '/ar/blog/accio-work-december-2026-updates': {
+      id: '/ar/blog/accio-work-december-2026-updates'
+      path: '/blog/accio-work-december-2026-updates'
+      fullPath: '/ar/blog/accio-work-december-2026-updates'
+      preLoaderRoute: typeof ArBlogAccioWorkDecember2026UpdatesRouteImport
+      parentRoute: typeof ArRoute
+    }
     '/ar/blog/accio-work-november-2026-updates': {
       id: '/ar/blog/accio-work-november-2026-updates'
       path: '/blog/accio-work-november-2026-updates'
@@ -5569,6 +5714,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/accio-sourcing-expert-free-europe'
       fullPath: '/de/blog/accio-sourcing-expert-free-europe'
       preLoaderRoute: typeof DeBlogAccioSourcingExpertFreeEuropeRouteImport
+      parentRoute: typeof DeRoute
+    }
+    '/de/blog/accio-work-december-2026-updates': {
+      id: '/de/blog/accio-work-december-2026-updates'
+      path: '/blog/accio-work-december-2026-updates'
+      fullPath: '/de/blog/accio-work-december-2026-updates'
+      preLoaderRoute: typeof DeBlogAccioWorkDecember2026UpdatesRouteImport
       parentRoute: typeof DeRoute
     }
     '/de/blog/accio-work-november-2026-updates': {
@@ -5725,6 +5877,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EsBlogAccioSourcingExpertFreeEuropeRouteImport
       parentRoute: typeof EsRoute
     }
+    '/es/blog/accio-work-december-2026-updates': {
+      id: '/es/blog/accio-work-december-2026-updates'
+      path: '/blog/accio-work-december-2026-updates'
+      fullPath: '/es/blog/accio-work-december-2026-updates'
+      preLoaderRoute: typeof EsBlogAccioWorkDecember2026UpdatesRouteImport
+      parentRoute: typeof EsRoute
+    }
     '/es/blog/accio-work-november-2026-updates': {
       id: '/es/blog/accio-work-november-2026-updates'
       path: '/blog/accio-work-november-2026-updates'
@@ -5877,6 +6036,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/accio-sourcing-expert-free-europe'
       fullPath: '/fr/blog/accio-sourcing-expert-free-europe'
       preLoaderRoute: typeof FrBlogAccioSourcingExpertFreeEuropeRouteImport
+      parentRoute: typeof FrRoute
+    }
+    '/fr/blog/accio-work-december-2026-updates': {
+      id: '/fr/blog/accio-work-december-2026-updates'
+      path: '/blog/accio-work-december-2026-updates'
+      fullPath: '/fr/blog/accio-work-december-2026-updates'
+      preLoaderRoute: typeof FrBlogAccioWorkDecember2026UpdatesRouteImport
       parentRoute: typeof FrRoute
     }
     '/fr/blog/accio-work-november-2026-updates': {
@@ -6033,6 +6199,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HiBlogAccioSourcingExpertFreeEuropeRouteImport
       parentRoute: typeof HiRoute
     }
+    '/hi/blog/accio-work-december-2026-updates': {
+      id: '/hi/blog/accio-work-december-2026-updates'
+      path: '/blog/accio-work-december-2026-updates'
+      fullPath: '/hi/blog/accio-work-december-2026-updates'
+      preLoaderRoute: typeof HiBlogAccioWorkDecember2026UpdatesRouteImport
+      parentRoute: typeof HiRoute
+    }
     '/hi/blog/accio-work-november-2026-updates': {
       id: '/hi/blog/accio-work-november-2026-updates'
       path: '/blog/accio-work-november-2026-updates'
@@ -6185,6 +6358,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/accio-sourcing-expert-free-europe'
       fullPath: '/it/blog/accio-sourcing-expert-free-europe'
       preLoaderRoute: typeof ItBlogAccioSourcingExpertFreeEuropeRouteImport
+      parentRoute: typeof ItRoute
+    }
+    '/it/blog/accio-work-december-2026-updates': {
+      id: '/it/blog/accio-work-december-2026-updates'
+      path: '/blog/accio-work-december-2026-updates'
+      fullPath: '/it/blog/accio-work-december-2026-updates'
+      preLoaderRoute: typeof ItBlogAccioWorkDecember2026UpdatesRouteImport
       parentRoute: typeof ItRoute
     }
     '/it/blog/accio-work-november-2026-updates': {
@@ -6341,6 +6521,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PtBlogAccioSourcingExpertFreeEuropeRouteImport
       parentRoute: typeof PtRoute
     }
+    '/pt/blog/accio-work-december-2026-updates': {
+      id: '/pt/blog/accio-work-december-2026-updates'
+      path: '/blog/accio-work-december-2026-updates'
+      fullPath: '/pt/blog/accio-work-december-2026-updates'
+      preLoaderRoute: typeof PtBlogAccioWorkDecember2026UpdatesRouteImport
+      parentRoute: typeof PtRoute
+    }
     '/pt/blog/accio-work-november-2026-updates': {
       id: '/pt/blog/accio-work-november-2026-updates'
       path: '/blog/accio-work-november-2026-updates'
@@ -6493,6 +6680,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/accio-sourcing-expert-free-europe'
       fullPath: '/ru/blog/accio-sourcing-expert-free-europe'
       preLoaderRoute: typeof RuBlogAccioSourcingExpertFreeEuropeRouteImport
+      parentRoute: typeof RuRoute
+    }
+    '/ru/blog/accio-work-december-2026-updates': {
+      id: '/ru/blog/accio-work-december-2026-updates'
+      path: '/blog/accio-work-december-2026-updates'
+      fullPath: '/ru/blog/accio-work-december-2026-updates'
+      preLoaderRoute: typeof RuBlogAccioWorkDecember2026UpdatesRouteImport
       parentRoute: typeof RuRoute
     }
     '/ru/blog/accio-work-november-2026-updates': {
@@ -6654,6 +6848,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/accio-sourcing-expert-free-europe'
       fullPath: '/zh/blog/accio-sourcing-expert-free-europe'
       preLoaderRoute: typeof ZhBlogAccioSourcingExpertFreeEuropeRouteImport
+      parentRoute: typeof ZhRoute
+    }
+    '/zh/blog/accio-work-december-2026-updates': {
+      id: '/zh/blog/accio-work-december-2026-updates'
+      path: '/blog/accio-work-december-2026-updates'
+      fullPath: '/zh/blog/accio-work-december-2026-updates'
+      preLoaderRoute: typeof ZhBlogAccioWorkDecember2026UpdatesRouteImport
       parentRoute: typeof ZhRoute
     }
     '/zh/blog/accio-work-november-2026-updates': {
@@ -6835,6 +7036,7 @@ interface ArRouteChildren {
   ArBlogSlugRoute: typeof ArBlogSlugRoute
   ArBlogAccioSourcingAgentFreeRoute: typeof ArBlogAccioSourcingAgentFreeRoute
   ArBlogAccioSourcingExpertFreeEuropeRoute: typeof ArBlogAccioSourcingExpertFreeEuropeRoute
+  ArBlogAccioWorkDecember2026UpdatesRoute: typeof ArBlogAccioWorkDecember2026UpdatesRoute
   ArBlogAccioWorkNovember2026UpdatesRoute: typeof ArBlogAccioWorkNovember2026UpdatesRoute
   ArBlogAiSupplierNegotiationMoqPriceRoute: typeof ArBlogAiSupplierNegotiationMoqPriceRoute
   ArBlogCaseStudySourcingElectronics48HoursRoute: typeof ArBlogCaseStudySourcingElectronics48HoursRoute
@@ -6872,6 +7074,8 @@ const ArRouteChildren: ArRouteChildren = {
   ArBlogAccioSourcingAgentFreeRoute: ArBlogAccioSourcingAgentFreeRoute,
   ArBlogAccioSourcingExpertFreeEuropeRoute:
     ArBlogAccioSourcingExpertFreeEuropeRoute,
+  ArBlogAccioWorkDecember2026UpdatesRoute:
+    ArBlogAccioWorkDecember2026UpdatesRoute,
   ArBlogAccioWorkNovember2026UpdatesRoute:
     ArBlogAccioWorkNovember2026UpdatesRoute,
   ArBlogAiSupplierNegotiationMoqPriceRoute:
@@ -6919,6 +7123,7 @@ interface DeRouteChildren {
   DeBlogSlugRoute: typeof DeBlogSlugRoute
   DeBlogAccioSourcingAgentFreeRoute: typeof DeBlogAccioSourcingAgentFreeRoute
   DeBlogAccioSourcingExpertFreeEuropeRoute: typeof DeBlogAccioSourcingExpertFreeEuropeRoute
+  DeBlogAccioWorkDecember2026UpdatesRoute: typeof DeBlogAccioWorkDecember2026UpdatesRoute
   DeBlogAccioWorkNovember2026UpdatesRoute: typeof DeBlogAccioWorkNovember2026UpdatesRoute
   DeBlogAiSupplierNegotiationMoqPriceRoute: typeof DeBlogAiSupplierNegotiationMoqPriceRoute
   DeBlogCaseStudySourcingElectronics48HoursRoute: typeof DeBlogCaseStudySourcingElectronics48HoursRoute
@@ -6956,6 +7161,8 @@ const DeRouteChildren: DeRouteChildren = {
   DeBlogAccioSourcingAgentFreeRoute: DeBlogAccioSourcingAgentFreeRoute,
   DeBlogAccioSourcingExpertFreeEuropeRoute:
     DeBlogAccioSourcingExpertFreeEuropeRoute,
+  DeBlogAccioWorkDecember2026UpdatesRoute:
+    DeBlogAccioWorkDecember2026UpdatesRoute,
   DeBlogAccioWorkNovember2026UpdatesRoute:
     DeBlogAccioWorkNovember2026UpdatesRoute,
   DeBlogAiSupplierNegotiationMoqPriceRoute:
@@ -7003,6 +7210,7 @@ interface EsRouteChildren {
   EsBlogSlugRoute: typeof EsBlogSlugRoute
   EsBlogAccioSourcingAgentFreeRoute: typeof EsBlogAccioSourcingAgentFreeRoute
   EsBlogAccioSourcingExpertFreeEuropeRoute: typeof EsBlogAccioSourcingExpertFreeEuropeRoute
+  EsBlogAccioWorkDecember2026UpdatesRoute: typeof EsBlogAccioWorkDecember2026UpdatesRoute
   EsBlogAccioWorkNovember2026UpdatesRoute: typeof EsBlogAccioWorkNovember2026UpdatesRoute
   EsBlogAiSupplierNegotiationMoqPriceRoute: typeof EsBlogAiSupplierNegotiationMoqPriceRoute
   EsBlogCaseStudySourcingElectronics48HoursRoute: typeof EsBlogCaseStudySourcingElectronics48HoursRoute
@@ -7040,6 +7248,8 @@ const EsRouteChildren: EsRouteChildren = {
   EsBlogAccioSourcingAgentFreeRoute: EsBlogAccioSourcingAgentFreeRoute,
   EsBlogAccioSourcingExpertFreeEuropeRoute:
     EsBlogAccioSourcingExpertFreeEuropeRoute,
+  EsBlogAccioWorkDecember2026UpdatesRoute:
+    EsBlogAccioWorkDecember2026UpdatesRoute,
   EsBlogAccioWorkNovember2026UpdatesRoute:
     EsBlogAccioWorkNovember2026UpdatesRoute,
   EsBlogAiSupplierNegotiationMoqPriceRoute:
@@ -7087,6 +7297,7 @@ interface FrRouteChildren {
   FrBlogSlugRoute: typeof FrBlogSlugRoute
   FrBlogAccioSourcingAgentFreeRoute: typeof FrBlogAccioSourcingAgentFreeRoute
   FrBlogAccioSourcingExpertFreeEuropeRoute: typeof FrBlogAccioSourcingExpertFreeEuropeRoute
+  FrBlogAccioWorkDecember2026UpdatesRoute: typeof FrBlogAccioWorkDecember2026UpdatesRoute
   FrBlogAccioWorkNovember2026UpdatesRoute: typeof FrBlogAccioWorkNovember2026UpdatesRoute
   FrBlogAiSupplierNegotiationMoqPriceRoute: typeof FrBlogAiSupplierNegotiationMoqPriceRoute
   FrBlogCaseStudySourcingElectronics48HoursRoute: typeof FrBlogCaseStudySourcingElectronics48HoursRoute
@@ -7124,6 +7335,8 @@ const FrRouteChildren: FrRouteChildren = {
   FrBlogAccioSourcingAgentFreeRoute: FrBlogAccioSourcingAgentFreeRoute,
   FrBlogAccioSourcingExpertFreeEuropeRoute:
     FrBlogAccioSourcingExpertFreeEuropeRoute,
+  FrBlogAccioWorkDecember2026UpdatesRoute:
+    FrBlogAccioWorkDecember2026UpdatesRoute,
   FrBlogAccioWorkNovember2026UpdatesRoute:
     FrBlogAccioWorkNovember2026UpdatesRoute,
   FrBlogAiSupplierNegotiationMoqPriceRoute:
@@ -7171,6 +7384,7 @@ interface HiRouteChildren {
   HiBlogSlugRoute: typeof HiBlogSlugRoute
   HiBlogAccioSourcingAgentFreeRoute: typeof HiBlogAccioSourcingAgentFreeRoute
   HiBlogAccioSourcingExpertFreeEuropeRoute: typeof HiBlogAccioSourcingExpertFreeEuropeRoute
+  HiBlogAccioWorkDecember2026UpdatesRoute: typeof HiBlogAccioWorkDecember2026UpdatesRoute
   HiBlogAccioWorkNovember2026UpdatesRoute: typeof HiBlogAccioWorkNovember2026UpdatesRoute
   HiBlogAiSupplierNegotiationMoqPriceRoute: typeof HiBlogAiSupplierNegotiationMoqPriceRoute
   HiBlogCaseStudySourcingElectronics48HoursRoute: typeof HiBlogCaseStudySourcingElectronics48HoursRoute
@@ -7208,6 +7422,8 @@ const HiRouteChildren: HiRouteChildren = {
   HiBlogAccioSourcingAgentFreeRoute: HiBlogAccioSourcingAgentFreeRoute,
   HiBlogAccioSourcingExpertFreeEuropeRoute:
     HiBlogAccioSourcingExpertFreeEuropeRoute,
+  HiBlogAccioWorkDecember2026UpdatesRoute:
+    HiBlogAccioWorkDecember2026UpdatesRoute,
   HiBlogAccioWorkNovember2026UpdatesRoute:
     HiBlogAccioWorkNovember2026UpdatesRoute,
   HiBlogAiSupplierNegotiationMoqPriceRoute:
@@ -7255,6 +7471,7 @@ interface ItRouteChildren {
   ItBlogSlugRoute: typeof ItBlogSlugRoute
   ItBlogAccioSourcingAgentFreeRoute: typeof ItBlogAccioSourcingAgentFreeRoute
   ItBlogAccioSourcingExpertFreeEuropeRoute: typeof ItBlogAccioSourcingExpertFreeEuropeRoute
+  ItBlogAccioWorkDecember2026UpdatesRoute: typeof ItBlogAccioWorkDecember2026UpdatesRoute
   ItBlogAccioWorkNovember2026UpdatesRoute: typeof ItBlogAccioWorkNovember2026UpdatesRoute
   ItBlogAiSupplierNegotiationMoqPriceRoute: typeof ItBlogAiSupplierNegotiationMoqPriceRoute
   ItBlogCaseStudySourcingElectronics48HoursRoute: typeof ItBlogCaseStudySourcingElectronics48HoursRoute
@@ -7292,6 +7509,8 @@ const ItRouteChildren: ItRouteChildren = {
   ItBlogAccioSourcingAgentFreeRoute: ItBlogAccioSourcingAgentFreeRoute,
   ItBlogAccioSourcingExpertFreeEuropeRoute:
     ItBlogAccioSourcingExpertFreeEuropeRoute,
+  ItBlogAccioWorkDecember2026UpdatesRoute:
+    ItBlogAccioWorkDecember2026UpdatesRoute,
   ItBlogAccioWorkNovember2026UpdatesRoute:
     ItBlogAccioWorkNovember2026UpdatesRoute,
   ItBlogAiSupplierNegotiationMoqPriceRoute:
@@ -7339,6 +7558,7 @@ interface PtRouteChildren {
   PtBlogSlugRoute: typeof PtBlogSlugRoute
   PtBlogAccioSourcingAgentFreeRoute: typeof PtBlogAccioSourcingAgentFreeRoute
   PtBlogAccioSourcingExpertFreeEuropeRoute: typeof PtBlogAccioSourcingExpertFreeEuropeRoute
+  PtBlogAccioWorkDecember2026UpdatesRoute: typeof PtBlogAccioWorkDecember2026UpdatesRoute
   PtBlogAccioWorkNovember2026UpdatesRoute: typeof PtBlogAccioWorkNovember2026UpdatesRoute
   PtBlogAiSupplierNegotiationMoqPriceRoute: typeof PtBlogAiSupplierNegotiationMoqPriceRoute
   PtBlogCaseStudySourcingElectronics48HoursRoute: typeof PtBlogCaseStudySourcingElectronics48HoursRoute
@@ -7376,6 +7596,8 @@ const PtRouteChildren: PtRouteChildren = {
   PtBlogAccioSourcingAgentFreeRoute: PtBlogAccioSourcingAgentFreeRoute,
   PtBlogAccioSourcingExpertFreeEuropeRoute:
     PtBlogAccioSourcingExpertFreeEuropeRoute,
+  PtBlogAccioWorkDecember2026UpdatesRoute:
+    PtBlogAccioWorkDecember2026UpdatesRoute,
   PtBlogAccioWorkNovember2026UpdatesRoute:
     PtBlogAccioWorkNovember2026UpdatesRoute,
   PtBlogAiSupplierNegotiationMoqPriceRoute:
@@ -7423,6 +7645,7 @@ interface RuRouteChildren {
   RuBlogSlugRoute: typeof RuBlogSlugRoute
   RuBlogAccioSourcingAgentFreeRoute: typeof RuBlogAccioSourcingAgentFreeRoute
   RuBlogAccioSourcingExpertFreeEuropeRoute: typeof RuBlogAccioSourcingExpertFreeEuropeRoute
+  RuBlogAccioWorkDecember2026UpdatesRoute: typeof RuBlogAccioWorkDecember2026UpdatesRoute
   RuBlogAccioWorkNovember2026UpdatesRoute: typeof RuBlogAccioWorkNovember2026UpdatesRoute
   RuBlogAiSupplierNegotiationMoqPriceRoute: typeof RuBlogAiSupplierNegotiationMoqPriceRoute
   RuBlogCaseStudySourcingElectronics48HoursRoute: typeof RuBlogCaseStudySourcingElectronics48HoursRoute
@@ -7460,6 +7683,8 @@ const RuRouteChildren: RuRouteChildren = {
   RuBlogAccioSourcingAgentFreeRoute: RuBlogAccioSourcingAgentFreeRoute,
   RuBlogAccioSourcingExpertFreeEuropeRoute:
     RuBlogAccioSourcingExpertFreeEuropeRoute,
+  RuBlogAccioWorkDecember2026UpdatesRoute:
+    RuBlogAccioWorkDecember2026UpdatesRoute,
   RuBlogAccioWorkNovember2026UpdatesRoute:
     RuBlogAccioWorkNovember2026UpdatesRoute,
   RuBlogAiSupplierNegotiationMoqPriceRoute:
@@ -7508,6 +7733,7 @@ interface ZhRouteChildren {
   ZhBlog1688ZeroExperienceExportGuideRoute: typeof ZhBlog1688ZeroExperienceExportGuideRoute
   ZhBlogAccioSourcingAgentFreeRoute: typeof ZhBlogAccioSourcingAgentFreeRoute
   ZhBlogAccioSourcingExpertFreeEuropeRoute: typeof ZhBlogAccioSourcingExpertFreeEuropeRoute
+  ZhBlogAccioWorkDecember2026UpdatesRoute: typeof ZhBlogAccioWorkDecember2026UpdatesRoute
   ZhBlogAccioWorkNovember2026UpdatesRoute: typeof ZhBlogAccioWorkNovember2026UpdatesRoute
   ZhBlogAiFriendlySupplyFactoryGuideRoute: typeof ZhBlogAiFriendlySupplyFactoryGuideRoute
   ZhBlogAiSupplierNegotiationMoqPriceRoute: typeof ZhBlogAiSupplierNegotiationMoqPriceRoute
@@ -7549,6 +7775,8 @@ const ZhRouteChildren: ZhRouteChildren = {
   ZhBlogAccioSourcingAgentFreeRoute: ZhBlogAccioSourcingAgentFreeRoute,
   ZhBlogAccioSourcingExpertFreeEuropeRoute:
     ZhBlogAccioSourcingExpertFreeEuropeRoute,
+  ZhBlogAccioWorkDecember2026UpdatesRoute:
+    ZhBlogAccioWorkDecember2026UpdatesRoute,
   ZhBlogAccioWorkNovember2026UpdatesRoute:
     ZhBlogAccioWorkNovember2026UpdatesRoute,
   ZhBlogAiFriendlySupplyFactoryGuideRoute:
@@ -7613,6 +7841,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogAccioSourcingAgentFreeRoute: BlogAccioSourcingAgentFreeRoute,
   BlogAccioSourcingExpertFreeEuropeRoute:
     BlogAccioSourcingExpertFreeEuropeRoute,
+  BlogAccioWorkDecember2026UpdatesRoute: BlogAccioWorkDecember2026UpdatesRoute,
   BlogAccioWorkNovember2026UpdatesRoute: BlogAccioWorkNovember2026UpdatesRoute,
   BlogAiSupplierNegotiationMoqPriceRoute:
     BlogAiSupplierNegotiationMoqPriceRoute,

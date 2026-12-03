@@ -1,0 +1,74 @@
+{
+  "title": "Accio Work en décembre 2026 : ce que la version 0.40 change pour votre activité",
+  "description": "Profil d’achat, retouche d’images, vérification des fournisseurs et planification précise : six nouveautés pratiques d’Accio Work 0.40.",
+  "badge": "Nouveautés produit · Décembre 2026",
+  "lede": "Moins de briefings répétés, des retouches plus simples et des comparaisons fournisseurs plus claires : voici les fonctions à essayer ce mois-ci.",
+  "note": "Vérifié le 3 décembre 2026. Les notes officielles s’arrêtent à 0.40.1 du 26 novembre ; 0.40.0 date du 25 novembre. Il s’agit d’un bilan de décembre des fonctions disponibles, pas de l’annonce d’une sortie en décembre.",
+  "featuresTitle": "Six nouveautés utiles au quotidien",
+  "items": [
+    [
+      "Un agent qui mémorise votre activité",
+      "Sourcing Profile conserve modèle économique, marchés, catégories, exigences et préférences de rapport, sur plusieurs appareils. Les changements évoqués dans le chat sont enregistrés après confirmation. Renseignez budget et qualité plutôt que répéter le contexte."
+    ],
+    [
+      "Retoucher les visuels sans tout régénérer",
+      "Smart Image Canvas réunit retouche de zone, suppression du fond blanc, amélioration HD et gomme pour les images générées. Zoom et navigation facilitent les petites corrections. Vérifiez les détails du produit et les règles de la plateforme avant publication."
+    ],
+    [
+      "Recherche par photo et comparaison plus lisible",
+      "Importez une photo pour trouver des produits identiques ou similaires. Les lignes vides sont masquées ; la vérification affiche des informations sur les grandes marques et clients Fortune 500. Ce sont des pistes à vérifier, pas une garantie de qualité."
+    ],
+    [
+      "Négociation et coûts mieux précisés",
+      "L’agent propose des stratégies ; sur 1688, le premier message est plus court par défaut. Le calcul des coûts demande les précisions manquantes et permet ensuite une demande au fournisseur. Confirmez séparément devis de transport et conditions commerciales."
+    ],
+    [
+      "Planification à la minute et webhooks",
+      "Les tâches peuvent démarrer à une minute précise ; les automatisations peuvent être déclenchées par webhook et retourner leurs résultats. 0.40.1 réorganise les modèles. Échelonnez les contrôles ; configuration et connexions restent nécessaires."
+    ],
+    [
+      "Plus de contexte et des permissions plus claires",
+      "La base de connaissances accepte 150 Mo par document et 50 Mo par image. Alibaba.com Seller Expert ajoute Store Overview après connexion ; Taobao/Tmall bénéficient de permissions explicites et d’un renouvellement automatique. Vérifiez les droits avant toute connexion."
+    ]
+  ],
+  "workflowTitle": "Essayez sur un seul produit",
+  "steps": [
+    "Enregistrez votre marché, budget, quantité et certifications obligatoires dans Sourcing Profile.",
+    "Importez une photo et demandez un tableau avec sources, paliers de prix, MOQ et délais ; signalez les inconnues.",
+    "Vérifiez la sélection, demandez des échantillons et confirmez les coûts. Retouchez ensuite un visuel généré ou planifiez un suivi."
+  ],
+  "promptLabel": "Brief à adapter",
+  "prompt": "Utilise mon Sourcing Profile et la photo jointe pour sélectionner 5 fournisseurs pour mon marché. Compare correspondance produit, paliers de prix, MOQ, délais, coût des échantillons et preuves de certification. Ajoute sources, dates et informations manquantes. Sépare déclarations et faits vérifiés. Prépare une demande, mais n’envoie aucun message, ne commande rien et ne modifie aucun compte sans mon accord.",
+  "copy": "Copier le brief",
+  "copied": "Copié",
+  "copyError": "Copie impossible. Sélectionnez le texte manuellement.",
+  "limitsTitle": "Ce que la mise à jour ne promet pas",
+  "limits": [
+    "Aucune promesse d’accès gratuit illimité à toutes les fonctions. Vérifiez crédits, quotas, régions et connexions dans Accio.",
+    "Une correspondance photo, un historique ou une estimation IA ne remplacent pas échantillons, documents, inspection et devis de transport confirmé.",
+    "Les fonctions de boutique exigent un compte compatible connecté. Les webhooks doivent être configurés."
+  ],
+  "faqTitle": "Questions fréquentes",
+  "faq": [
+    {
+      "q": "Accio Work 0.40 est-il sorti en décembre ?",
+      "a": "Non : 0.40.0 date du 25 novembre et 0.40.1 du 26 novembre 2026. Ce bilan présente ces fonctions pour décembre."
+    },
+    {
+      "q": "Par quoi commencer pour une petite entreprise ?",
+      "a": "Enregistrez Sourcing Profile et comparez des fournisseurs à partir d’une photo. Vérifiez preuves et données manquantes avant tout achat."
+    }
+  ],
+  "ctaTitle": "Confiez une tâche d’achat précise à Accio",
+  "ctaText": "Commencez par un produit connu et vérifiez le résultat. Consultez le tarif et les limites actuels dans le service.",
+  "ctaBtn": "Ouvrir Accio Work",
+  "sourceLabel": "Notes de version officielles Accio Work",
+  "moreTitle": "Guides pratiques associés",
+  "seoTitle": "Accio Work en décembre 2026 : ce que la version 0.40 change pour votre activité",
+  "keywords": [
+    "Accio Work 0.40",
+    "Sourcing Profile",
+    "Smart Image Canvas",
+    "Six nouveautés utiles au quotidien"
+  ]
+}

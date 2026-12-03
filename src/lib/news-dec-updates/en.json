@@ -1,0 +1,74 @@
+{
+  "title": "Accio Work December 2026 roundup: what version 0.40 changes for your business",
+  "description": "Sourcing Profile, Smart Image Canvas, supplier checks and precise scheduling: six practical Accio Work 0.40 updates, with a workflow to try.",
+  "badge": "Product updates · December 2026",
+  "lede": "Less repeated briefing, easier product image edits and clearer supplier comparisons. Here is what to try in Accio Work this December.",
+  "note": "Checked on 3 December 2026. The official release notes currently end at 0.40.1 (26 November); 0.40.0 was released on 25 November. This is a December roundup of available features, not an announcement of a December release.",
+  "featuresTitle": "Six updates worth using",
+  "items": [
+    [
+      "A sourcing agent that remembers your business",
+      "Sourcing Profile stores your business model, markets, categories, requirements and preferred reporting style. It syncs across devices; changes mentioned in chat are saved after your confirmation. Start with your target market, budget and quality constraints instead of repeating them in every task."
+    ],
+    [
+      "Edit product visuals without starting over",
+      "Smart Image Canvas brings select-and-edit, white background removal, HD enhancement and an eraser into the generated-image workspace. Zoom in and switch between images. Use it for small listing-image corrections; verify product details and marketplace image rules before publishing."
+    ],
+    [
+      "Search by photo, then compare suppliers",
+      "Upload an image to find identical or similar products. Version 0.40 also hides empty comparison rows and adds supplier verification information about major-brand manufacturing and Fortune 500 buyers. Treat these as leads to verify, not a guarantee of quality or authenticity."
+    ],
+    [
+      "Better negotiation and cost follow-ups",
+      "AI negotiation offers suggested strategies; on 1688 the first message defaults to a shorter style. Cost calculations ask more targeted follow-up questions when details are missing, and you can send a supplier inquiry after calculating shipping costs. Confirm freight quotes and commercial terms independently."
+    ],
+    [
+      "Schedules to the minute and webhook automation",
+      "Scheduled tasks can start at an exact minute; automations can be triggered by a webhook and return their execution results. Version 0.40.1 also reorganises schedule templates. Stagger checks and reports rather than launching everything simultaneously; connections and setup are still required."
+    ],
+    [
+      "More context and clearer store permissions",
+      "Knowledge Base limits rise to 150 MB per document and 50 MB per image. Alibaba.com Seller Expert gains a Store Overview entry after store connection; Taobao/Tmall authorisation gets clearer permissions and automatic renewal. Review access scopes before connecting any account."
+    ]
+  ],
+  "workflowTitle": "Try it on one product, not your whole business",
+  "steps": [
+    "Save a Sourcing Profile with your market, budget, order volume and must-have certifications.",
+    "Upload a product photo. Request a supplier table with source links, price tiers, MOQ and lead time; label unknowns.",
+    "Review the shortlist, request samples and confirm costs. Then edit a generated listing visual or schedule a follow-up."
+  ],
+  "promptLabel": "A brief to copy and adapt",
+  "prompt": "Use my Sourcing Profile and the attached product photo to shortlist 5 suppliers for my target market. Compare product match, price tiers, MOQ, lead time, sample cost and evidence of certification. Include source links, dates and missing information. Separate supplier claims from verified facts. Draft an inquiry, but do not send messages, place orders or change account settings without my approval.",
+  "copy": "Copy brief",
+  "copied": "Copied",
+  "copyError": "Could not copy. Select the text manually.",
+  "limitsTitle": "What this update does not promise",
+  "limits": [
+    "The release notes do not announce unlimited free use of every feature. Check current credits, quotas, regional availability and connected-account requirements in Accio.",
+    "Supplier history, a photo match or an AI cost estimate does not replace samples, document checks, inspection or a confirmed logistics quote.",
+    "Store-specific features require a compatible connected store. Webhook automation requires configuration; it is not an already-running workflow."
+  ],
+  "faqTitle": "Common questions",
+  "faq": [
+    {
+      "q": "Was Accio Work 0.40 released in December?",
+      "a": "No. Official notes date 0.40.0 to 25 November and 0.40.1 to 26 November 2026. This article reviews those features for December."
+    },
+    {
+      "q": "What should a small business try first?",
+      "a": "Save a Sourcing Profile and use one product photo to prepare a supplier comparison. Check the evidence and missing data before making a purchasing decision."
+    }
+  ],
+  "ctaTitle": "Give Accio one concrete sourcing task",
+  "ctaText": "Start with a product you already understand, then review the result before taking action. Check the current plan and limits in the service.",
+  "ctaBtn": "Open Accio Work",
+  "sourceLabel": "Official Accio Work release notes",
+  "moreTitle": "Related practical guides",
+  "seoTitle": "Accio Work December 2026 roundup: what version 0.40 changes for your business",
+  "keywords": [
+    "Accio Work 0.40",
+    "Sourcing Profile",
+    "Smart Image Canvas",
+    "Six updates worth using"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Accio Work en diciembre de 2026: qué aporta la versión 0.40 a tu negocio",
+  "description": "Perfil de compras, edición de imágenes, verificación de proveedores y horarios precisos: seis novedades prácticas de Accio Work 0.40.",
+  "badge": "Novedades del producto · Diciembre 2026",
+  "lede": "Menos explicaciones repetidas, retoques más sencillos y comparaciones más claras: estas son las funciones que puedes probar en diciembre.",
+  "note": "Comprobado el 3 de diciembre de 2026. Las notas oficiales terminan en 0.40.1 del 26 de noviembre; 0.40.0 salió el 25 de noviembre. Es un resumen de diciembre de funciones disponibles, no el anuncio de un lanzamiento en diciembre.",
+  "featuresTitle": "Seis novedades para el trabajo diario",
+  "items": [
+    [
+      "Un agente que recuerda tu negocio",
+      "Sourcing Profile guarda modelo de negocio, mercados, categorías, requisitos y preferencias de informes entre dispositivos. Los cambios indicados en el chat se guardan tras tu confirmación. Define presupuesto y calidad sin repetir el contexto en cada tarea."
+    ],
+    [
+      "Retoca imágenes sin empezar de cero",
+      "Smart Image Canvas permite editar áreas, quitar el fondo blanco, mejorar a HD y borrar elementos de imágenes generadas. El zoom y el cambio de imagen facilitan ajustes pequeños. Comprueba detalles del producto y reglas de la plataforma antes de publicar."
+    ],
+    [
+      "Busca por foto y compara con más claridad",
+      "Sube una foto para encontrar productos iguales o similares. Se ocultan filas vacías; la verificación muestra información sobre grandes marcas y clientes Fortune 500. Son pistas que debes verificar, no una garantía de calidad."
+    ],
+    [
+      "Negociación y costes mejor definidos",
+      "El agente propone estrategias; en 1688 el primer mensaje es más breve por defecto. El cálculo de costes pregunta por los datos que faltan y permite enviar una consulta tras calcular el envío. Confirma aparte tarifas de transporte y condiciones."
+    ],
+    [
+      "Horarios al minuto y automatización por webhook",
+      "Las tareas se programan al minuto; las automatizaciones pueden iniciarse por webhook y devolver resultados. 0.40.1 reorganiza las plantillas. Escalona comprobaciones e informes; siguen siendo necesarias configuración y conexiones."
+    ],
+    [
+      "Más contexto y permisos más claros",
+      "La base de conocimiento admite 150 MB por documento y 50 MB por imagen. Alibaba.com Seller Expert incorpora Store Overview tras conectar la tienda; Taobao/Tmall mejoran los permisos y su renovación automática. Revisa el acceso antes de conectar cuentas."
+    ]
+  ],
+  "workflowTitle": "Empieza por un solo producto",
+  "steps": [
+    "Guarda mercado, presupuesto, cantidad y certificados obligatorios en Sourcing Profile.",
+    "Sube una foto y pide una tabla con fuentes, precios por volumen, MOQ y plazos; marca lo desconocido.",
+    "Verifica candidatos, solicita muestras y confirma costes. Después edita una imagen generada o programa un seguimiento."
+  ],
+  "promptLabel": "Instrucción para adaptar",
+  "prompt": "Usa mi Sourcing Profile y la foto adjunta para seleccionar 5 proveedores para mi mercado. Compara coincidencia del producto, precios por volumen, MOQ, plazos, coste de muestras y pruebas de certificación. Incluye fuentes, fechas y datos ausentes. Separa afirmaciones de hechos verificados. Prepara una consulta, pero no envíes mensajes, hagas pedidos ni cambies cuentas sin mi aprobación.",
+  "copy": "Copiar instrucción",
+  "copied": "Copiado",
+  "copyError": "No se pudo copiar. Selecciona el texto manualmente.",
+  "limitsTitle": "Lo que la actualización no promete",
+  "limits": [
+    "No se anuncia acceso gratuito ilimitado a todas las funciones. Comprueba créditos, cuotas, regiones y conexiones en Accio.",
+    "Una coincidencia por foto, historial o estimación de IA no sustituye muestras, documentos, inspecciones ni cotizaciones de transporte confirmadas.",
+    "Las funciones de tienda requieren una cuenta compatible conectada. Los webhooks deben configurarse."
+  ],
+  "faqTitle": "Preguntas frecuentes",
+  "faq": [
+    {
+      "q": "¿Accio Work 0.40 salió en diciembre?",
+      "a": "No: 0.40.0 salió el 25 de noviembre y 0.40.1 el 26 de noviembre de 2026. Este resumen presenta esas funciones para diciembre."
+    },
+    {
+      "q": "¿Por dónde empieza una pequeña empresa?",
+      "a": "Guarda Sourcing Profile y compara proveedores a partir de una foto. Revisa pruebas y datos ausentes antes de comprar."
+    }
+  ],
+  "ctaTitle": "Encarga a Accio una tarea de compra concreta",
+  "ctaText": "Empieza con un producto conocido y revisa el resultado. Consulta el plan y los límites actuales en el servicio.",
+  "ctaBtn": "Abrir Accio Work",
+  "sourceLabel": "Notas oficiales de Accio Work",
+  "moreTitle": "Guías prácticas relacionadas",
+  "seoTitle": "Accio Work en diciembre de 2026: qué aporta la versión 0.40 a tu negocio",
+  "keywords": [
+    "Accio Work 0.40",
+    "Sourcing Profile",
+    "Smart Image Canvas",
+    "Seis novedades para el trabajo diario"
+  ]
+}

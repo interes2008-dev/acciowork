@@ -8,6 +8,7 @@ import { WEBINARS_PATH, webinarsEvent } from "@/lib/events-webinars";
 import { CNY_PATH, cnyNews } from "@/lib/news-cny-2027";
 import { SELL_PATH, sellNews } from "@/lib/news-sell-2027";
 import { PHOTO_PATH, photoNews } from "@/lib/news-photo-sourcing";
+import { DEC_UPDATES_PATH, decUpdatesNews } from "@/lib/news-dec-updates";
 import { ZH_SELLER_ARTICLES, ZH_SELLER_SERIES, zhSellerPath } from "@/lib/news-zh-sellers";
 
 const COPY: Record<
@@ -129,6 +130,11 @@ export function BlogList({
         const arrow = lang === "ar" ? "←" : "→";
         return (
           <div className="mb-12 grid gap-4 md:grid-cols-2">
+            <a href={localizedPath(DEC_UPDATES_PATH, lang)} className="flex flex-col gap-2 rounded-lg border border-primary/30 bg-primary/5 p-6 transition hover:border-primary md:p-8">
+              <span className="text-xs font-semibold text-primary">{decUpdatesNews(lang).badge}</span>
+              <span className="text-2xl font-bold text-foreground">{decUpdatesNews(lang).title}</span>
+              <span className="text-foreground/70">{copy.read} {arrow}</span>
+            </a>
             <a href={localizedPath(PHOTO_PATH, lang)} className="flex flex-col gap-2 rounded-lg border border-primary/30 bg-primary/5 p-6 transition hover:border-primary md:p-8">
               <span className="text-xs font-semibold text-primary">{photoNews(lang).badge}</span>
               <span className="text-2xl font-bold text-foreground">{photoNews(lang).title}</span>
