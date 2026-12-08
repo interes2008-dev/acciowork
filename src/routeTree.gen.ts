@@ -82,6 +82,7 @@ import { Route as EsRoiRouteImport } from './routes/es.roi'
 import { Route as EsSupplierScorecardRouteImport } from './routes/es.supplier-scorecard'
 import { Route as EsTemplatesRouteImport } from './routes/es.templates'
 import { Route as EsTiktokShopRouteImport } from './routes/es.tiktok-shop'
+import { Route as EventsAccioDecember2026RouteImport } from './routes/events.accio-december-2026'
 import { Route as EventsAccioLiveWebinarsRouteImport } from './routes/events.accio-live-webinars'
 import { Route as EventsFreeForeverRouteImport } from './routes/events.free-forever'
 import { Route as ForIndexRouteImport } from './routes/for.index'
@@ -172,6 +173,7 @@ import { Route as ArBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './r
 import { Route as ArBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/ar.blog.what-to-sell-2027-trending-products-europe'
 import { Route as ArCompareIndexRouteImport } from './routes/ar.compare.index'
 import { Route as ArCompareCompetitorRouteImport } from './routes/ar.compare.$competitor'
+import { Route as ArEventsAccioDecember2026RouteImport } from './routes/ar.events.accio-december-2026'
 import { Route as ArEventsAccioLiveWebinarsRouteImport } from './routes/ar.events.accio-live-webinars'
 import { Route as ArEventsFreeForeverRouteImport } from './routes/ar.events.free-forever'
 import { Route as ArForIndexRouteImport } from './routes/ar.for.index'
@@ -195,6 +197,7 @@ import { Route as DeBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './r
 import { Route as DeBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/de.blog.what-to-sell-2027-trending-products-europe'
 import { Route as DeCompareIndexRouteImport } from './routes/de.compare.index'
 import { Route as DeCompareCompetitorRouteImport } from './routes/de.compare.$competitor'
+import { Route as DeEventsAccioDecember2026RouteImport } from './routes/de.events.accio-december-2026'
 import { Route as DeEventsAccioLiveWebinarsRouteImport } from './routes/de.events.accio-live-webinars'
 import { Route as DeEventsFreeForeverRouteImport } from './routes/de.events.free-forever'
 import { Route as DeForIndexRouteImport } from './routes/de.for.index'
@@ -218,6 +221,7 @@ import { Route as EsBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './r
 import { Route as EsBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/es.blog.what-to-sell-2027-trending-products-europe'
 import { Route as EsCompareIndexRouteImport } from './routes/es.compare.index'
 import { Route as EsCompareCompetitorRouteImport } from './routes/es.compare.$competitor'
+import { Route as EsEventsAccioDecember2026RouteImport } from './routes/es.events.accio-december-2026'
 import { Route as EsEventsAccioLiveWebinarsRouteImport } from './routes/es.events.accio-live-webinars'
 import { Route as EsEventsFreeForeverRouteImport } from './routes/es.events.free-forever'
 import { Route as EsForIndexRouteImport } from './routes/es.for.index'
@@ -241,6 +245,7 @@ import { Route as FrBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './r
 import { Route as FrBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/fr.blog.what-to-sell-2027-trending-products-europe'
 import { Route as FrCompareIndexRouteImport } from './routes/fr.compare.index'
 import { Route as FrCompareCompetitorRouteImport } from './routes/fr.compare.$competitor'
+import { Route as FrEventsAccioDecember2026RouteImport } from './routes/fr.events.accio-december-2026'
 import { Route as FrEventsAccioLiveWebinarsRouteImport } from './routes/fr.events.accio-live-webinars'
 import { Route as FrEventsFreeForeverRouteImport } from './routes/fr.events.free-forever'
 import { Route as FrForIndexRouteImport } from './routes/fr.for.index'
@@ -264,6 +269,7 @@ import { Route as HiBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './r
 import { Route as HiBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/hi.blog.what-to-sell-2027-trending-products-europe'
 import { Route as HiCompareIndexRouteImport } from './routes/hi.compare.index'
 import { Route as HiCompareCompetitorRouteImport } from './routes/hi.compare.$competitor'
+import { Route as HiEventsAccioDecember2026RouteImport } from './routes/hi.events.accio-december-2026'
 import { Route as HiEventsAccioLiveWebinarsRouteImport } from './routes/hi.events.accio-live-webinars'
 import { Route as HiEventsFreeForeverRouteImport } from './routes/hi.events.free-forever'
 import { Route as HiForIndexRouteImport } from './routes/hi.for.index'
@@ -287,6 +293,7 @@ import { Route as ItBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './r
 import { Route as ItBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/it.blog.what-to-sell-2027-trending-products-europe'
 import { Route as ItCompareIndexRouteImport } from './routes/it.compare.index'
 import { Route as ItCompareCompetitorRouteImport } from './routes/it.compare.$competitor'
+import { Route as ItEventsAccioDecember2026RouteImport } from './routes/it.events.accio-december-2026'
 import { Route as ItEventsAccioLiveWebinarsRouteImport } from './routes/it.events.accio-live-webinars'
 import { Route as ItEventsFreeForeverRouteImport } from './routes/it.events.free-forever'
 import { Route as ItForIndexRouteImport } from './routes/it.for.index'
@@ -310,6 +317,7 @@ import { Route as PtBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './r
 import { Route as PtBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/pt.blog.what-to-sell-2027-trending-products-europe'
 import { Route as PtCompareIndexRouteImport } from './routes/pt.compare.index'
 import { Route as PtCompareCompetitorRouteImport } from './routes/pt.compare.$competitor'
+import { Route as PtEventsAccioDecember2026RouteImport } from './routes/pt.events.accio-december-2026'
 import { Route as PtEventsAccioLiveWebinarsRouteImport } from './routes/pt.events.accio-live-webinars'
 import { Route as PtEventsFreeForeverRouteImport } from './routes/pt.events.free-forever'
 import { Route as PtForIndexRouteImport } from './routes/pt.for.index'
@@ -333,6 +341,7 @@ import { Route as RuBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './r
 import { Route as RuBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/ru.blog.what-to-sell-2027-trending-products-europe'
 import { Route as RuCompareIndexRouteImport } from './routes/ru.compare.index'
 import { Route as RuCompareCompetitorRouteImport } from './routes/ru.compare.$competitor'
+import { Route as RuEventsAccioDecember2026RouteImport } from './routes/ru.events.accio-december-2026'
 import { Route as RuEventsAccioLiveWebinarsRouteImport } from './routes/ru.events.accio-live-webinars'
 import { Route as RuEventsFreeForeverRouteImport } from './routes/ru.events.free-forever'
 import { Route as RuForIndexRouteImport } from './routes/ru.for.index'
@@ -359,6 +368,7 @@ import { Route as ZhBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './r
 import { Route as ZhBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/zh.blog.what-to-sell-2027-trending-products-europe'
 import { Route as ZhCompareIndexRouteImport } from './routes/zh.compare.index'
 import { Route as ZhCompareCompetitorRouteImport } from './routes/zh.compare.$competitor'
+import { Route as ZhEventsAccioDecember2026RouteImport } from './routes/zh.events.accio-december-2026'
 import { Route as ZhEventsAccioLiveWebinarsRouteImport } from './routes/zh.events.accio-live-webinars'
 import { Route as ZhEventsFreeForeverRouteImport } from './routes/zh.events.free-forever'
 import { Route as ZhForIndexRouteImport } from './routes/zh.for.index'
@@ -745,6 +755,11 @@ const EsTiktokShopRoute = EsTiktokShopRouteImport.update({
   id: '/tiktok-shop',
   path: '/tiktok-shop',
   getParentRoute: () => EsRoute,
+} as any)
+const EventsAccioDecember2026Route = EventsAccioDecember2026RouteImport.update({
+  id: '/events/accio-december-2026',
+  path: '/events/accio-december-2026',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const EventsAccioLiveWebinarsRoute = EventsAccioLiveWebinarsRouteImport.update({
   id: '/events/accio-live-webinars',
@@ -1208,6 +1223,12 @@ const ArCompareCompetitorRoute = ArCompareCompetitorRouteImport.update({
   path: '/compare/$competitor',
   getParentRoute: () => ArRoute,
 } as any)
+const ArEventsAccioDecember2026Route =
+  ArEventsAccioDecember2026RouteImport.update({
+    id: '/events/accio-december-2026',
+    path: '/events/accio-december-2026',
+    getParentRoute: () => ArRoute,
+  } as any)
 const ArEventsAccioLiveWebinarsRoute =
   ArEventsAccioLiveWebinarsRouteImport.update({
     id: '/events/accio-live-webinars',
@@ -1336,6 +1357,12 @@ const DeCompareCompetitorRoute = DeCompareCompetitorRouteImport.update({
   path: '/compare/$competitor',
   getParentRoute: () => DeRoute,
 } as any)
+const DeEventsAccioDecember2026Route =
+  DeEventsAccioDecember2026RouteImport.update({
+    id: '/events/accio-december-2026',
+    path: '/events/accio-december-2026',
+    getParentRoute: () => DeRoute,
+  } as any)
 const DeEventsAccioLiveWebinarsRoute =
   DeEventsAccioLiveWebinarsRouteImport.update({
     id: '/events/accio-live-webinars',
@@ -1464,6 +1491,12 @@ const EsCompareCompetitorRoute = EsCompareCompetitorRouteImport.update({
   path: '/compare/$competitor',
   getParentRoute: () => EsRoute,
 } as any)
+const EsEventsAccioDecember2026Route =
+  EsEventsAccioDecember2026RouteImport.update({
+    id: '/events/accio-december-2026',
+    path: '/events/accio-december-2026',
+    getParentRoute: () => EsRoute,
+  } as any)
 const EsEventsAccioLiveWebinarsRoute =
   EsEventsAccioLiveWebinarsRouteImport.update({
     id: '/events/accio-live-webinars',
@@ -1592,6 +1625,12 @@ const FrCompareCompetitorRoute = FrCompareCompetitorRouteImport.update({
   path: '/compare/$competitor',
   getParentRoute: () => FrRoute,
 } as any)
+const FrEventsAccioDecember2026Route =
+  FrEventsAccioDecember2026RouteImport.update({
+    id: '/events/accio-december-2026',
+    path: '/events/accio-december-2026',
+    getParentRoute: () => FrRoute,
+  } as any)
 const FrEventsAccioLiveWebinarsRoute =
   FrEventsAccioLiveWebinarsRouteImport.update({
     id: '/events/accio-live-webinars',
@@ -1720,6 +1759,12 @@ const HiCompareCompetitorRoute = HiCompareCompetitorRouteImport.update({
   path: '/compare/$competitor',
   getParentRoute: () => HiRoute,
 } as any)
+const HiEventsAccioDecember2026Route =
+  HiEventsAccioDecember2026RouteImport.update({
+    id: '/events/accio-december-2026',
+    path: '/events/accio-december-2026',
+    getParentRoute: () => HiRoute,
+  } as any)
 const HiEventsAccioLiveWebinarsRoute =
   HiEventsAccioLiveWebinarsRouteImport.update({
     id: '/events/accio-live-webinars',
@@ -1848,6 +1893,12 @@ const ItCompareCompetitorRoute = ItCompareCompetitorRouteImport.update({
   path: '/compare/$competitor',
   getParentRoute: () => ItRoute,
 } as any)
+const ItEventsAccioDecember2026Route =
+  ItEventsAccioDecember2026RouteImport.update({
+    id: '/events/accio-december-2026',
+    path: '/events/accio-december-2026',
+    getParentRoute: () => ItRoute,
+  } as any)
 const ItEventsAccioLiveWebinarsRoute =
   ItEventsAccioLiveWebinarsRouteImport.update({
     id: '/events/accio-live-webinars',
@@ -1976,6 +2027,12 @@ const PtCompareCompetitorRoute = PtCompareCompetitorRouteImport.update({
   path: '/compare/$competitor',
   getParentRoute: () => PtRoute,
 } as any)
+const PtEventsAccioDecember2026Route =
+  PtEventsAccioDecember2026RouteImport.update({
+    id: '/events/accio-december-2026',
+    path: '/events/accio-december-2026',
+    getParentRoute: () => PtRoute,
+  } as any)
 const PtEventsAccioLiveWebinarsRoute =
   PtEventsAccioLiveWebinarsRouteImport.update({
     id: '/events/accio-live-webinars',
@@ -2104,6 +2161,12 @@ const RuCompareCompetitorRoute = RuCompareCompetitorRouteImport.update({
   path: '/compare/$competitor',
   getParentRoute: () => RuRoute,
 } as any)
+const RuEventsAccioDecember2026Route =
+  RuEventsAccioDecember2026RouteImport.update({
+    id: '/events/accio-december-2026',
+    path: '/events/accio-december-2026',
+    getParentRoute: () => RuRoute,
+  } as any)
 const RuEventsAccioLiveWebinarsRoute =
   RuEventsAccioLiveWebinarsRouteImport.update({
     id: '/events/accio-live-webinars',
@@ -2250,6 +2313,12 @@ const ZhCompareCompetitorRoute = ZhCompareCompetitorRouteImport.update({
   path: '/compare/$competitor',
   getParentRoute: () => ZhRoute,
 } as any)
+const ZhEventsAccioDecember2026Route =
+  ZhEventsAccioDecember2026RouteImport.update({
+    id: '/events/accio-december-2026',
+    path: '/events/accio-december-2026',
+    getParentRoute: () => ZhRoute,
+  } as any)
 const ZhEventsAccioLiveWebinarsRoute =
   ZhEventsAccioLiveWebinarsRouteImport.update({
     id: '/events/accio-live-webinars',
@@ -2367,6 +2436,7 @@ export interface FileRoutesByFullPath {
   '/es/supplier-scorecard': typeof EsSupplierScorecardRoute
   '/es/templates': typeof EsTemplatesRoute
   '/es/tiktok-shop': typeof EsTiktokShopRoute
+  '/events/accio-december-2026': typeof EventsAccioDecember2026Route
   '/events/accio-live-webinars': typeof EventsAccioLiveWebinarsRoute
   '/events/free-forever': typeof EventsFreeForeverRoute
   '/for/$useCase': typeof ForUseCaseRoute
@@ -2460,6 +2530,7 @@ export interface FileRoutesByFullPath {
   '/ar/blog/how-to-find-verified-china-suppliers-ai': typeof ArBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ar/blog/what-to-sell-2027-trending-products-europe': typeof ArBlogWhatToSell2027TrendingProductsEuropeRoute
   '/ar/compare/$competitor': typeof ArCompareCompetitorRoute
+  '/ar/events/accio-december-2026': typeof ArEventsAccioDecember2026Route
   '/ar/events/accio-live-webinars': typeof ArEventsAccioLiveWebinarsRoute
   '/ar/events/free-forever': typeof ArEventsFreeForeverRoute
   '/ar/for/$useCase': typeof ArForUseCaseRoute
@@ -2479,6 +2550,7 @@ export interface FileRoutesByFullPath {
   '/de/blog/how-to-find-verified-china-suppliers-ai': typeof DeBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/de/blog/what-to-sell-2027-trending-products-europe': typeof DeBlogWhatToSell2027TrendingProductsEuropeRoute
   '/de/compare/$competitor': typeof DeCompareCompetitorRoute
+  '/de/events/accio-december-2026': typeof DeEventsAccioDecember2026Route
   '/de/events/accio-live-webinars': typeof DeEventsAccioLiveWebinarsRoute
   '/de/events/free-forever': typeof DeEventsFreeForeverRoute
   '/de/for/$useCase': typeof DeForUseCaseRoute
@@ -2498,6 +2570,7 @@ export interface FileRoutesByFullPath {
   '/es/blog/how-to-find-verified-china-suppliers-ai': typeof EsBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/es/blog/what-to-sell-2027-trending-products-europe': typeof EsBlogWhatToSell2027TrendingProductsEuropeRoute
   '/es/compare/$competitor': typeof EsCompareCompetitorRoute
+  '/es/events/accio-december-2026': typeof EsEventsAccioDecember2026Route
   '/es/events/accio-live-webinars': typeof EsEventsAccioLiveWebinarsRoute
   '/es/events/free-forever': typeof EsEventsFreeForeverRoute
   '/es/for/$useCase': typeof EsForUseCaseRoute
@@ -2517,6 +2590,7 @@ export interface FileRoutesByFullPath {
   '/fr/blog/how-to-find-verified-china-suppliers-ai': typeof FrBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/fr/blog/what-to-sell-2027-trending-products-europe': typeof FrBlogWhatToSell2027TrendingProductsEuropeRoute
   '/fr/compare/$competitor': typeof FrCompareCompetitorRoute
+  '/fr/events/accio-december-2026': typeof FrEventsAccioDecember2026Route
   '/fr/events/accio-live-webinars': typeof FrEventsAccioLiveWebinarsRoute
   '/fr/events/free-forever': typeof FrEventsFreeForeverRoute
   '/fr/for/$useCase': typeof FrForUseCaseRoute
@@ -2536,6 +2610,7 @@ export interface FileRoutesByFullPath {
   '/hi/blog/how-to-find-verified-china-suppliers-ai': typeof HiBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/hi/blog/what-to-sell-2027-trending-products-europe': typeof HiBlogWhatToSell2027TrendingProductsEuropeRoute
   '/hi/compare/$competitor': typeof HiCompareCompetitorRoute
+  '/hi/events/accio-december-2026': typeof HiEventsAccioDecember2026Route
   '/hi/events/accio-live-webinars': typeof HiEventsAccioLiveWebinarsRoute
   '/hi/events/free-forever': typeof HiEventsFreeForeverRoute
   '/hi/for/$useCase': typeof HiForUseCaseRoute
@@ -2555,6 +2630,7 @@ export interface FileRoutesByFullPath {
   '/it/blog/how-to-find-verified-china-suppliers-ai': typeof ItBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/it/blog/what-to-sell-2027-trending-products-europe': typeof ItBlogWhatToSell2027TrendingProductsEuropeRoute
   '/it/compare/$competitor': typeof ItCompareCompetitorRoute
+  '/it/events/accio-december-2026': typeof ItEventsAccioDecember2026Route
   '/it/events/accio-live-webinars': typeof ItEventsAccioLiveWebinarsRoute
   '/it/events/free-forever': typeof ItEventsFreeForeverRoute
   '/it/for/$useCase': typeof ItForUseCaseRoute
@@ -2574,6 +2650,7 @@ export interface FileRoutesByFullPath {
   '/pt/blog/how-to-find-verified-china-suppliers-ai': typeof PtBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/pt/blog/what-to-sell-2027-trending-products-europe': typeof PtBlogWhatToSell2027TrendingProductsEuropeRoute
   '/pt/compare/$competitor': typeof PtCompareCompetitorRoute
+  '/pt/events/accio-december-2026': typeof PtEventsAccioDecember2026Route
   '/pt/events/accio-live-webinars': typeof PtEventsAccioLiveWebinarsRoute
   '/pt/events/free-forever': typeof PtEventsFreeForeverRoute
   '/pt/for/$useCase': typeof PtForUseCaseRoute
@@ -2593,6 +2670,7 @@ export interface FileRoutesByFullPath {
   '/ru/blog/how-to-find-verified-china-suppliers-ai': typeof RuBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ru/blog/what-to-sell-2027-trending-products-europe': typeof RuBlogWhatToSell2027TrendingProductsEuropeRoute
   '/ru/compare/$competitor': typeof RuCompareCompetitorRoute
+  '/ru/events/accio-december-2026': typeof RuEventsAccioDecember2026Route
   '/ru/events/accio-live-webinars': typeof RuEventsAccioLiveWebinarsRoute
   '/ru/events/free-forever': typeof RuEventsFreeForeverRoute
   '/ru/for/$useCase': typeof RuForUseCaseRoute
@@ -2615,6 +2693,7 @@ export interface FileRoutesByFullPath {
   '/zh/blog/how-to-find-verified-china-suppliers-ai': typeof ZhBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/zh/blog/what-to-sell-2027-trending-products-europe': typeof ZhBlogWhatToSell2027TrendingProductsEuropeRoute
   '/zh/compare/$competitor': typeof ZhCompareCompetitorRoute
+  '/zh/events/accio-december-2026': typeof ZhEventsAccioDecember2026Route
   '/zh/events/accio-live-webinars': typeof ZhEventsAccioLiveWebinarsRoute
   '/zh/events/free-forever': typeof ZhEventsFreeForeverRoute
   '/zh/for/$useCase': typeof ZhForUseCaseRoute
@@ -2719,6 +2798,7 @@ export interface FileRoutesByTo {
   '/es/supplier-scorecard': typeof EsSupplierScorecardRoute
   '/es/templates': typeof EsTemplatesRoute
   '/es/tiktok-shop': typeof EsTiktokShopRoute
+  '/events/accio-december-2026': typeof EventsAccioDecember2026Route
   '/events/accio-live-webinars': typeof EventsAccioLiveWebinarsRoute
   '/events/free-forever': typeof EventsFreeForeverRoute
   '/for/$useCase': typeof ForUseCaseRoute
@@ -2812,6 +2892,7 @@ export interface FileRoutesByTo {
   '/ar/blog/how-to-find-verified-china-suppliers-ai': typeof ArBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ar/blog/what-to-sell-2027-trending-products-europe': typeof ArBlogWhatToSell2027TrendingProductsEuropeRoute
   '/ar/compare/$competitor': typeof ArCompareCompetitorRoute
+  '/ar/events/accio-december-2026': typeof ArEventsAccioDecember2026Route
   '/ar/events/accio-live-webinars': typeof ArEventsAccioLiveWebinarsRoute
   '/ar/events/free-forever': typeof ArEventsFreeForeverRoute
   '/ar/for/$useCase': typeof ArForUseCaseRoute
@@ -2831,6 +2912,7 @@ export interface FileRoutesByTo {
   '/de/blog/how-to-find-verified-china-suppliers-ai': typeof DeBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/de/blog/what-to-sell-2027-trending-products-europe': typeof DeBlogWhatToSell2027TrendingProductsEuropeRoute
   '/de/compare/$competitor': typeof DeCompareCompetitorRoute
+  '/de/events/accio-december-2026': typeof DeEventsAccioDecember2026Route
   '/de/events/accio-live-webinars': typeof DeEventsAccioLiveWebinarsRoute
   '/de/events/free-forever': typeof DeEventsFreeForeverRoute
   '/de/for/$useCase': typeof DeForUseCaseRoute
@@ -2850,6 +2932,7 @@ export interface FileRoutesByTo {
   '/es/blog/how-to-find-verified-china-suppliers-ai': typeof EsBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/es/blog/what-to-sell-2027-trending-products-europe': typeof EsBlogWhatToSell2027TrendingProductsEuropeRoute
   '/es/compare/$competitor': typeof EsCompareCompetitorRoute
+  '/es/events/accio-december-2026': typeof EsEventsAccioDecember2026Route
   '/es/events/accio-live-webinars': typeof EsEventsAccioLiveWebinarsRoute
   '/es/events/free-forever': typeof EsEventsFreeForeverRoute
   '/es/for/$useCase': typeof EsForUseCaseRoute
@@ -2869,6 +2952,7 @@ export interface FileRoutesByTo {
   '/fr/blog/how-to-find-verified-china-suppliers-ai': typeof FrBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/fr/blog/what-to-sell-2027-trending-products-europe': typeof FrBlogWhatToSell2027TrendingProductsEuropeRoute
   '/fr/compare/$competitor': typeof FrCompareCompetitorRoute
+  '/fr/events/accio-december-2026': typeof FrEventsAccioDecember2026Route
   '/fr/events/accio-live-webinars': typeof FrEventsAccioLiveWebinarsRoute
   '/fr/events/free-forever': typeof FrEventsFreeForeverRoute
   '/fr/for/$useCase': typeof FrForUseCaseRoute
@@ -2888,6 +2972,7 @@ export interface FileRoutesByTo {
   '/hi/blog/how-to-find-verified-china-suppliers-ai': typeof HiBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/hi/blog/what-to-sell-2027-trending-products-europe': typeof HiBlogWhatToSell2027TrendingProductsEuropeRoute
   '/hi/compare/$competitor': typeof HiCompareCompetitorRoute
+  '/hi/events/accio-december-2026': typeof HiEventsAccioDecember2026Route
   '/hi/events/accio-live-webinars': typeof HiEventsAccioLiveWebinarsRoute
   '/hi/events/free-forever': typeof HiEventsFreeForeverRoute
   '/hi/for/$useCase': typeof HiForUseCaseRoute
@@ -2907,6 +2992,7 @@ export interface FileRoutesByTo {
   '/it/blog/how-to-find-verified-china-suppliers-ai': typeof ItBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/it/blog/what-to-sell-2027-trending-products-europe': typeof ItBlogWhatToSell2027TrendingProductsEuropeRoute
   '/it/compare/$competitor': typeof ItCompareCompetitorRoute
+  '/it/events/accio-december-2026': typeof ItEventsAccioDecember2026Route
   '/it/events/accio-live-webinars': typeof ItEventsAccioLiveWebinarsRoute
   '/it/events/free-forever': typeof ItEventsFreeForeverRoute
   '/it/for/$useCase': typeof ItForUseCaseRoute
@@ -2926,6 +3012,7 @@ export interface FileRoutesByTo {
   '/pt/blog/how-to-find-verified-china-suppliers-ai': typeof PtBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/pt/blog/what-to-sell-2027-trending-products-europe': typeof PtBlogWhatToSell2027TrendingProductsEuropeRoute
   '/pt/compare/$competitor': typeof PtCompareCompetitorRoute
+  '/pt/events/accio-december-2026': typeof PtEventsAccioDecember2026Route
   '/pt/events/accio-live-webinars': typeof PtEventsAccioLiveWebinarsRoute
   '/pt/events/free-forever': typeof PtEventsFreeForeverRoute
   '/pt/for/$useCase': typeof PtForUseCaseRoute
@@ -2945,6 +3032,7 @@ export interface FileRoutesByTo {
   '/ru/blog/how-to-find-verified-china-suppliers-ai': typeof RuBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ru/blog/what-to-sell-2027-trending-products-europe': typeof RuBlogWhatToSell2027TrendingProductsEuropeRoute
   '/ru/compare/$competitor': typeof RuCompareCompetitorRoute
+  '/ru/events/accio-december-2026': typeof RuEventsAccioDecember2026Route
   '/ru/events/accio-live-webinars': typeof RuEventsAccioLiveWebinarsRoute
   '/ru/events/free-forever': typeof RuEventsFreeForeverRoute
   '/ru/for/$useCase': typeof RuForUseCaseRoute
@@ -2967,6 +3055,7 @@ export interface FileRoutesByTo {
   '/zh/blog/how-to-find-verified-china-suppliers-ai': typeof ZhBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/zh/blog/what-to-sell-2027-trending-products-europe': typeof ZhBlogWhatToSell2027TrendingProductsEuropeRoute
   '/zh/compare/$competitor': typeof ZhCompareCompetitorRoute
+  '/zh/events/accio-december-2026': typeof ZhEventsAccioDecember2026Route
   '/zh/events/accio-live-webinars': typeof ZhEventsAccioLiveWebinarsRoute
   '/zh/events/free-forever': typeof ZhEventsFreeForeverRoute
   '/zh/for/$useCase': typeof ZhForUseCaseRoute
@@ -3081,6 +3170,7 @@ export interface FileRoutesById {
   '/es/supplier-scorecard': typeof EsSupplierScorecardRoute
   '/es/templates': typeof EsTemplatesRoute
   '/es/tiktok-shop': typeof EsTiktokShopRoute
+  '/events/accio-december-2026': typeof EventsAccioDecember2026Route
   '/events/accio-live-webinars': typeof EventsAccioLiveWebinarsRoute
   '/events/free-forever': typeof EventsFreeForeverRoute
   '/for/$useCase': typeof ForUseCaseRoute
@@ -3174,6 +3264,7 @@ export interface FileRoutesById {
   '/ar/blog/how-to-find-verified-china-suppliers-ai': typeof ArBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ar/blog/what-to-sell-2027-trending-products-europe': typeof ArBlogWhatToSell2027TrendingProductsEuropeRoute
   '/ar/compare/$competitor': typeof ArCompareCompetitorRoute
+  '/ar/events/accio-december-2026': typeof ArEventsAccioDecember2026Route
   '/ar/events/accio-live-webinars': typeof ArEventsAccioLiveWebinarsRoute
   '/ar/events/free-forever': typeof ArEventsFreeForeverRoute
   '/ar/for/$useCase': typeof ArForUseCaseRoute
@@ -3193,6 +3284,7 @@ export interface FileRoutesById {
   '/de/blog/how-to-find-verified-china-suppliers-ai': typeof DeBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/de/blog/what-to-sell-2027-trending-products-europe': typeof DeBlogWhatToSell2027TrendingProductsEuropeRoute
   '/de/compare/$competitor': typeof DeCompareCompetitorRoute
+  '/de/events/accio-december-2026': typeof DeEventsAccioDecember2026Route
   '/de/events/accio-live-webinars': typeof DeEventsAccioLiveWebinarsRoute
   '/de/events/free-forever': typeof DeEventsFreeForeverRoute
   '/de/for/$useCase': typeof DeForUseCaseRoute
@@ -3212,6 +3304,7 @@ export interface FileRoutesById {
   '/es/blog/how-to-find-verified-china-suppliers-ai': typeof EsBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/es/blog/what-to-sell-2027-trending-products-europe': typeof EsBlogWhatToSell2027TrendingProductsEuropeRoute
   '/es/compare/$competitor': typeof EsCompareCompetitorRoute
+  '/es/events/accio-december-2026': typeof EsEventsAccioDecember2026Route
   '/es/events/accio-live-webinars': typeof EsEventsAccioLiveWebinarsRoute
   '/es/events/free-forever': typeof EsEventsFreeForeverRoute
   '/es/for/$useCase': typeof EsForUseCaseRoute
@@ -3231,6 +3324,7 @@ export interface FileRoutesById {
   '/fr/blog/how-to-find-verified-china-suppliers-ai': typeof FrBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/fr/blog/what-to-sell-2027-trending-products-europe': typeof FrBlogWhatToSell2027TrendingProductsEuropeRoute
   '/fr/compare/$competitor': typeof FrCompareCompetitorRoute
+  '/fr/events/accio-december-2026': typeof FrEventsAccioDecember2026Route
   '/fr/events/accio-live-webinars': typeof FrEventsAccioLiveWebinarsRoute
   '/fr/events/free-forever': typeof FrEventsFreeForeverRoute
   '/fr/for/$useCase': typeof FrForUseCaseRoute
@@ -3250,6 +3344,7 @@ export interface FileRoutesById {
   '/hi/blog/how-to-find-verified-china-suppliers-ai': typeof HiBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/hi/blog/what-to-sell-2027-trending-products-europe': typeof HiBlogWhatToSell2027TrendingProductsEuropeRoute
   '/hi/compare/$competitor': typeof HiCompareCompetitorRoute
+  '/hi/events/accio-december-2026': typeof HiEventsAccioDecember2026Route
   '/hi/events/accio-live-webinars': typeof HiEventsAccioLiveWebinarsRoute
   '/hi/events/free-forever': typeof HiEventsFreeForeverRoute
   '/hi/for/$useCase': typeof HiForUseCaseRoute
@@ -3269,6 +3364,7 @@ export interface FileRoutesById {
   '/it/blog/how-to-find-verified-china-suppliers-ai': typeof ItBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/it/blog/what-to-sell-2027-trending-products-europe': typeof ItBlogWhatToSell2027TrendingProductsEuropeRoute
   '/it/compare/$competitor': typeof ItCompareCompetitorRoute
+  '/it/events/accio-december-2026': typeof ItEventsAccioDecember2026Route
   '/it/events/accio-live-webinars': typeof ItEventsAccioLiveWebinarsRoute
   '/it/events/free-forever': typeof ItEventsFreeForeverRoute
   '/it/for/$useCase': typeof ItForUseCaseRoute
@@ -3288,6 +3384,7 @@ export interface FileRoutesById {
   '/pt/blog/how-to-find-verified-china-suppliers-ai': typeof PtBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/pt/blog/what-to-sell-2027-trending-products-europe': typeof PtBlogWhatToSell2027TrendingProductsEuropeRoute
   '/pt/compare/$competitor': typeof PtCompareCompetitorRoute
+  '/pt/events/accio-december-2026': typeof PtEventsAccioDecember2026Route
   '/pt/events/accio-live-webinars': typeof PtEventsAccioLiveWebinarsRoute
   '/pt/events/free-forever': typeof PtEventsFreeForeverRoute
   '/pt/for/$useCase': typeof PtForUseCaseRoute
@@ -3307,6 +3404,7 @@ export interface FileRoutesById {
   '/ru/blog/how-to-find-verified-china-suppliers-ai': typeof RuBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ru/blog/what-to-sell-2027-trending-products-europe': typeof RuBlogWhatToSell2027TrendingProductsEuropeRoute
   '/ru/compare/$competitor': typeof RuCompareCompetitorRoute
+  '/ru/events/accio-december-2026': typeof RuEventsAccioDecember2026Route
   '/ru/events/accio-live-webinars': typeof RuEventsAccioLiveWebinarsRoute
   '/ru/events/free-forever': typeof RuEventsFreeForeverRoute
   '/ru/for/$useCase': typeof RuForUseCaseRoute
@@ -3329,6 +3427,7 @@ export interface FileRoutesById {
   '/zh/blog/how-to-find-verified-china-suppliers-ai': typeof ZhBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/zh/blog/what-to-sell-2027-trending-products-europe': typeof ZhBlogWhatToSell2027TrendingProductsEuropeRoute
   '/zh/compare/$competitor': typeof ZhCompareCompetitorRoute
+  '/zh/events/accio-december-2026': typeof ZhEventsAccioDecember2026Route
   '/zh/events/accio-live-webinars': typeof ZhEventsAccioLiveWebinarsRoute
   '/zh/events/free-forever': typeof ZhEventsFreeForeverRoute
   '/zh/for/$useCase': typeof ZhForUseCaseRoute
@@ -3444,6 +3543,7 @@ export interface FileRouteTypes {
     | '/es/supplier-scorecard'
     | '/es/templates'
     | '/es/tiktok-shop'
+    | '/events/accio-december-2026'
     | '/events/accio-live-webinars'
     | '/events/free-forever'
     | '/for/$useCase'
@@ -3537,6 +3637,7 @@ export interface FileRouteTypes {
     | '/ar/blog/how-to-find-verified-china-suppliers-ai'
     | '/ar/blog/what-to-sell-2027-trending-products-europe'
     | '/ar/compare/$competitor'
+    | '/ar/events/accio-december-2026'
     | '/ar/events/accio-live-webinars'
     | '/ar/events/free-forever'
     | '/ar/for/$useCase'
@@ -3556,6 +3657,7 @@ export interface FileRouteTypes {
     | '/de/blog/how-to-find-verified-china-suppliers-ai'
     | '/de/blog/what-to-sell-2027-trending-products-europe'
     | '/de/compare/$competitor'
+    | '/de/events/accio-december-2026'
     | '/de/events/accio-live-webinars'
     | '/de/events/free-forever'
     | '/de/for/$useCase'
@@ -3575,6 +3677,7 @@ export interface FileRouteTypes {
     | '/es/blog/how-to-find-verified-china-suppliers-ai'
     | '/es/blog/what-to-sell-2027-trending-products-europe'
     | '/es/compare/$competitor'
+    | '/es/events/accio-december-2026'
     | '/es/events/accio-live-webinars'
     | '/es/events/free-forever'
     | '/es/for/$useCase'
@@ -3594,6 +3697,7 @@ export interface FileRouteTypes {
     | '/fr/blog/how-to-find-verified-china-suppliers-ai'
     | '/fr/blog/what-to-sell-2027-trending-products-europe'
     | '/fr/compare/$competitor'
+    | '/fr/events/accio-december-2026'
     | '/fr/events/accio-live-webinars'
     | '/fr/events/free-forever'
     | '/fr/for/$useCase'
@@ -3613,6 +3717,7 @@ export interface FileRouteTypes {
     | '/hi/blog/how-to-find-verified-china-suppliers-ai'
     | '/hi/blog/what-to-sell-2027-trending-products-europe'
     | '/hi/compare/$competitor'
+    | '/hi/events/accio-december-2026'
     | '/hi/events/accio-live-webinars'
     | '/hi/events/free-forever'
     | '/hi/for/$useCase'
@@ -3632,6 +3737,7 @@ export interface FileRouteTypes {
     | '/it/blog/how-to-find-verified-china-suppliers-ai'
     | '/it/blog/what-to-sell-2027-trending-products-europe'
     | '/it/compare/$competitor'
+    | '/it/events/accio-december-2026'
     | '/it/events/accio-live-webinars'
     | '/it/events/free-forever'
     | '/it/for/$useCase'
@@ -3651,6 +3757,7 @@ export interface FileRouteTypes {
     | '/pt/blog/how-to-find-verified-china-suppliers-ai'
     | '/pt/blog/what-to-sell-2027-trending-products-europe'
     | '/pt/compare/$competitor'
+    | '/pt/events/accio-december-2026'
     | '/pt/events/accio-live-webinars'
     | '/pt/events/free-forever'
     | '/pt/for/$useCase'
@@ -3670,6 +3777,7 @@ export interface FileRouteTypes {
     | '/ru/blog/how-to-find-verified-china-suppliers-ai'
     | '/ru/blog/what-to-sell-2027-trending-products-europe'
     | '/ru/compare/$competitor'
+    | '/ru/events/accio-december-2026'
     | '/ru/events/accio-live-webinars'
     | '/ru/events/free-forever'
     | '/ru/for/$useCase'
@@ -3692,6 +3800,7 @@ export interface FileRouteTypes {
     | '/zh/blog/how-to-find-verified-china-suppliers-ai'
     | '/zh/blog/what-to-sell-2027-trending-products-europe'
     | '/zh/compare/$competitor'
+    | '/zh/events/accio-december-2026'
     | '/zh/events/accio-live-webinars'
     | '/zh/events/free-forever'
     | '/zh/for/$useCase'
@@ -3796,6 +3905,7 @@ export interface FileRouteTypes {
     | '/es/supplier-scorecard'
     | '/es/templates'
     | '/es/tiktok-shop'
+    | '/events/accio-december-2026'
     | '/events/accio-live-webinars'
     | '/events/free-forever'
     | '/for/$useCase'
@@ -3889,6 +3999,7 @@ export interface FileRouteTypes {
     | '/ar/blog/how-to-find-verified-china-suppliers-ai'
     | '/ar/blog/what-to-sell-2027-trending-products-europe'
     | '/ar/compare/$competitor'
+    | '/ar/events/accio-december-2026'
     | '/ar/events/accio-live-webinars'
     | '/ar/events/free-forever'
     | '/ar/for/$useCase'
@@ -3908,6 +4019,7 @@ export interface FileRouteTypes {
     | '/de/blog/how-to-find-verified-china-suppliers-ai'
     | '/de/blog/what-to-sell-2027-trending-products-europe'
     | '/de/compare/$competitor'
+    | '/de/events/accio-december-2026'
     | '/de/events/accio-live-webinars'
     | '/de/events/free-forever'
     | '/de/for/$useCase'
@@ -3927,6 +4039,7 @@ export interface FileRouteTypes {
     | '/es/blog/how-to-find-verified-china-suppliers-ai'
     | '/es/blog/what-to-sell-2027-trending-products-europe'
     | '/es/compare/$competitor'
+    | '/es/events/accio-december-2026'
     | '/es/events/accio-live-webinars'
     | '/es/events/free-forever'
     | '/es/for/$useCase'
@@ -3946,6 +4059,7 @@ export interface FileRouteTypes {
     | '/fr/blog/how-to-find-verified-china-suppliers-ai'
     | '/fr/blog/what-to-sell-2027-trending-products-europe'
     | '/fr/compare/$competitor'
+    | '/fr/events/accio-december-2026'
     | '/fr/events/accio-live-webinars'
     | '/fr/events/free-forever'
     | '/fr/for/$useCase'
@@ -3965,6 +4079,7 @@ export interface FileRouteTypes {
     | '/hi/blog/how-to-find-verified-china-suppliers-ai'
     | '/hi/blog/what-to-sell-2027-trending-products-europe'
     | '/hi/compare/$competitor'
+    | '/hi/events/accio-december-2026'
     | '/hi/events/accio-live-webinars'
     | '/hi/events/free-forever'
     | '/hi/for/$useCase'
@@ -3984,6 +4099,7 @@ export interface FileRouteTypes {
     | '/it/blog/how-to-find-verified-china-suppliers-ai'
     | '/it/blog/what-to-sell-2027-trending-products-europe'
     | '/it/compare/$competitor'
+    | '/it/events/accio-december-2026'
     | '/it/events/accio-live-webinars'
     | '/it/events/free-forever'
     | '/it/for/$useCase'
@@ -4003,6 +4119,7 @@ export interface FileRouteTypes {
     | '/pt/blog/how-to-find-verified-china-suppliers-ai'
     | '/pt/blog/what-to-sell-2027-trending-products-europe'
     | '/pt/compare/$competitor'
+    | '/pt/events/accio-december-2026'
     | '/pt/events/accio-live-webinars'
     | '/pt/events/free-forever'
     | '/pt/for/$useCase'
@@ -4022,6 +4139,7 @@ export interface FileRouteTypes {
     | '/ru/blog/how-to-find-verified-china-suppliers-ai'
     | '/ru/blog/what-to-sell-2027-trending-products-europe'
     | '/ru/compare/$competitor'
+    | '/ru/events/accio-december-2026'
     | '/ru/events/accio-live-webinars'
     | '/ru/events/free-forever'
     | '/ru/for/$useCase'
@@ -4044,6 +4162,7 @@ export interface FileRouteTypes {
     | '/zh/blog/how-to-find-verified-china-suppliers-ai'
     | '/zh/blog/what-to-sell-2027-trending-products-europe'
     | '/zh/compare/$competitor'
+    | '/zh/events/accio-december-2026'
     | '/zh/events/accio-live-webinars'
     | '/zh/events/free-forever'
     | '/zh/for/$useCase'
@@ -4157,6 +4276,7 @@ export interface FileRouteTypes {
     | '/es/supplier-scorecard'
     | '/es/templates'
     | '/es/tiktok-shop'
+    | '/events/accio-december-2026'
     | '/events/accio-live-webinars'
     | '/events/free-forever'
     | '/for/$useCase'
@@ -4250,6 +4370,7 @@ export interface FileRouteTypes {
     | '/ar/blog/how-to-find-verified-china-suppliers-ai'
     | '/ar/blog/what-to-sell-2027-trending-products-europe'
     | '/ar/compare/$competitor'
+    | '/ar/events/accio-december-2026'
     | '/ar/events/accio-live-webinars'
     | '/ar/events/free-forever'
     | '/ar/for/$useCase'
@@ -4269,6 +4390,7 @@ export interface FileRouteTypes {
     | '/de/blog/how-to-find-verified-china-suppliers-ai'
     | '/de/blog/what-to-sell-2027-trending-products-europe'
     | '/de/compare/$competitor'
+    | '/de/events/accio-december-2026'
     | '/de/events/accio-live-webinars'
     | '/de/events/free-forever'
     | '/de/for/$useCase'
@@ -4288,6 +4410,7 @@ export interface FileRouteTypes {
     | '/es/blog/how-to-find-verified-china-suppliers-ai'
     | '/es/blog/what-to-sell-2027-trending-products-europe'
     | '/es/compare/$competitor'
+    | '/es/events/accio-december-2026'
     | '/es/events/accio-live-webinars'
     | '/es/events/free-forever'
     | '/es/for/$useCase'
@@ -4307,6 +4430,7 @@ export interface FileRouteTypes {
     | '/fr/blog/how-to-find-verified-china-suppliers-ai'
     | '/fr/blog/what-to-sell-2027-trending-products-europe'
     | '/fr/compare/$competitor'
+    | '/fr/events/accio-december-2026'
     | '/fr/events/accio-live-webinars'
     | '/fr/events/free-forever'
     | '/fr/for/$useCase'
@@ -4326,6 +4450,7 @@ export interface FileRouteTypes {
     | '/hi/blog/how-to-find-verified-china-suppliers-ai'
     | '/hi/blog/what-to-sell-2027-trending-products-europe'
     | '/hi/compare/$competitor'
+    | '/hi/events/accio-december-2026'
     | '/hi/events/accio-live-webinars'
     | '/hi/events/free-forever'
     | '/hi/for/$useCase'
@@ -4345,6 +4470,7 @@ export interface FileRouteTypes {
     | '/it/blog/how-to-find-verified-china-suppliers-ai'
     | '/it/blog/what-to-sell-2027-trending-products-europe'
     | '/it/compare/$competitor'
+    | '/it/events/accio-december-2026'
     | '/it/events/accio-live-webinars'
     | '/it/events/free-forever'
     | '/it/for/$useCase'
@@ -4364,6 +4490,7 @@ export interface FileRouteTypes {
     | '/pt/blog/how-to-find-verified-china-suppliers-ai'
     | '/pt/blog/what-to-sell-2027-trending-products-europe'
     | '/pt/compare/$competitor'
+    | '/pt/events/accio-december-2026'
     | '/pt/events/accio-live-webinars'
     | '/pt/events/free-forever'
     | '/pt/for/$useCase'
@@ -4383,6 +4510,7 @@ export interface FileRouteTypes {
     | '/ru/blog/how-to-find-verified-china-suppliers-ai'
     | '/ru/blog/what-to-sell-2027-trending-products-europe'
     | '/ru/compare/$competitor'
+    | '/ru/events/accio-december-2026'
     | '/ru/events/accio-live-webinars'
     | '/ru/events/free-forever'
     | '/ru/for/$useCase'
@@ -4405,6 +4533,7 @@ export interface FileRouteTypes {
     | '/zh/blog/how-to-find-verified-china-suppliers-ai'
     | '/zh/blog/what-to-sell-2027-trending-products-europe'
     | '/zh/compare/$competitor'
+    | '/zh/events/accio-december-2026'
     | '/zh/events/accio-live-webinars'
     | '/zh/events/free-forever'
     | '/zh/for/$useCase'
@@ -4489,6 +4618,7 @@ export interface RootRouteChildren {
   BlogHowToFindVerifiedChinaSuppliersAiRoute: typeof BlogHowToFindVerifiedChinaSuppliersAiRoute
   BlogWhatToSell2027TrendingProductsEuropeRoute: typeof BlogWhatToSell2027TrendingProductsEuropeRoute
   CompareCompetitorRoute: typeof CompareCompetitorRoute
+  EventsAccioDecember2026Route: typeof EventsAccioDecember2026Route
   EventsAccioLiveWebinarsRoute: typeof EventsAccioLiveWebinarsRoute
   EventsFreeForeverRoute: typeof EventsFreeForeverRoute
   ForUseCaseRoute: typeof ForUseCaseRoute
@@ -5015,6 +5145,13 @@ declare module '@tanstack/react-router' {
       fullPath: '/es/tiktok-shop'
       preLoaderRoute: typeof EsTiktokShopRouteImport
       parentRoute: typeof EsRoute
+    }
+    '/events/accio-december-2026': {
+      id: '/events/accio-december-2026'
+      path: '/events/accio-december-2026'
+      fullPath: '/events/accio-december-2026'
+      preLoaderRoute: typeof EventsAccioDecember2026RouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/events/accio-live-webinars': {
       id: '/events/accio-live-webinars'
@@ -5646,6 +5783,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArCompareCompetitorRouteImport
       parentRoute: typeof ArRoute
     }
+    '/ar/events/accio-december-2026': {
+      id: '/ar/events/accio-december-2026'
+      path: '/events/accio-december-2026'
+      fullPath: '/ar/events/accio-december-2026'
+      preLoaderRoute: typeof ArEventsAccioDecember2026RouteImport
+      parentRoute: typeof ArRoute
+    }
     '/ar/events/accio-live-webinars': {
       id: '/ar/events/accio-live-webinars'
       path: '/events/accio-live-webinars'
@@ -5805,6 +5949,13 @@ declare module '@tanstack/react-router' {
       path: '/compare/$competitor'
       fullPath: '/de/compare/$competitor'
       preLoaderRoute: typeof DeCompareCompetitorRouteImport
+      parentRoute: typeof DeRoute
+    }
+    '/de/events/accio-december-2026': {
+      id: '/de/events/accio-december-2026'
+      path: '/events/accio-december-2026'
+      fullPath: '/de/events/accio-december-2026'
+      preLoaderRoute: typeof DeEventsAccioDecember2026RouteImport
       parentRoute: typeof DeRoute
     }
     '/de/events/accio-live-webinars': {
@@ -5968,6 +6119,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EsCompareCompetitorRouteImport
       parentRoute: typeof EsRoute
     }
+    '/es/events/accio-december-2026': {
+      id: '/es/events/accio-december-2026'
+      path: '/events/accio-december-2026'
+      fullPath: '/es/events/accio-december-2026'
+      preLoaderRoute: typeof EsEventsAccioDecember2026RouteImport
+      parentRoute: typeof EsRoute
+    }
     '/es/events/accio-live-webinars': {
       id: '/es/events/accio-live-webinars'
       path: '/events/accio-live-webinars'
@@ -6127,6 +6285,13 @@ declare module '@tanstack/react-router' {
       path: '/compare/$competitor'
       fullPath: '/fr/compare/$competitor'
       preLoaderRoute: typeof FrCompareCompetitorRouteImport
+      parentRoute: typeof FrRoute
+    }
+    '/fr/events/accio-december-2026': {
+      id: '/fr/events/accio-december-2026'
+      path: '/events/accio-december-2026'
+      fullPath: '/fr/events/accio-december-2026'
+      preLoaderRoute: typeof FrEventsAccioDecember2026RouteImport
       parentRoute: typeof FrRoute
     }
     '/fr/events/accio-live-webinars': {
@@ -6290,6 +6455,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HiCompareCompetitorRouteImport
       parentRoute: typeof HiRoute
     }
+    '/hi/events/accio-december-2026': {
+      id: '/hi/events/accio-december-2026'
+      path: '/events/accio-december-2026'
+      fullPath: '/hi/events/accio-december-2026'
+      preLoaderRoute: typeof HiEventsAccioDecember2026RouteImport
+      parentRoute: typeof HiRoute
+    }
     '/hi/events/accio-live-webinars': {
       id: '/hi/events/accio-live-webinars'
       path: '/events/accio-live-webinars'
@@ -6449,6 +6621,13 @@ declare module '@tanstack/react-router' {
       path: '/compare/$competitor'
       fullPath: '/it/compare/$competitor'
       preLoaderRoute: typeof ItCompareCompetitorRouteImport
+      parentRoute: typeof ItRoute
+    }
+    '/it/events/accio-december-2026': {
+      id: '/it/events/accio-december-2026'
+      path: '/events/accio-december-2026'
+      fullPath: '/it/events/accio-december-2026'
+      preLoaderRoute: typeof ItEventsAccioDecember2026RouteImport
       parentRoute: typeof ItRoute
     }
     '/it/events/accio-live-webinars': {
@@ -6612,6 +6791,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PtCompareCompetitorRouteImport
       parentRoute: typeof PtRoute
     }
+    '/pt/events/accio-december-2026': {
+      id: '/pt/events/accio-december-2026'
+      path: '/events/accio-december-2026'
+      fullPath: '/pt/events/accio-december-2026'
+      preLoaderRoute: typeof PtEventsAccioDecember2026RouteImport
+      parentRoute: typeof PtRoute
+    }
     '/pt/events/accio-live-webinars': {
       id: '/pt/events/accio-live-webinars'
       path: '/events/accio-live-webinars'
@@ -6771,6 +6957,13 @@ declare module '@tanstack/react-router' {
       path: '/compare/$competitor'
       fullPath: '/ru/compare/$competitor'
       preLoaderRoute: typeof RuCompareCompetitorRouteImport
+      parentRoute: typeof RuRoute
+    }
+    '/ru/events/accio-december-2026': {
+      id: '/ru/events/accio-december-2026'
+      path: '/events/accio-december-2026'
+      fullPath: '/ru/events/accio-december-2026'
+      preLoaderRoute: typeof RuEventsAccioDecember2026RouteImport
       parentRoute: typeof RuRoute
     }
     '/ru/events/accio-live-webinars': {
@@ -6955,6 +7148,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ZhCompareCompetitorRouteImport
       parentRoute: typeof ZhRoute
     }
+    '/zh/events/accio-december-2026': {
+      id: '/zh/events/accio-december-2026'
+      path: '/events/accio-december-2026'
+      fullPath: '/zh/events/accio-december-2026'
+      preLoaderRoute: typeof ZhEventsAccioDecember2026RouteImport
+      parentRoute: typeof ZhRoute
+    }
     '/zh/events/accio-live-webinars': {
       id: '/zh/events/accio-live-webinars'
       path: '/events/accio-live-webinars'
@@ -7048,6 +7248,7 @@ interface ArRouteChildren {
   ArBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof ArBlogHowToFindVerifiedChinaSuppliersAiRoute
   ArBlogWhatToSell2027TrendingProductsEuropeRoute: typeof ArBlogWhatToSell2027TrendingProductsEuropeRoute
   ArCompareCompetitorRoute: typeof ArCompareCompetitorRoute
+  ArEventsAccioDecember2026Route: typeof ArEventsAccioDecember2026Route
   ArEventsAccioLiveWebinarsRoute: typeof ArEventsAccioLiveWebinarsRoute
   ArEventsFreeForeverRoute: typeof ArEventsFreeForeverRoute
   ArForUseCaseRoute: typeof ArForUseCaseRoute
@@ -7096,6 +7297,7 @@ const ArRouteChildren: ArRouteChildren = {
   ArBlogWhatToSell2027TrendingProductsEuropeRoute:
     ArBlogWhatToSell2027TrendingProductsEuropeRoute,
   ArCompareCompetitorRoute: ArCompareCompetitorRoute,
+  ArEventsAccioDecember2026Route: ArEventsAccioDecember2026Route,
   ArEventsAccioLiveWebinarsRoute: ArEventsAccioLiveWebinarsRoute,
   ArEventsFreeForeverRoute: ArEventsFreeForeverRoute,
   ArForUseCaseRoute: ArForUseCaseRoute,
@@ -7135,6 +7337,7 @@ interface DeRouteChildren {
   DeBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof DeBlogHowToFindVerifiedChinaSuppliersAiRoute
   DeBlogWhatToSell2027TrendingProductsEuropeRoute: typeof DeBlogWhatToSell2027TrendingProductsEuropeRoute
   DeCompareCompetitorRoute: typeof DeCompareCompetitorRoute
+  DeEventsAccioDecember2026Route: typeof DeEventsAccioDecember2026Route
   DeEventsAccioLiveWebinarsRoute: typeof DeEventsAccioLiveWebinarsRoute
   DeEventsFreeForeverRoute: typeof DeEventsFreeForeverRoute
   DeForUseCaseRoute: typeof DeForUseCaseRoute
@@ -7183,6 +7386,7 @@ const DeRouteChildren: DeRouteChildren = {
   DeBlogWhatToSell2027TrendingProductsEuropeRoute:
     DeBlogWhatToSell2027TrendingProductsEuropeRoute,
   DeCompareCompetitorRoute: DeCompareCompetitorRoute,
+  DeEventsAccioDecember2026Route: DeEventsAccioDecember2026Route,
   DeEventsAccioLiveWebinarsRoute: DeEventsAccioLiveWebinarsRoute,
   DeEventsFreeForeverRoute: DeEventsFreeForeverRoute,
   DeForUseCaseRoute: DeForUseCaseRoute,
@@ -7222,6 +7426,7 @@ interface EsRouteChildren {
   EsBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof EsBlogHowToFindVerifiedChinaSuppliersAiRoute
   EsBlogWhatToSell2027TrendingProductsEuropeRoute: typeof EsBlogWhatToSell2027TrendingProductsEuropeRoute
   EsCompareCompetitorRoute: typeof EsCompareCompetitorRoute
+  EsEventsAccioDecember2026Route: typeof EsEventsAccioDecember2026Route
   EsEventsAccioLiveWebinarsRoute: typeof EsEventsAccioLiveWebinarsRoute
   EsEventsFreeForeverRoute: typeof EsEventsFreeForeverRoute
   EsForUseCaseRoute: typeof EsForUseCaseRoute
@@ -7270,6 +7475,7 @@ const EsRouteChildren: EsRouteChildren = {
   EsBlogWhatToSell2027TrendingProductsEuropeRoute:
     EsBlogWhatToSell2027TrendingProductsEuropeRoute,
   EsCompareCompetitorRoute: EsCompareCompetitorRoute,
+  EsEventsAccioDecember2026Route: EsEventsAccioDecember2026Route,
   EsEventsAccioLiveWebinarsRoute: EsEventsAccioLiveWebinarsRoute,
   EsEventsFreeForeverRoute: EsEventsFreeForeverRoute,
   EsForUseCaseRoute: EsForUseCaseRoute,
@@ -7309,6 +7515,7 @@ interface FrRouteChildren {
   FrBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof FrBlogHowToFindVerifiedChinaSuppliersAiRoute
   FrBlogWhatToSell2027TrendingProductsEuropeRoute: typeof FrBlogWhatToSell2027TrendingProductsEuropeRoute
   FrCompareCompetitorRoute: typeof FrCompareCompetitorRoute
+  FrEventsAccioDecember2026Route: typeof FrEventsAccioDecember2026Route
   FrEventsAccioLiveWebinarsRoute: typeof FrEventsAccioLiveWebinarsRoute
   FrEventsFreeForeverRoute: typeof FrEventsFreeForeverRoute
   FrForUseCaseRoute: typeof FrForUseCaseRoute
@@ -7357,6 +7564,7 @@ const FrRouteChildren: FrRouteChildren = {
   FrBlogWhatToSell2027TrendingProductsEuropeRoute:
     FrBlogWhatToSell2027TrendingProductsEuropeRoute,
   FrCompareCompetitorRoute: FrCompareCompetitorRoute,
+  FrEventsAccioDecember2026Route: FrEventsAccioDecember2026Route,
   FrEventsAccioLiveWebinarsRoute: FrEventsAccioLiveWebinarsRoute,
   FrEventsFreeForeverRoute: FrEventsFreeForeverRoute,
   FrForUseCaseRoute: FrForUseCaseRoute,
@@ -7396,6 +7604,7 @@ interface HiRouteChildren {
   HiBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof HiBlogHowToFindVerifiedChinaSuppliersAiRoute
   HiBlogWhatToSell2027TrendingProductsEuropeRoute: typeof HiBlogWhatToSell2027TrendingProductsEuropeRoute
   HiCompareCompetitorRoute: typeof HiCompareCompetitorRoute
+  HiEventsAccioDecember2026Route: typeof HiEventsAccioDecember2026Route
   HiEventsAccioLiveWebinarsRoute: typeof HiEventsAccioLiveWebinarsRoute
   HiEventsFreeForeverRoute: typeof HiEventsFreeForeverRoute
   HiForUseCaseRoute: typeof HiForUseCaseRoute
@@ -7444,6 +7653,7 @@ const HiRouteChildren: HiRouteChildren = {
   HiBlogWhatToSell2027TrendingProductsEuropeRoute:
     HiBlogWhatToSell2027TrendingProductsEuropeRoute,
   HiCompareCompetitorRoute: HiCompareCompetitorRoute,
+  HiEventsAccioDecember2026Route: HiEventsAccioDecember2026Route,
   HiEventsAccioLiveWebinarsRoute: HiEventsAccioLiveWebinarsRoute,
   HiEventsFreeForeverRoute: HiEventsFreeForeverRoute,
   HiForUseCaseRoute: HiForUseCaseRoute,
@@ -7483,6 +7693,7 @@ interface ItRouteChildren {
   ItBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof ItBlogHowToFindVerifiedChinaSuppliersAiRoute
   ItBlogWhatToSell2027TrendingProductsEuropeRoute: typeof ItBlogWhatToSell2027TrendingProductsEuropeRoute
   ItCompareCompetitorRoute: typeof ItCompareCompetitorRoute
+  ItEventsAccioDecember2026Route: typeof ItEventsAccioDecember2026Route
   ItEventsAccioLiveWebinarsRoute: typeof ItEventsAccioLiveWebinarsRoute
   ItEventsFreeForeverRoute: typeof ItEventsFreeForeverRoute
   ItForUseCaseRoute: typeof ItForUseCaseRoute
@@ -7531,6 +7742,7 @@ const ItRouteChildren: ItRouteChildren = {
   ItBlogWhatToSell2027TrendingProductsEuropeRoute:
     ItBlogWhatToSell2027TrendingProductsEuropeRoute,
   ItCompareCompetitorRoute: ItCompareCompetitorRoute,
+  ItEventsAccioDecember2026Route: ItEventsAccioDecember2026Route,
   ItEventsAccioLiveWebinarsRoute: ItEventsAccioLiveWebinarsRoute,
   ItEventsFreeForeverRoute: ItEventsFreeForeverRoute,
   ItForUseCaseRoute: ItForUseCaseRoute,
@@ -7570,6 +7782,7 @@ interface PtRouteChildren {
   PtBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof PtBlogHowToFindVerifiedChinaSuppliersAiRoute
   PtBlogWhatToSell2027TrendingProductsEuropeRoute: typeof PtBlogWhatToSell2027TrendingProductsEuropeRoute
   PtCompareCompetitorRoute: typeof PtCompareCompetitorRoute
+  PtEventsAccioDecember2026Route: typeof PtEventsAccioDecember2026Route
   PtEventsAccioLiveWebinarsRoute: typeof PtEventsAccioLiveWebinarsRoute
   PtEventsFreeForeverRoute: typeof PtEventsFreeForeverRoute
   PtForUseCaseRoute: typeof PtForUseCaseRoute
@@ -7618,6 +7831,7 @@ const PtRouteChildren: PtRouteChildren = {
   PtBlogWhatToSell2027TrendingProductsEuropeRoute:
     PtBlogWhatToSell2027TrendingProductsEuropeRoute,
   PtCompareCompetitorRoute: PtCompareCompetitorRoute,
+  PtEventsAccioDecember2026Route: PtEventsAccioDecember2026Route,
   PtEventsAccioLiveWebinarsRoute: PtEventsAccioLiveWebinarsRoute,
   PtEventsFreeForeverRoute: PtEventsFreeForeverRoute,
   PtForUseCaseRoute: PtForUseCaseRoute,
@@ -7657,6 +7871,7 @@ interface RuRouteChildren {
   RuBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof RuBlogHowToFindVerifiedChinaSuppliersAiRoute
   RuBlogWhatToSell2027TrendingProductsEuropeRoute: typeof RuBlogWhatToSell2027TrendingProductsEuropeRoute
   RuCompareCompetitorRoute: typeof RuCompareCompetitorRoute
+  RuEventsAccioDecember2026Route: typeof RuEventsAccioDecember2026Route
   RuEventsAccioLiveWebinarsRoute: typeof RuEventsAccioLiveWebinarsRoute
   RuEventsFreeForeverRoute: typeof RuEventsFreeForeverRoute
   RuForUseCaseRoute: typeof RuForUseCaseRoute
@@ -7705,6 +7920,7 @@ const RuRouteChildren: RuRouteChildren = {
   RuBlogWhatToSell2027TrendingProductsEuropeRoute:
     RuBlogWhatToSell2027TrendingProductsEuropeRoute,
   RuCompareCompetitorRoute: RuCompareCompetitorRoute,
+  RuEventsAccioDecember2026Route: RuEventsAccioDecember2026Route,
   RuEventsAccioLiveWebinarsRoute: RuEventsAccioLiveWebinarsRoute,
   RuEventsFreeForeverRoute: RuEventsFreeForeverRoute,
   RuForUseCaseRoute: RuForUseCaseRoute,
@@ -7747,6 +7963,7 @@ interface ZhRouteChildren {
   ZhBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof ZhBlogHowToFindVerifiedChinaSuppliersAiRoute
   ZhBlogWhatToSell2027TrendingProductsEuropeRoute: typeof ZhBlogWhatToSell2027TrendingProductsEuropeRoute
   ZhCompareCompetitorRoute: typeof ZhCompareCompetitorRoute
+  ZhEventsAccioDecember2026Route: typeof ZhEventsAccioDecember2026Route
   ZhEventsAccioLiveWebinarsRoute: typeof ZhEventsAccioLiveWebinarsRoute
   ZhEventsFreeForeverRoute: typeof ZhEventsFreeForeverRoute
   ZhForUseCaseRoute: typeof ZhForUseCaseRoute
@@ -7801,6 +8018,7 @@ const ZhRouteChildren: ZhRouteChildren = {
   ZhBlogWhatToSell2027TrendingProductsEuropeRoute:
     ZhBlogWhatToSell2027TrendingProductsEuropeRoute,
   ZhCompareCompetitorRoute: ZhCompareCompetitorRoute,
+  ZhEventsAccioDecember2026Route: ZhEventsAccioDecember2026Route,
   ZhEventsAccioLiveWebinarsRoute: ZhEventsAccioLiveWebinarsRoute,
   ZhEventsFreeForeverRoute: ZhEventsFreeForeverRoute,
   ZhForUseCaseRoute: ZhForUseCaseRoute,
@@ -7860,6 +8078,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogWhatToSell2027TrendingProductsEuropeRoute:
     BlogWhatToSell2027TrendingProductsEuropeRoute,
   CompareCompetitorRoute: CompareCompetitorRoute,
+  EventsAccioDecember2026Route: EventsAccioDecember2026Route,
   EventsAccioLiveWebinarsRoute: EventsAccioLiveWebinarsRoute,
   EventsFreeForeverRoute: EventsFreeForeverRoute,
   ForUseCaseRoute: ForUseCaseRoute,

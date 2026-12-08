@@ -4,6 +4,7 @@ import { localizedPath } from "@/lib/i18n";
 import type { Lang } from "@/lib/translations";
 import { SESSIONS, WEBINARS_AS_OF, WEBINARS_SLUG, webinarsEvent } from "@/lib/events-webinars";
 import { EUROPE_PACK_PATH, europePackNews } from "@/lib/news-europe-pack";
+import { DECEMBER_PATH, decemberEvent } from "@/lib/events-december";
 import { COPY_UI, H2, PromptBlock } from "@/components/news/NovUpdatesArticle";
 
 const LOCALE: Record<string, string> = { en: "en-GB", ru: "ru-RU", de: "de-DE", it: "it-IT", es: "es-ES", zh: "zh-CN", pt: "pt-BR", hi: "hi-IN", fr: "fr-FR", ar: "ar" };
@@ -107,6 +108,10 @@ export function WebinarsEventPage({ lang }: { lang: Lang }) {
 
         <h2 className="mb-5 mt-14 text-[28px] font-bold text-foreground">{n.moreTitle}</h2>
         <div className="grid gap-3 sm:grid-cols-2">
+          <a href={localizedPath(DECEMBER_PATH, lang)} className="rounded-2xl border border-primary/40 bg-primary/5 p-5 transition hover:border-primary sm:col-span-2">
+            <p className="text-xs font-semibold text-primary">{decemberEvent(lang).badge}</p>
+            <p className="mt-1 font-semibold leading-snug text-foreground">{decemberEvent(lang).title}</p>
+          </a>
           <a href={localizedPath("/events/free-forever", lang)} className="rounded-2xl border border-primary/40 bg-primary/5 p-5 transition hover:border-primary">
             <p className="text-xs font-semibold text-primary">{n.badge}</p>
             <p className="mt-1 font-semibold leading-snug text-foreground">Accio Work - Free Forever</p>

@@ -253,6 +253,16 @@ export const Route = createFileRoute("/sitemap.xml")({
           });
         }
 
+        for (const l of arLangs) {
+          entries.push({
+            path: `${l}/events/accio-december-2026`,
+            changefreq: "weekly",
+            priority: "0.8",
+            lastmod: "2026-12-09",
+            alternates: arAlts("/events/accio-december-2026"),
+          });
+        }
+
         try {
           const articles = await listAllPublishedForSitemap();
           for (const a of articles) {
