@@ -7,6 +7,8 @@ import { CreditsUpdate } from "./CreditsUpdate";
 import { EcomWorkspace } from "./EcomWorkspace";
 import { FreeSourcingSection } from "./FreeSourcingSection";
 import { WEBINARS_PATH, webinarsEvent } from "@/lib/events-webinars";
+import { DECEMBER_PATH, decemberEvent } from "@/lib/events-december";
+import { localizedPath } from "@/lib/i18n";
 import aiAgentImage from "@/assets/event-feature-ai-agent.png";
 import browserImage from "@/assets/event-feature-browser.png";
 import integrationsImage from "@/assets/event-feature-integrations.png";
@@ -2480,6 +2482,16 @@ export function FreeForeverPage({ lang }: { lang: Lang }) {
     <div className="min-h-screen bg-card font-sans text-foreground antialiased">
       <Header lang={lang} d={d} />
       <main>
+        <section className="border-b border-primary/30 bg-primary/5">
+          <a
+            href={localizedPath(DECEMBER_PATH, lang)}
+            className="mx-auto flex max-w-6xl flex-col gap-2 px-6 py-6 transition hover:bg-primary/10"
+          >
+            <span className="text-xs font-semibold uppercase tracking-wider text-primary">{decemberEvent(lang).badge}</span>
+            <span className="text-xl font-bold text-foreground md:text-2xl">{decemberEvent(lang).title} <span aria-hidden="true">→</span></span>
+            <span className="text-sm text-foreground/70">{decemberEvent(lang).description}</span>
+          </a>
+        </section>
         <Hero lang={lang} d={d} />
         <Stats d={d} locale={LOCALES[lang]} />
         <section className="mx-auto max-w-6xl px-6 py-6">
