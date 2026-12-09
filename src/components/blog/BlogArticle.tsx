@@ -1,3 +1,4 @@
+import { articleSeo } from "@/lib/article-seo";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import type { ArticleFull } from "@/lib/blog.functions";
@@ -110,13 +111,14 @@ const KEEP_READING: Record<string, string> = {
 
 export function BlogArticle({
   lang,
-  article,
+  article: originalArticle,
   related = [],
 }: {
   lang: "en" | "ru" | "de" | "it" | "es" | "zh" | "pt" | "hi" | "fr" | "ar";
   article: ArticleFull;
   related?: Array<{ slug: string; title: string; reading_minutes: number }>;
 }) {
+  const article = articleSeo(originalArticle, lang);
   const base =
     (lang === "en" ? "/blog" : `/${lang}/blog`);
   const cta = CTA[lang];

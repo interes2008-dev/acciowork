@@ -1,3 +1,4 @@
+import { articleSeo } from "./article-seo";
 import seo_en from "./pillars-seo/en.json";
 import seo_ru from "./pillars-seo/ru.json";
 import seo_de from "./pillars-seo/de.json";
@@ -91,7 +92,7 @@ export const sourcingUi = (lang: string) => DATA[lang]?.ui ?? EN_UI;
 const SEO: Record<string, Record<string, Partial<Pillar>>> = { en: seo_en, ru: seo_ru, de: seo_de, it: seo_it, es: seo_es, zh: seo_zh, pt: seo_pt, hi: seo_hi, fr: seo_fr, ar: seo_ar } as never;
 const MERGED: Record<string, Pillar[]> = {};
 export const pillarsFor = (lang: string): Pillar[] =>
-  (MERGED[lang] ??= (DATA[lang]?.pillars ?? PILLARS).map((p) => ({ ...p, ...(SEO[lang]?.[p.slug] ?? SEO.en[p.slug] ?? {}) })));
+  (MERGED[lang] ??= (DATA[lang]?.pillars ?? PILLARS).map((p) => articleSeo({ ...p, ...(SEO[lang]?.[p.slug] ?? SEO.en[p.slug] ?? {}) }, lang)));
 export const getPillarFor = (lang: string, slug: string) =>
   pillarsFor(lang).find((p) => p.slug === slug)!;
 

@@ -1,3 +1,4 @@
+import { articleSeo } from "./article-seo";
 import en from "./news-photo-sourcing/en.json";
 import ru from "./news-photo-sourcing/ru.json";
 import de from "./news-photo-sourcing/de.json";
@@ -14,7 +15,7 @@ export const PHOTO_SLUG = "find-products-by-photo-china-compare-suppliers-accio"
 export const PHOTO_PATH = `/blog/${PHOTO_SLUG}`;
 export const PHOTO_SOURCE = "https://www.accio.com/work/documents/en/changelog.html";
 const DATA: Record<Lang, typeof en> = { en, ru, de, it, es, zh, pt, hi, fr, ar };
-export const photoNews = (lang: Lang) => DATA[lang];
+export const photoNews = (lang: Lang) => articleSeo(DATA[lang], lang);
 export const photoHead = (lang: Lang) => {
   const head = newsHead(lang, PHOTO_PATH, "2026-12-02", photoNews(lang), PHOTO_SOURCE);
   return { ...head,

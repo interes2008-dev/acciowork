@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 import { listAllPublishedForSitemap } from "@/lib/blog.functions";
+import { LANGUAGE_CODES, localizedPath } from "@/lib/i18n";
 
 const BASE_URL = "https://acciowork.pro";
 
@@ -266,26 +267,10 @@ export const Route = createFileRoute("/sitemap.xml")({
         try {
           const articles = await listAllPublishedForSitemap();
           for (const a of articles) {
-            const prefix =
-              a.lang === "ru"
-                ? "/ru/blog"
-                : a.lang === "de"
-                  ? "/de/blog"
-                  : a.lang === "it"
-                    ? "/it/blog"
-                    : a.lang === "es"
-                      ? "/es/blog"
-                      : a.lang === "zh"
-                        ? "/zh/blog"
-                        : a.lang === "pt"
-                          ? "/pt/blog"
-                          : a.lang === "hi"
-                            ? "/hi/blog"
-                            : a.lang === "fr"
-                              ? "/fr/blog"
-                              : "/blog";
+            const lang = LANGUAGE_CODES.find((code) => code === a.lang);
+            if (!lang) continue;
             entries.push({
-              path: `${prefix}/${a.slug}`,
+              path: localizedPath(`/blog/${a.slug}`, lang),
               lastmod: a.published_at,
               changefreq: "monthly",
               priority: "0.7",

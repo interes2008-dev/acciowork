@@ -1,3 +1,4 @@
+import { articleSeo } from "./article-seo";
 import aiFriendly from "./news-zh-sellers/ai-friendly-supply.json";
 import assistant from "./news-zh-sellers/business-assistant.json";
 import zeroExp from "./news-zh-sellers/zero-experience-export.json";
@@ -39,7 +40,7 @@ export type ZhSellerArticle = {
 };
 
 export const ZH_SELLER_PUBLISHED = "2026-11-22";
-export const ZH_SELLER_ARTICLES: ZhSellerArticle[] = [aiFriendly, assistant, zeroExp] as ZhSellerArticle[];
+export const ZH_SELLER_ARTICLES: ZhSellerArticle[] = ([aiFriendly, assistant, zeroExp] as ZhSellerArticle[]).map((article) => articleSeo(article, "zh", "seller"));
 
 export const zhSellerArticle = (slug: string): ZhSellerArticle =>
   ZH_SELLER_ARTICLES.find((a) => a.slug === slug) ?? (ZH_SELLER_ARTICLES[0] as ZhSellerArticle);

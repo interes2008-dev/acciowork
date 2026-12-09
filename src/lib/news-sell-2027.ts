@@ -1,3 +1,4 @@
+import { articleSeo } from "./article-seo";
 import en from "./news-sell-2027/en.json";
 import ru from "./news-sell-2027/ru.json";
 import de from "./news-sell-2027/de.json";
@@ -18,7 +19,7 @@ export const SELL_PUBLISHED = "2026-11-24";
 
 const DATA: Record<string, SellNews> = { en, ru, de, it, es, zh, pt, hi, fr, ar };
 
-export const sellNews = (lang: string): SellNews => DATA[lang] ?? en;
+export const sellNews = (lang: string): SellNews => articleSeo(DATA[lang] ?? en, lang);
 
 export const SELL_SOURCES = [
   "https://en.tmtpost.com/news/8212529",

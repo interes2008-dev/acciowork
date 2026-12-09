@@ -1,3 +1,4 @@
+import { articleSeo } from "./article-seo";
 import en from "./news-cny-2027/en.json";
 import ru from "./news-cny-2027/ru.json";
 import de from "./news-cny-2027/de.json";
@@ -18,7 +19,7 @@ export const CNY_PUBLISHED = "2026-11-24";
 
 const DATA: Record<string, CnyNews> = { en, ru, de, it, es, zh, pt, hi, fr, ar };
 
-export const cnyNews = (lang: string): CnyNews => DATA[lang] ?? en;
+export const cnyNews = (lang: string): CnyNews => articleSeo(DATA[lang] ?? en, lang);
 
 export const CNY_SOURCES = [
   "https://camchinabridge.co.uk/guides/chinese-new-year-2027-factory-closure-dates/",

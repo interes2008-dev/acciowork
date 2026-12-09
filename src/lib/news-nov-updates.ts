@@ -1,3 +1,4 @@
+import { articleSeo } from "./article-seo";
 import en from "./news-nov-updates/en.json";
 import ru from "./news-nov-updates/ru.json";
 import de from "./news-nov-updates/de.json";
@@ -19,7 +20,7 @@ export const NOV_UPDATES_RELEASE_URL = "https://www.accio.com/work/doc?slug=chan
 
 const DATA: Record<string, NovUpdatesNews> = { en, ru, de, it, es, zh, pt, hi, fr, ar };
 
-export const novUpdatesNews = (lang: string): NovUpdatesNews => DATA[lang] ?? en;
+export const novUpdatesNews = (lang: string): NovUpdatesNews => articleSeo(DATA[lang] ?? en, lang);
 
 export function novUpdatesHead(lang: string) {
   const n = novUpdatesNews(lang);

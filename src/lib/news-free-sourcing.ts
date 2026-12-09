@@ -1,3 +1,4 @@
+import { articleSeo } from "./article-seo";
 import en from "./news-free-sourcing/en.json";
 import ru from "./news-free-sourcing/ru.json";
 import de from "./news-free-sourcing/de.json";
@@ -19,7 +20,7 @@ export const FREE_SOURCING_RELEASE_URL = "https://www.accio.com/wow/doc-changelo
 
 const DATA: Record<string, FreeSourcingNews> = { en, ru, de, it, es, zh, pt, hi, fr, ar };
 
-export const freeSourcingNews = (lang: string): FreeSourcingNews => DATA[lang] ?? en;
+export const freeSourcingNews = (lang: string): FreeSourcingNews => articleSeo(DATA[lang] ?? en, lang);
 
 export function freeSourcingHead(lang: string) {
   const n = freeSourcingNews(lang);

@@ -1,3 +1,4 @@
+import { articleSeo } from "./article-seo";
 import en from "./news-europe-pack/en.json";
 import ru from "./news-europe-pack/ru.json";
 import de from "./news-europe-pack/de.json";
@@ -20,7 +21,7 @@ export const EUROPE_PACK_BENCH_URL = "https://ebusiness.de/2026/11/21/alibabacom
 
 const DATA: Record<string, EuropePackNews> = { en, ru, de, it, es, zh, pt, hi, fr, ar };
 
-export const europePackNews = (lang: string): EuropePackNews => DATA[lang] ?? en;
+export const europePackNews = (lang: string): EuropePackNews => articleSeo(DATA[lang] ?? en, lang);
 
 export function europePackHead(lang: string) {
   const n = europePackNews(lang);

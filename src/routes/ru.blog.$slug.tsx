@@ -1,3 +1,4 @@
+import { articleSeo } from "@/lib/article-seo";
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { I18nProvider } from "@/lib/i18n";
 import { BlogArticle } from "@/components/blog/BlogArticle";
@@ -25,7 +26,8 @@ export const Route = createFileRoute("/ru/blog/$slug")({
     return bundle;
   },
   head: ({ loaderData }) => {
-    const a = loaderData?.article;
+    const original = loaderData?.article;
+    const a = original ? articleSeo(original, "ru") : undefined;
     if (!a) {
       return {
         meta: [{ title: "Блог Accio Work" }, { name: "robots", content: "noindex, follow" }],
@@ -34,7 +36,7 @@ export const Route = createFileRoute("/ru/blog/$slug")({
       };
     }
     const url = `https://acciowork.pro/ru/blog/${a.slug}`;
-    const cover = a.cover_url ? `https://acciowork.pro${a.cover_url}` : null;
+    const cover = a.cover_url ? new URL(a.cover_url, "https://acciowork.pro").href : null;
     const alternates = loaderData?.alternates ?? [];
     const altLinks = alternates
       .filter((x) => LANG_PATH[x.lang] !== undefined)
@@ -53,7 +55,7 @@ export const Route = createFileRoute("/ru/blog/$slug")({
     }
     return {
       meta: [
-        { title: a.title.length <= 45 ? `${a.title} | Блог Accio Work` : a.title },
+        { title: a.seoTitle },
         { name: "description", content: a.description },
         { name: "keywords", content: (a.keywords || []).join(", ") },
         {
