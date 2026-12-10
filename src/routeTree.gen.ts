@@ -336,6 +336,7 @@ import { Route as RuBlogChatgptVsAccioSourcingAgentsRouteImport } from './routes
 import { Route as RuBlogChinaImportRiskAuditLandedCostRouteImport } from './routes/ru.blog.china-import-risk-audit-landed-cost'
 import { Route as RuBlogChinaSourcingRouteImport } from './routes/ru.blog.china-sourcing'
 import { Route as RuBlogChineseNewYear2027OrderDeadlinesRouteImport } from './routes/ru.blog.chinese-new-year-2027-order-deadlines'
+import { Route as RuBlogClaudeAccioWorkModelsAgentsGuideRouteImport } from './routes/ru.blog.claude-accio-work-models-agents-guide'
 import { Route as RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport } from './routes/ru.blog.find-products-by-photo-china-compare-suppliers-accio'
 import { Route as RuBlogHowToFindVerifiedChinaSuppliersAiRouteImport } from './routes/ru.blog.how-to-find-verified-china-suppliers-ai'
 import { Route as RuBlogWhatToSell2027TrendingProductsEuropeRouteImport } from './routes/ru.blog.what-to-sell-2027-trending-products-europe'
@@ -2133,6 +2134,12 @@ const RuBlogChineseNewYear2027OrderDeadlinesRoute =
     path: '/blog/chinese-new-year-2027-order-deadlines',
     getParentRoute: () => RuRoute,
   } as any)
+const RuBlogClaudeAccioWorkModelsAgentsGuideRoute =
+  RuBlogClaudeAccioWorkModelsAgentsGuideRouteImport.update({
+    id: '/blog/claude-accio-work-models-agents-guide',
+    path: '/blog/claude-accio-work-models-agents-guide',
+    getParentRoute: () => RuRoute,
+  } as any)
 const RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute =
   RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRouteImport.update({
     id: '/blog/find-products-by-photo-china-compare-suppliers-accio',
@@ -2666,6 +2673,7 @@ export interface FileRoutesByFullPath {
   '/ru/blog/china-import-risk-audit-landed-cost': typeof RuBlogChinaImportRiskAuditLandedCostRoute
   '/ru/blog/china-sourcing': typeof RuBlogChinaSourcingRoute
   '/ru/blog/chinese-new-year-2027-order-deadlines': typeof RuBlogChineseNewYear2027OrderDeadlinesRoute
+  '/ru/blog/claude-accio-work-models-agents-guide': typeof RuBlogClaudeAccioWorkModelsAgentsGuideRoute
   '/ru/blog/find-products-by-photo-china-compare-suppliers-accio': typeof RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/ru/blog/how-to-find-verified-china-suppliers-ai': typeof RuBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ru/blog/what-to-sell-2027-trending-products-europe': typeof RuBlogWhatToSell2027TrendingProductsEuropeRoute
@@ -3028,6 +3036,7 @@ export interface FileRoutesByTo {
   '/ru/blog/china-import-risk-audit-landed-cost': typeof RuBlogChinaImportRiskAuditLandedCostRoute
   '/ru/blog/china-sourcing': typeof RuBlogChinaSourcingRoute
   '/ru/blog/chinese-new-year-2027-order-deadlines': typeof RuBlogChineseNewYear2027OrderDeadlinesRoute
+  '/ru/blog/claude-accio-work-models-agents-guide': typeof RuBlogClaudeAccioWorkModelsAgentsGuideRoute
   '/ru/blog/find-products-by-photo-china-compare-suppliers-accio': typeof RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/ru/blog/how-to-find-verified-china-suppliers-ai': typeof RuBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ru/blog/what-to-sell-2027-trending-products-europe': typeof RuBlogWhatToSell2027TrendingProductsEuropeRoute
@@ -3400,6 +3409,7 @@ export interface FileRoutesById {
   '/ru/blog/china-import-risk-audit-landed-cost': typeof RuBlogChinaImportRiskAuditLandedCostRoute
   '/ru/blog/china-sourcing': typeof RuBlogChinaSourcingRoute
   '/ru/blog/chinese-new-year-2027-order-deadlines': typeof RuBlogChineseNewYear2027OrderDeadlinesRoute
+  '/ru/blog/claude-accio-work-models-agents-guide': typeof RuBlogClaudeAccioWorkModelsAgentsGuideRoute
   '/ru/blog/find-products-by-photo-china-compare-suppliers-accio': typeof RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   '/ru/blog/how-to-find-verified-china-suppliers-ai': typeof RuBlogHowToFindVerifiedChinaSuppliersAiRoute
   '/ru/blog/what-to-sell-2027-trending-products-europe': typeof RuBlogWhatToSell2027TrendingProductsEuropeRoute
@@ -3773,6 +3783,7 @@ export interface FileRouteTypes {
     | '/ru/blog/china-import-risk-audit-landed-cost'
     | '/ru/blog/china-sourcing'
     | '/ru/blog/chinese-new-year-2027-order-deadlines'
+    | '/ru/blog/claude-accio-work-models-agents-guide'
     | '/ru/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/ru/blog/how-to-find-verified-china-suppliers-ai'
     | '/ru/blog/what-to-sell-2027-trending-products-europe'
@@ -4135,6 +4146,7 @@ export interface FileRouteTypes {
     | '/ru/blog/china-import-risk-audit-landed-cost'
     | '/ru/blog/china-sourcing'
     | '/ru/blog/chinese-new-year-2027-order-deadlines'
+    | '/ru/blog/claude-accio-work-models-agents-guide'
     | '/ru/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/ru/blog/how-to-find-verified-china-suppliers-ai'
     | '/ru/blog/what-to-sell-2027-trending-products-europe'
@@ -4506,6 +4518,7 @@ export interface FileRouteTypes {
     | '/ru/blog/china-import-risk-audit-landed-cost'
     | '/ru/blog/china-sourcing'
     | '/ru/blog/chinese-new-year-2027-order-deadlines'
+    | '/ru/blog/claude-accio-work-models-agents-guide'
     | '/ru/blog/find-products-by-photo-china-compare-suppliers-accio'
     | '/ru/blog/how-to-find-verified-china-suppliers-ai'
     | '/ru/blog/what-to-sell-2027-trending-products-europe'
@@ -6924,6 +6937,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RuBlogChineseNewYear2027OrderDeadlinesRouteImport
       parentRoute: typeof RuRoute
     }
+    '/ru/blog/claude-accio-work-models-agents-guide': {
+      id: '/ru/blog/claude-accio-work-models-agents-guide'
+      path: '/blog/claude-accio-work-models-agents-guide'
+      fullPath: '/ru/blog/claude-accio-work-models-agents-guide'
+      preLoaderRoute: typeof RuBlogClaudeAccioWorkModelsAgentsGuideRouteImport
+      parentRoute: typeof RuRoute
+    }
     '/ru/blog/find-products-by-photo-china-compare-suppliers-accio': {
       id: '/ru/blog/find-products-by-photo-china-compare-suppliers-accio'
       path: '/blog/find-products-by-photo-china-compare-suppliers-accio'
@@ -7867,6 +7887,7 @@ interface RuRouteChildren {
   RuBlogChinaImportRiskAuditLandedCostRoute: typeof RuBlogChinaImportRiskAuditLandedCostRoute
   RuBlogChinaSourcingRoute: typeof RuBlogChinaSourcingRoute
   RuBlogChineseNewYear2027OrderDeadlinesRoute: typeof RuBlogChineseNewYear2027OrderDeadlinesRoute
+  RuBlogClaudeAccioWorkModelsAgentsGuideRoute: typeof RuBlogClaudeAccioWorkModelsAgentsGuideRoute
   RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute: typeof RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute
   RuBlogHowToFindVerifiedChinaSuppliersAiRoute: typeof RuBlogHowToFindVerifiedChinaSuppliersAiRoute
   RuBlogWhatToSell2027TrendingProductsEuropeRoute: typeof RuBlogWhatToSell2027TrendingProductsEuropeRoute
@@ -7913,6 +7934,8 @@ const RuRouteChildren: RuRouteChildren = {
   RuBlogChinaSourcingRoute: RuBlogChinaSourcingRoute,
   RuBlogChineseNewYear2027OrderDeadlinesRoute:
     RuBlogChineseNewYear2027OrderDeadlinesRoute,
+  RuBlogClaudeAccioWorkModelsAgentsGuideRoute:
+    RuBlogClaudeAccioWorkModelsAgentsGuideRoute,
   RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute:
     RuBlogFindProductsByPhotoChinaCompareSuppliersAccioRoute,
   RuBlogHowToFindVerifiedChinaSuppliersAiRoute:
