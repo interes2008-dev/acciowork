@@ -1,5 +1,6 @@
 import type { ArticleListItem } from "@/lib/blog.functions";
 import { BlogShell } from "./BlogShell";
+import { CLAUDE_PATH, claudeNews } from "@/lib/news-claude";
 import { localizedPath } from "@/lib/i18n";
 import { FREE_SOURCING_PATH, freeSourcingNews } from "@/lib/news-free-sourcing";
 import { NOV_UPDATES_PATH, novUpdatesNews } from "@/lib/news-nov-updates";
@@ -130,6 +131,12 @@ export function BlogList({
         const arrow = lang === "ar" ? "←" : "→";
         return (
           <div className="mb-12 grid gap-4 md:grid-cols-2">
+            {lang === "ru" && <a href={localizedPath(CLAUDE_PATH, lang)} className="flex flex-col gap-2 rounded-lg border border-primary/30 bg-primary/5 p-6 transition hover:border-primary md:p-8">
+              <span className="text-xs font-semibold text-primary">{claudeNews.badge}</span>
+              <span className="text-2xl font-bold text-foreground">{claudeNews.title}</span>
+              <span className="text-base text-foreground/70">{claudeNews.description}</span>
+              <span className="text-foreground/70">{copy.read} {arrow}</span>
+            </a>}
             <a href={localizedPath(DEC_UPDATES_PATH, lang)} className="flex flex-col gap-2 rounded-lg border border-primary/30 bg-primary/5 p-6 transition hover:border-primary md:p-8">
               <span className="text-xs font-semibold text-primary">{decUpdatesNews(lang).badge}</span>
               <span className="text-2xl font-bold text-foreground">{decUpdatesNews(lang).title}</span>

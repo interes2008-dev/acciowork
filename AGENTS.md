@@ -4,3 +4,5 @@
 - Keep product-news articles as static localized pages (content JSON per language under `src/lib/news-*/`, one route per language) so they stay online even when the database is unavailable.
 - Keep the Chinese seller/factory series (`src/lib/news-zh-sellers/`) as zh-only static pages without cross-language hreflang, because its audience (Chinese exporters) differs from the buyer-focused content in other languages.
 - Use the shared article SEO formatter for static and database-backed blog articles so search and social metadata preserve the article language and subject without injecting unrelated sourcing terms.
+
+- Single-language editorial guides use static content and a dedicated localized route with only a canonical URL, not alternates for nonexistent translations, so indexing never advertises missing pages.

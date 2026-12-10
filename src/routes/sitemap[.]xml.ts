@@ -48,6 +48,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           return list;
         };
         const entries: SitemapEntry[] = [
+          { path: "/ru/blog/claude-accio-work-models-agents-guide", changefreq: "monthly", priority: "0.8", lastmod: "2026-12-10" },
           { path: "/", changefreq: "weekly", priority: "1.0", alternates },
           { path: "/ru", changefreq: "weekly", priority: "0.9", alternates },
           { path: "/de", changefreq: "weekly", priority: "0.9", alternates },
