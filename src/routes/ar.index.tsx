@@ -5,11 +5,11 @@ export const Route = createFileRoute("/ar/")({
   component: IndexAr,
   head: () => ({
     meta: [
-      { title: "Accio Work | منصة الذكاء الاصطناعي لإيجاد المورّدين وأتمتة الأعمال" },
+      { title: "Accio Work مجانًا — وكيل ذكاء اصطناعي لإيجاد المورّدين" },
       {
         name: "description",
         content:
-          "Accio Work، مساحة عمل بالذكاء الاصطناعي: تحليل الأسواق، مقارنة المورّدين، توليد المحتوى وأتمتة عمليات الأعمال على منصة واحدة.",
+          "جرّب Accio Work مجانًا: وكيل ذكاء اصطناعي يجد مورّدين موثّقين ويقارن الأسعار والحد الأدنى للطلب ويؤتمت المهام المتكررة. ابدأ خلال دقيقتين.",
       },
       {
         name: "keywords",
@@ -20,12 +20,12 @@ export const Route = createFileRoute("/ar/")({
       { property: "og:locale:alternate", content: "en_US" },
       {
         property: "og:title",
-        content: "Accio Work | منصة الذكاء الاصطناعي لإيجاد المورّدين وأتمتة الأعمال",
+        content: "Accio Work مجانًا — وكيل ذكاء اصطناعي لإيجاد المورّدين",
       },
       {
         property: "og:description",
         content:
-          "Accio Work، مساحة عمل بالذكاء الاصطناعي: تحليل الأسواق، مقارنة المورّدين، توليد المحتوى وأتمتة عمليات الأعمال.",
+          "جرّب Accio Work مجانًا: وكيل ذكاء اصطناعي يجد مورّدين موثّقين ويقارن الأسعار والحد الأدنى للطلب ويؤتمت المهام المتكررة. ابدأ خلال دقيقتين.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Accio Work" },
@@ -42,7 +42,7 @@ export const Route = createFileRoute("/ar/")({
       { name: "twitter:title", content: "Accio Work | منصة ذكاء اصطناعي لإيجاد المورّدين" },
       {
         name: "twitter:description",
-        content: "مساحة عمل بالذكاء الاصطناعي: توريد، تحليل المنافسين، توليد المحتوى وأتمتة.",
+        content: "جرّب Accio Work مجانًا: وكيل ذكاء اصطناعي يجد مورّدين موثّقين ويقارن الأسعار والحد الأدنى للطلب ويؤتمت المهام المتكررة. ابدأ خلال دقيقتين.",
       },
       { name: "twitter:image", content: "https://acciowork.pro/og/og-ar.png" },
       { name: "twitter:image:alt", content: "Accio Work، منصة ذكاء اصطناعي للأعمال" },

@@ -5,11 +5,11 @@ export const Route = createFileRoute("/it/")({
   component: IndexIt,
   head: () => ({
     meta: [
-      { title: "Accio Work | Piattaforma AI per sourcing e automazione business" },
+      { title: "Accio Work gratis — agente AI per trovare fornitori (2026)" },
       {
         name: "description",
         content:
-          "Accio Work, spazio di lavoro AI: analisi di mercato, confronto fornitori, creazione contenuti e automazione dei processi in un'unica piattaforma.",
+          "Prova Accio Work gratis: l'agente AI trova fornitori verificati, confronta prezzi e MOQ e automatizza il lavoro ripetitivo. Inizia in 2 minuti, in italiano.",
       },
       {
         name: "keywords",
@@ -20,12 +20,12 @@ export const Route = createFileRoute("/it/")({
       { property: "og:locale:alternate", content: "en_US" },
       {
         property: "og:title",
-        content: "Accio Work | Piattaforma AI per sourcing e automazione business",
+        content: "Accio Work gratis — agente AI per trovare fornitori (2026)",
       },
       {
         property: "og:description",
         content:
-          "Accio Work, spazio di lavoro AI: analisi di mercato, confronto fornitori, creazione contenuti e automazione processi.",
+          "Prova Accio Work gratis: l'agente AI trova fornitori verificati, confronta prezzi e MOQ e automatizza il lavoro ripetitivo. Inizia in 2 minuti, in italiano.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Accio Work" },
@@ -42,7 +42,7 @@ export const Route = createFileRoute("/it/")({
       { name: "twitter:title", content: "Accio Work | Piattaforma AI per il sourcing" },
       {
         name: "twitter:description",
-        content: "Spazio di lavoro AI: sourcing, analisi concorrenti, contenuti e automazione.",
+        content: "Prova Accio Work gratis: l'agente AI trova fornitori verificati, confronta prezzi e MOQ e automatizza il lavoro ripetitivo. Inizia in 2 minuti, in italiano.",
       },
       { name: "twitter:image", content: "https://acciowork.pro/og/og-it.png" },
       { name: "twitter:image:alt", content: "Accio Work, piattaforma AI per il business" },

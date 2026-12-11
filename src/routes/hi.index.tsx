@@ -5,11 +5,11 @@ export const Route = createFileRoute("/hi/")({
   component: IndexHi,
   head: () => ({
     meta: [
-      { title: "Accio Work | सोर्सिंग और बिज़नेस ऑटोमेशन के लिए AI प्लेटफ़ॉर्म" },
+      { title: "Accio Work मुफ़्त — सप्लायर खोजने वाला AI एजेंट (2026)" },
       {
         name: "description",
         content:
-          "Accio Work, AI वर्कस्पेस: मार्केट एनालिसिस, सप्लायर तुलना, कंटेंट निर्माण और बिज़नेस प्रक्रियाओं का ऑटोमेशन, एक ही प्लेटफ़ॉर्म पर।",
+          "Accio Work मुफ़्त आज़माएँ: AI एजेंट सत्यापित सप्लायर खोजता है, कीमत और MOQ की तुलना करता है और दोहराए जाने वाले काम ऑटोमेट करता है। 2 मिनट में शुरू करें।",
       },
       {
         name: "keywords",
@@ -20,12 +20,12 @@ export const Route = createFileRoute("/hi/")({
       { property: "og:locale:alternate", content: "en_US" },
       {
         property: "og:title",
-        content: "Accio Work | सोर्सिंग और बिज़नेस ऑटोमेशन के लिए AI प्लेटफ़ॉर्म",
+        content: "Accio Work मुफ़्त — सप्लायर खोजने वाला AI एजेंट (2026)",
       },
       {
         property: "og:description",
         content:
-          "Accio Work, AI वर्कस्पेस: मार्केट एनालिसिस, सप्लायर तुलना, कंटेंट निर्माण और प्रक्रियाओं का ऑटोमेशन।",
+          "Accio Work मुफ़्त आज़माएँ: AI एजेंट सत्यापित सप्लायर खोजता है, कीमत और MOQ की तुलना करता है और दोहराए जाने वाले काम ऑटोमेट करता है। 2 मिनट में शुरू करें।",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Accio Work" },
@@ -42,7 +42,7 @@ export const Route = createFileRoute("/hi/")({
       { name: "twitter:title", content: "Accio Work | सोर्सिंग के लिए AI प्लेटफ़ॉर्म" },
       {
         name: "twitter:description",
-        content: "AI वर्कस्पेस: सोर्सिंग, प्रतिस्पर्धी विश्लेषण, कंटेंट और ऑटोमेशन।",
+        content: "Accio Work मुफ़्त आज़माएँ: AI एजेंट सत्यापित सप्लायर खोजता है, कीमत और MOQ की तुलना करता है और दोहराए जाने वाले काम ऑटोमेट करता है। 2 मिनट में शुरू करें।",
       },
       { name: "twitter:image", content: "https://acciowork.pro/og/og-hi.png" },
       { name: "twitter:image:alt", content: "Accio Work, बिज़नेस के लिए AI प्लेटफ़ॉर्म" },

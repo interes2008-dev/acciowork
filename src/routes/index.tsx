@@ -5,22 +5,22 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "Accio Work | AI-Powered Work Opportunities" },
+      { title: "Accio Work — Free AI Agent for Sourcing & Suppliers (2026)" },
       {
         name: "description",
         content:
-          "Research markets, compare suppliers, generate content and automate workflows with Accio Work, your AI workspace for smarter business work.",
+          "Try Accio Work free: an AI agent that finds verified suppliers, compares prices and MOQs and automates business tasks. Start in 2 minutes.",
       },
       {
         name: "keywords",
         content:
           "Accio Work, AI sourcing, supplier search, market research, AI workflows, product discovery, business automation",
       },
-      { property: "og:title", content: "Accio Work | AI-Powered Work Opportunities" },
+      { property: "og:title", content: "Accio Work — Free AI Agent for Sourcing & Suppliers (2026)" },
       {
         property: "og:description",
         content:
-          "Research markets, compare suppliers, generate content and automate workflows with Accio Work, your AI workspace for smarter business work.",
+          "Try Accio Work free: an AI agent that finds verified suppliers, compares prices and MOQs and automates business tasks. Start in 2 minutes.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Accio Work" },
@@ -48,11 +48,11 @@ export const Route = createFileRoute("/")({
         name: "twitter:image:alt",
         content: "Accio Work AI workspace for sourcing, research and automation",
       },
-      { name: "twitter:title", content: "Accio Work | AI-Powered Work Opportunities" },
+      { name: "twitter:title", content: "Accio Work — Free AI Agent for Sourcing & Suppliers (2026)" },
       {
         name: "twitter:description",
         content:
-          "Research markets, compare suppliers, generate content and automate workflows with Accio Work.",
+          "Try Accio Work free: an AI agent that finds verified suppliers, compares prices and MOQs and automates business tasks. Start in 2 minutes.",
       },
     ],
     links: [

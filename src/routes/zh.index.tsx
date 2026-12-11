@@ -5,11 +5,11 @@ export const Route = createFileRoute("/zh/")({
   component: IndexZh,
   head: () => ({
     meta: [
-      { title: "Accio Work | 面向选品与业务自动化的 AI 工作台" },
+      { title: "Accio Work 免费 AI 采购助手 — 找供应商、比价、自动化" },
       {
         name: "description",
         content:
-          "Accio Work，AI 工作台：市场分析、供应商对比、内容创作与业务流程自动化，一个平台全部搞定。",
+          "免费试用 Accio Work：AI 智能体帮你找到认证供应商、对比价格和起订量，并自动处理重复工作。2 分钟即可开始。",
       },
       {
         name: "keywords",
@@ -18,10 +18,10 @@ export const Route = createFileRoute("/zh/")({
       },
       { property: "og:locale", content: "zh_CN" },
       { property: "og:locale:alternate", content: "en_US" },
-      { property: "og:title", content: "Accio Work | 面向选品与业务自动化的 AI 工作台" },
+      { property: "og:title", content: "Accio Work 免费 AI 采购助手 — 找供应商、比价、自动化" },
       {
         property: "og:description",
-        content: "Accio Work，AI 工作台：市场分析、供应商对比、内容创作与流程自动化。",
+        content: "免费试用 Accio Work：AI 智能体帮你找到认证供应商、对比价格和起订量，并自动处理重复工作。2 分钟即可开始。",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Accio Work" },
@@ -33,7 +33,7 @@ export const Route = createFileRoute("/zh/")({
       { property: "og:image:alt", content: "Accio Work，面向选品、分析与自动化的 AI 工作台" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Accio Work | 面向选品的 AI 工作台" },
-      { name: "twitter:description", content: "AI 工作台：选品、竞品分析、内容与自动化。" },
+      { name: "twitter:description", content: "免费试用 Accio Work：AI 智能体帮你找到认证供应商、对比价格和起订量，并自动处理重复工作。2 分钟即可开始。" },
       { name: "twitter:image", content: "https://acciowork.pro/og/og-zh.png" },
       { name: "twitter:image:alt", content: "Accio Work，面向业务的 AI 平台" },
     ],

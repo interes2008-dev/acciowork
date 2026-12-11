@@ -5,11 +5,11 @@ export const Route = createFileRoute("/ru/")({
   component: IndexRu,
   head: () => ({
     meta: [
-      { title: "Accio Work | ИИ-платформа для поиска поставщиков и автоматизации" },
+      { title: "Accio Work — бесплатный ИИ-агент для поиска поставщиков (2026)" },
       {
         name: "description",
         content:
-          "Accio Work, AI-рабочее пространство: анализ рынков, сравнение поставщиков, генерация контента и автоматизация бизнес-процессов на одной платформе.",
+          "Попробуйте Accio Work бесплатно: ИИ-агент найдёт проверенных поставщиков в Китае, сравнит цены и MOQ и автоматизирует рутину. Старт за 2 минуты.",
       },
       {
         name: "keywords",
@@ -20,12 +20,12 @@ export const Route = createFileRoute("/ru/")({
       { property: "og:locale:alternate", content: "en_US" },
       {
         property: "og:title",
-        content: "Accio Work | ИИ-платформа для поиска поставщиков и автоматизации",
+        content: "Accio Work — бесплатный ИИ-агент для поиска поставщиков (2026)",
       },
       {
         property: "og:description",
         content:
-          "Accio Work, AI-рабочее пространство: анализ рынков, сравнение поставщиков, генерация контента и автоматизация бизнес-процессов.",
+          "Попробуйте Accio Work бесплатно: ИИ-агент найдёт проверенных поставщиков в Китае, сравнит цены и MOQ и автоматизирует рутину. Старт за 2 минуты.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Accio Work" },
@@ -43,7 +43,7 @@ export const Route = createFileRoute("/ru/")({
       {
         name: "twitter:description",
         content:
-          "AI-рабочее пространство: сорсинг, аналитика конкурентов, генерация контента и автоматизация.",
+          "Попробуйте Accio Work бесплатно: ИИ-агент найдёт проверенных поставщиков в Китае, сравнит цены и MOQ и автоматизирует рутину. Старт за 2 минуты.",
       },
       { name: "twitter:image", content: "https://acciowork.pro/og/og-ru.png" },
       { name: "twitter:image:alt", content: "Accio Work, AI-платформа для бизнеса" },

@@ -5,11 +5,11 @@ export const Route = createFileRoute("/pt/")({
   component: IndexPt,
   head: () => ({
     meta: [
-      { title: "Accio Work | Plataforma de IA para sourcing e automação de negócio" },
+      { title: "Accio Work grátis — agente de IA para achar fornecedores" },
       {
         name: "description",
         content:
-          "Accio Work, workspace com IA: análise de mercado, comparação de fornecedores, criação de conteúdo e automação de processos em uma só plataforma.",
+          "Experimente o Accio Work grátis: o agente de IA encontra fornecedores verificados, compara preços e MOQ e automatiza tarefas. Comece em 2 minutos.",
       },
       {
         name: "keywords",
@@ -22,7 +22,7 @@ export const Route = createFileRoute("/pt/")({
       {
         property: "og:description",
         content:
-          "Accio Work, workspace com IA: análise de mercado, comparação de fornecedores, criação de conteúdo e automação de processos.",
+          "Experimente o Accio Work grátis: o agente de IA encontra fornecedores verificados, compara preços e MOQ e automatiza tarefas. Comece em 2 minutos.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Accio Work" },
@@ -39,7 +39,7 @@ export const Route = createFileRoute("/pt/")({
       { name: "twitter:title", content: "Accio Work | Plataforma de IA para sourcing" },
       {
         name: "twitter:description",
-        content: "Workspace com IA: sourcing, análise de concorrência, conteúdo e automação.",
+        content: "Experimente o Accio Work grátis: o agente de IA encontra fornecedores verificados, compara preços e MOQ e automatiza tarefas. Comece em 2 minutos.",
       },
       { name: "twitter:image", content: "https://acciowork.pro/og/og-pt.png" },
       { name: "twitter:image:alt", content: "Accio Work, plataforma de IA para o negócio" },

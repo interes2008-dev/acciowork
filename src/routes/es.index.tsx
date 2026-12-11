@@ -5,11 +5,11 @@ export const Route = createFileRoute("/es/")({
   component: IndexEs,
   head: () => ({
     meta: [
-      { title: "Accio Work | Plataforma de IA para sourcing y automatización" },
+      { title: "Accio Work gratis — agente de IA para encontrar proveedores" },
       {
         name: "description",
         content:
-          "Accio Work, espacio de trabajo con IA: análisis de mercado, comparación de proveedores, creación de contenido y automatización de procesos en una sola plataforma.",
+          "Prueba Accio Work gratis: el agente de IA encuentra proveedores verificados, compara precios y MOQ y automatiza tareas. Empieza en 2 minutos.",
       },
       {
         name: "keywords",
@@ -20,12 +20,12 @@ export const Route = createFileRoute("/es/")({
       { property: "og:locale:alternate", content: "en_US" },
       {
         property: "og:title",
-        content: "Accio Work | Plataforma de IA para sourcing y automatización",
+        content: "Accio Work gratis — agente de IA para encontrar proveedores",
       },
       {
         property: "og:description",
         content:
-          "Accio Work, espacio de trabajo con IA: análisis de mercado, comparación de proveedores, creación de contenido y automatización de procesos.",
+          "Prueba Accio Work gratis: el agente de IA encuentra proveedores verificados, compara precios y MOQ y automatiza tareas. Empieza en 2 minutos.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Accio Work" },
@@ -43,7 +43,7 @@ export const Route = createFileRoute("/es/")({
       {
         name: "twitter:description",
         content:
-          "Espacio de trabajo con IA: sourcing, análisis de competencia, contenido y automatización.",
+          "Prueba Accio Work gratis: el agente de IA encuentra proveedores verificados, compara precios y MOQ y automatiza tareas. Empieza en 2 minutos.",
       },
       { name: "twitter:image", content: "https://acciowork.pro/og/og-es.png" },
       { name: "twitter:image:alt", content: "Accio Work, plataforma de IA para el negocio" },

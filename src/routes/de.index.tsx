@@ -5,11 +5,11 @@ export const Route = createFileRoute("/de/")({
   component: IndexDe,
   head: () => ({
     meta: [
-      { title: "Accio Work | KI-Plattform für Sourcing und Business-Automatisierung" },
+      { title: "Accio Work — kostenloser KI-Agent für Sourcing & Lieferanten" },
       {
         name: "description",
         content:
-          "Accio Work, KI-Arbeitsbereich: Marktanalyse, Lieferantenvergleich, Content-Erstellung und Automatisierung von Geschäftsprozessen auf einer Plattform.",
+          "Accio Work kostenlos testen: Der KI-Agent findet geprüfte Lieferanten, vergleicht Preise und MOQs und automatisiert Routineaufgaben. Start in 2 Minuten.",
       },
       {
         name: "keywords",
@@ -20,12 +20,12 @@ export const Route = createFileRoute("/de/")({
       { property: "og:locale:alternate", content: "en_US" },
       {
         property: "og:title",
-        content: "Accio Work | KI-Plattform für Sourcing und Business-Automatisierung",
+        content: "Accio Work — kostenloser KI-Agent für Sourcing & Lieferanten",
       },
       {
         property: "og:description",
         content:
-          "Accio Work, KI-Arbeitsbereich: Marktanalyse, Lieferantenvergleich, Content-Erstellung und Prozessautomatisierung.",
+          "Accio Work kostenlos testen: Der KI-Agent findet geprüfte Lieferanten, vergleicht Preise und MOQs und automatisiert Routineaufgaben. Start in 2 Minuten.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Accio Work" },
@@ -43,7 +43,7 @@ export const Route = createFileRoute("/de/")({
       {
         name: "twitter:description",
         content:
-          "KI-Arbeitsbereich: Sourcing, Wettbewerbsanalyse, Content-Erstellung und Automatisierung.",
+          "Accio Work kostenlos testen: Der KI-Agent findet geprüfte Lieferanten, vergleicht Preise und MOQs und automatisiert Routineaufgaben. Start in 2 Minuten.",
       },
       { name: "twitter:image", content: "https://acciowork.pro/og/og-de.png" },
       { name: "twitter:image:alt", content: "Accio Work, KI-Plattform für Unternehmen" },
