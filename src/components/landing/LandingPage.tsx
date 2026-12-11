@@ -32,6 +32,8 @@ import verifiedSuppliersImageZh from "@/assets/accio-story/accio-verified-suppli
 import voiceSearchImageZh from "@/assets/accio-story/accio-voice-search-zh.png.asset.json";
 import { ArrowRight, ChevronDown, Check, Globe, Menu, Sparkles, X } from "lucide-react";
 import { ThemeToggle } from "@/components/common/ThemeToggle";
+import { Button } from "@/components/ui/button";
+import { ACCIO_REFERRAL_URL, startAccioCopy } from "@/lib/start-accio";
 import {
   I18nProvider,
   LANGUAGE_CODES,
@@ -43,8 +45,7 @@ import { rvPress, rvChrome } from "@/lib/reviews-data";
 import { roiChrome } from "@/lib/roi-data";
 import type { Lang, TabKey, Testimonial as TestimonialT } from "@/lib/translations";
 
-const REFERRAL_URL =
-  "https://www.accio.com/login?sId=KECtp1GttZ42%2FwpJUH5IxQ%3D%3D&ic=IC506004212009&tenant=accio&src=p_referral_IC506004212009&source=invite_center&return_url=https%3A%2F%2Fwww.accio.com%2Fwork%2F";
+const REFERRAL_URL = ACCIO_REFERRAL_URL;
 
 const TAB_KEYS: TabKey[] = [
   "launch",
@@ -325,14 +326,11 @@ function Navbar() {
         <div className="flex items-center gap-5">
           <ThemeToggle className="hidden md:grid" />
           <LanguageSwitcher />
-          <a
-            href={REFERRAL_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden h-11 items-center whitespace-nowrap rounded-full bg-[#34d399] px-5 text-[14px] font-semibold text-white transition hover:brightness-110 sm:inline-flex"
-          >
-            {t.nav.download}
-          </a>
+          <Button asChild className="hidden h-auto min-h-11 max-w-56 rounded-full px-5 py-2 whitespace-normal text-center sm:inline-flex">
+            <a href={REFERRAL_URL} target="_blank" rel="noopener noreferrer" data-start-accio>
+              {startAccioCopy[lang].label}
+            </a>
+          </Button>
           <button
             type="button"
             aria-label="Menu"
@@ -359,15 +357,11 @@ function Navbar() {
                 {l.href === eventsHref && <span>🔥</span>}
               </a>
             ))}
-            <a
-              href={REFERRAL_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => setMenuOpen(false)}
-              className="mt-3 inline-flex h-12 items-center justify-center whitespace-nowrap rounded-full bg-[#34d399] px-5 text-[15px] font-semibold text-white"
-            >
-              {t.nav.download}
-            </a>
+            <Button asChild className="mt-3 h-auto min-h-12 rounded-full px-5 py-3 whitespace-normal text-center">
+              <a href={REFERRAL_URL} target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)} data-start-accio>
+                {startAccioCopy[lang].label}
+              </a>
+            </Button>
           </div>
         </nav>
       )}
@@ -457,8 +451,8 @@ function Hero() {
         </p>
 
         <div className="mt-10 flex flex-col items-center">
-          <DownloadButton />
-          <p className="mt-3 text-[13px] text-muted-foreground">{t.hero.ctaNote}</p>
+          <BrowserStartButton />
+          <p className="mt-3 text-[13px] text-muted-foreground">{startAccioCopy[lang].note}</p>
           <p className="mt-1 flex items-center gap-1.5 text-[13px] font-medium text-foreground/70">
             <Globe className="h-3.5 w-3.5 text-[#34d399]" />
             {t.availability}
@@ -804,7 +798,6 @@ type AgentStoryCopy = {
   proof: string;
   ctaTitle: string;
   ctaBody: string;
-  ctaLabel: string;
   alts: string[];
 };
 
@@ -839,9 +832,8 @@ const AGENT_STORY_COPY: Record<Lang, AgentStoryCopy> = {
       { value: "400M+", label: "منتج قابل للبحث" },
     ],
     proof: "يثق أكثر من 3 ملايين مستخدم أعمال بـ Accio لاكتشاف المنتجات والمورّدين.",
-    ctaTitle: "حمّل Accio اليوم",
+    ctaTitle: "جرّب Accio اليوم",
     ctaBody: "حوّل أفكارك إلى فرص أعمال حقيقية، أسرع ودون تبديل الأدوات.",
-    ctaLabel: "حمّل Accio",
     alts: [
       "Accio ينشئ تصميم منتج من صورة مرفوعة",
       "وكيل Accio الذكي يبحث عن مورّدين ويجهّز استفساراً",
@@ -894,10 +886,9 @@ const AGENT_STORY_COPY: Record<Lang, AgentStoryCopy> = {
       { value: "400M+", label: "товаров для поиска" },
     ],
     proof: "Более 3 миллионов бизнес-пользователей доверяют Accio поиск товаров и поставщиков.",
-    ctaTitle: "Скачайте Accio сегодня",
+    ctaTitle: "Попробуйте Accio сегодня",
     ctaBody:
       "Превращайте идеи в реальные бизнес-возможности — быстрее и без переключения между инструментами.",
-    ctaLabel: "Скачать Accio",
     alts: [
       "Accio создаёт дизайн товара по загруженному изображению",
       "AI-агент Accio выполняет поиск поставщиков и готовит запрос",
@@ -942,9 +933,8 @@ const AGENT_STORY_COPY: Record<Lang, AgentStoryCopy> = {
       { value: "400M+", label: "searchable products" },
     ],
     proof: "More than 3 million business users trust Accio for product and supplier discovery.",
-    ctaTitle: "Download Accio today",
+    ctaTitle: "Try Accio today",
     ctaBody: "Turn ideas into real business opportunities, faster and without switching tools.",
-    ctaLabel: "Download Accio",
     alts: [
       "Accio creates a product design from an uploaded image",
       "Accio AI agent searches suppliers and prepares an inquiry",
@@ -989,9 +979,8 @@ const AGENT_STORY_COPY: Record<Lang, AgentStoryCopy> = {
       { value: "400M+", label: "durchsuchbare Produkte" },
     ],
     proof: "Mehr als 3 Millionen Geschäftskunden vertrauen Accio.",
-    ctaTitle: "Accio heute herunterladen",
+    ctaTitle: "Accio heute testen",
     ctaBody: "Ideen schneller und ohne Toolwechsel in echte Geschäftschancen verwandeln.",
-    ctaLabel: "Accio herunterladen",
     alts: [
       "Accio erstellt ein Produktdesign aus einem Bild",
       "Accio Agent sucht Lieferanten und bereitet Anfragen vor",
@@ -1032,9 +1021,8 @@ const AGENT_STORY_COPY: Record<Lang, AgentStoryCopy> = {
       { value: "400M+", label: "prodotti" },
     ],
     proof: "Oltre 3 milioni di utenti business si affidano ad Accio.",
-    ctaTitle: "Scarica Accio oggi",
+    ctaTitle: "Prova Accio oggi",
     ctaBody: "Trasforma le idee in opportunità reali, più velocemente e senza cambiare strumenti.",
-    ctaLabel: "Scarica Accio",
     alts: [
       "Accio crea un design da un'immagine",
       "L'agente Accio cerca fornitori",
@@ -1079,9 +1067,8 @@ const AGENT_STORY_COPY: Record<Lang, AgentStoryCopy> = {
       { value: "400M+", label: "productos" },
     ],
     proof: "Más de 3 millones de usuarios empresariales confían en Accio.",
-    ctaTitle: "Descarga Accio hoy",
+    ctaTitle: "Prueba Accio hoy",
     ctaBody: "Convierte ideas en oportunidades reales, más rápido y sin cambiar de herramienta.",
-    ctaLabel: "Descargar Accio",
     alts: [
       "Accio crea un diseño desde una imagen",
       "El agente Accio busca proveedores",
@@ -1121,9 +1108,8 @@ const AGENT_STORY_COPY: Record<Lang, AgentStoryCopy> = {
       { value: "4亿+", label: "可搜索商品" },
     ],
     proof: "全球超过 300 万企业用户信赖 Accio。",
-    ctaTitle: "立即下载 Accio",
+    ctaTitle: "立即体验 Accio",
     ctaBody: "无需切换工具，更快把创意变成真实商机。",
-    ctaLabel: "下载 Accio",
     alts: [
       "Accio 根据图片创建设计",
       "Accio 智能体搜索供应商",
@@ -1168,9 +1154,8 @@ const AGENT_STORY_COPY: Record<Lang, AgentStoryCopy> = {
       { value: "400M+", label: "produtos" },
     ],
     proof: "Mais de 3 milhões de usuários empresariais confiam na Accio.",
-    ctaTitle: "Baixe a Accio hoje",
+    ctaTitle: "Experimente a Accio hoje",
     ctaBody: "Transforme ideias em oportunidades reais, mais rápido e sem trocar de ferramenta.",
-    ctaLabel: "Baixar Accio",
     alts: [
       "Accio cria um design a partir de uma imagem",
       "Agente Accio busca fornecedores",
@@ -1211,9 +1196,8 @@ const AGENT_STORY_COPY: Record<Lang, AgentStoryCopy> = {
       { value: "400M+", label: "खोज योग्य उत्पाद" },
     ],
     proof: "30 लाख से अधिक व्यवसायिक उपयोगकर्ता Accio पर भरोसा करते हैं।",
-    ctaTitle: "आज ही Accio डाउनलोड करें",
+    ctaTitle: "आज ही Accio आज़माएँ",
     ctaBody: "बिना टूल बदले आइडिया को तेज़ी से वास्तविक अवसरों में बदलें।",
-    ctaLabel: "Accio डाउनलोड करें",
     alts: [
       "Accio इमेज से उत्पाद डिज़ाइन बनाता है",
       "Accio एजेंट सप्लायर खोजता है",
@@ -1258,9 +1242,8 @@ const AGENT_STORY_COPY: Record<Lang, AgentStoryCopy> = {
       { value: "400M+", label: "produits" },
     ],
     proof: "Plus de 3 millions d'utilisateurs professionnels font confiance à Accio.",
-    ctaTitle: "Téléchargez Accio aujourd'hui",
+    ctaTitle: "Essayez Accio aujourd'hui",
     ctaBody: "Transformez vos idées en opportunités réelles, plus vite et sans changer d'outil.",
-    ctaLabel: "Télécharger Accio",
     alts: [
       "Accio crée un design depuis une image",
       "L'agent Accio recherche des fournisseurs",
@@ -1523,15 +1506,9 @@ function AgentStory() {
           <p className="mx-auto mt-4 max-w-2xl text-[16px] leading-relaxed text-muted-foreground">
             {copy.ctaBody}
           </p>
-          <a
-            href={REFERRAL_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary px-8 py-4 text-[16px] font-semibold text-primary-foreground shadow-elegant transition hover:-translate-y-0.5 hover:brightness-110"
-          >
-            <Sparkles className="h-4 w-4" />
-            {copy.ctaLabel}
-          </a>
+          <div className="mt-8 flex justify-center">
+            <BrowserStartButton />
+          </div>
         </div>
       </div>
     </section>
@@ -1929,147 +1906,21 @@ function Faq() {
 }
 
 /* ---------- Final CTA ---------- */
-function WindowsIcon({ className }: { className?: string }) {
+function BrowserStartButton() {
+  const { lang } = useI18n();
   return (
-    <svg viewBox="0 0 24 24" className={className} aria-hidden>
-      <path className="windows-pane windows-pane-red" d="M3 5.75 10.4 4.6v6.9H3V5.75Z" />
-      <path className="windows-pane windows-pane-green" d="M3 18.25V12.6h7.4v6.9L3 18.25Z" />
-      <path className="windows-pane windows-pane-blue" d="M11.6 4.42 21 3v8.5h-9.4V4.42Z" />
-      <path className="windows-pane windows-pane-yellow" d="M11.6 12.6H21V21l-9.4-1.42V12.6Z" />
-    </svg>
-  );
-}
-
-function AppleIcon({ className }: { className?: string }) {
-  const gradientId = useId().replaceAll(":", "");
-  return (
-    <svg viewBox="0 0 24 24" className={className} aria-hidden>
-      <defs>
-        <linearGradient
-          id={gradientId}
-          x1="4"
-          y1="3"
-          x2="20"
-          y2="21"
-          gradientUnits="userSpaceOnUse"
-        >
-          <stop className="apple-stop-cyan" />
-          <stop offset="0.48" className="apple-stop-green" />
-          <stop offset="1" className="apple-stop-gold" />
-        </linearGradient>
-      </defs>
-      <path
-        fill={`url(#${gradientId})`}
-        d="M12.2 6.35c-.07-1.57.58-2.72 1.98-3.62.27 1.54-.34 2.82-1.98 3.62Zm6.42 8.76c-.45 1.05-.99 2.02-1.72 2.93-.98 1.25-1.8 2.12-3.18 2.12-1.21 0-1.61-.75-3.03-.75-1.47 0-1.92.72-3.06.75-1.32.05-2.33-1.14-3.32-2.4C2.26 15.15 2.05 12.1 3.3 10.16a4.8 4.8 0 0 1 4.08-2.34c1.28 0 2.48.83 3.25.83.75 0 2.16-1.03 3.65-.88a4.46 4.46 0 0 1 3.48 1.88c-3.12 1.86-2.4 5.96.86 7.46Z"
-      />
-    </svg>
-  );
-}
-
-function PlatformIconBadge({
-  platform,
-  size = "large",
-}: {
-  platform: "mac" | "win";
-  size?: "large" | "small";
-}) {
-  const iconClass = size === "large" ? "h-5 w-5" : "h-4 w-4";
-  return (
-    <span className={`download-platform-icon download-platform-icon-${size}`}>
-      {platform === "win" ? (
-        <WindowsIcon className={iconClass} />
-      ) : (
-        <AppleIcon className={iconClass} />
-      )}
-    </span>
-  );
-}
-
-function DownloadButton() {
-  const { t } = useI18n();
-  const [os, setOs] = useState<"mac" | "win">("mac");
-  const [open, setOpen] = useState(false);
-  const ref = useRef<HTMLDivElement | null>(null);
-  useEffect(() => {
-    const ua = typeof navigator !== "undefined" ? navigator.userAgent : "";
-    if (/Windows|Win64|Win32/i.test(ua)) setOs("win");
-    else if (/Mac|iPhone|iPad|iPod/i.test(ua)) setOs("mac");
-  }, []);
-  useEffect(() => {
-    if (!open) return;
-    const onDoc = (e: MouseEvent) => {
-      if (!ref.current?.contains(e.target as Node)) setOpen(false);
-    };
-    document.addEventListener("mousedown", onDoc);
-    return () => document.removeEventListener("mousedown", onDoc);
-  }, [open]);
-
-  const label = os === "win" ? t.cta.downloadWin : t.cta.download;
-  const options = [
-    { os: "mac" as const, name: "macOS", variant: "Apple Silicon" },
-    { os: "mac" as const, name: "macOS", variant: "Intel" },
-    { os: "win" as const, name: "Windows", variant: "x64" },
-  ];
-
-  return (
-    <div ref={ref} className="relative">
-      <div className="inline-flex items-stretch overflow-hidden rounded-full bg-[#34d399] text-white shadow-elegant">
-        <a
-          href={REFERRAL_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-3 py-4 ps-6 pe-4 text-[16px] font-semibold transition hover:bg-white/5"
-        >
-          <PlatformIconBadge platform={os} />
-          {label}
-        </a>
-        <button
-          type="button"
-          onClick={() => setOpen((v) => !v)}
-          aria-haspopup="menu"
-          aria-expanded={open}
-          aria-label="Choose platform"
-          className="inline-flex items-center gap-2 border-l border-white/15 px-4 transition hover:bg-white/5"
-        >
-          <span className={os === "mac" ? "opacity-100" : "opacity-45"}>
-            <PlatformIconBadge platform="mac" size="small" />
-          </span>
-          <span className={os === "win" ? "opacity-100" : "opacity-45"}>
-            <PlatformIconBadge platform="win" size="small" />
-          </span>
-          <ChevronDown
-            className={`h-4 w-4 text-white/70 transition-transform ${open ? "rotate-180" : ""}`}
-          />
-        </button>
-      </div>
-      {open && (
-        <div
-          role="menu"
-          className="absolute left-1/2 top-full z-50 mt-2 w-64 -translate-x-1/2 overflow-hidden rounded-2xl border border-border/70 bg-popover p-1.5 text-start shadow-elegant"
-        >
-          {options.map((o, i) => (
-            <a
-              key={i}
-              href={REFERRAL_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => setOs(o.os)}
-              role="menuitem"
-              className="flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-[15px] text-[#e8eef9]/80 transition hover:bg-white/[0.05] hover:text-[#e8eef9]"
-            >
-              <PlatformIconBadge platform={o.os} size="small" />
-              <span className="font-medium">{o.name}</span>
-              <span className="ms-auto text-[13px] text-[#e8eef9]/45">{o.variant}</span>
-            </a>
-          ))}
-        </div>
-      )}
-    </div>
+    <Button asChild size="lg" className="h-auto min-h-14 max-w-full rounded-full px-6 py-4 text-base whitespace-normal text-center">
+      <a href={REFERRAL_URL} target="_blank" rel="noopener noreferrer" data-start-accio>
+        <Globe aria-hidden="true" />
+        {startAccioCopy[lang].label}
+        <ArrowRight className="rtl-flip" aria-hidden="true" />
+      </a>
+    </Button>
   );
 }
 
 function FinalCta() {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   return (
     <section className="relative overflow-hidden bg-hero py-28 sm:py-36">
       <div className="mx-auto max-w-[1100px] px-6 text-center">
@@ -2080,17 +1931,12 @@ function FinalCta() {
           {t.cta.subtitle}
         </p>
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-          <DownloadButton />
-          <a
-            href={REFERRAL_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center rounded-full border border-border bg-background px-8 py-4 text-[16px] font-semibold text-foreground transition-colors hover:bg-mint-50"
-          >
-            {t.cta.quickStart}
-          </a>
+          <BrowserStartButton />
+          <Button asChild variant="outline" size="lg" className="h-auto min-h-14 rounded-full px-8 py-4 text-base whitespace-normal">
+            <a href={localizedPath("/guide", lang)}>{t.nav.guide}</a>
+          </Button>
         </div>
-        <p className="mt-5 text-[13px] text-muted-foreground">{t.cta.note}</p>
+        <p className="mt-5 text-[13px] text-muted-foreground">{startAccioCopy[lang].note}</p>
       </div>
     </section>
   );
@@ -2259,7 +2105,7 @@ function CalculatorTeaser() {
 }
 
 function MobileStickyCta() {
-  const { t } = useI18n();
+  const { lang } = useI18n();
   const [show, setShow] = useState(false);
   useEffect(() => {
     const onScroll = () => setShow(window.scrollY > 700);
@@ -2273,14 +2119,12 @@ function MobileStickyCta() {
         show ? "translate-y-0" : "translate-y-full"
       }`}
     >
-      <a
-        href={REFERRAL_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="flex h-12 w-full items-center justify-center rounded-full bg-[#34d399] text-[15px] font-semibold text-white shadow-elegant"
-      >
-        {t.nav.download}
-      </a>
+      <Button asChild className="h-auto min-h-12 w-full rounded-full px-4 py-3 whitespace-normal text-center">
+        <a href={REFERRAL_URL} target="_blank" rel="noopener noreferrer" data-start-accio>
+          {startAccioCopy[lang].label}
+          <ArrowRight className="rtl-flip" aria-hidden="true" />
+        </a>
+      </Button>
     </div>
   );
 }
