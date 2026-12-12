@@ -9,3 +9,5 @@
 - Single-language editorial guides use static content and a dedicated localized route with only a canonical URL, not alternates for nonexistent translations, so indexing never advertises missing pages.
 
 - Keep homepage start-action translations and the referral destination in one browser-safe module so all localized entry buttons describe the same actual destination.
+
+- Keep the homepage sourcing task in a small localized component; explicitly distinguish task templates from verified product results and preserve the shared referral URL.

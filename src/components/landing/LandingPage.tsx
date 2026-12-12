@@ -34,6 +34,7 @@ import { ArrowRight, ChevronDown, Check, Globe, Menu, Sparkles, X } from "lucide
 import { ThemeToggle } from "@/components/common/ThemeToggle";
 import { Button } from "@/components/ui/button";
 import { ACCIO_REFERRAL_URL, startAccioCopy } from "@/lib/start-accio";
+import { SourcingStarter } from "./SourcingStarter";
 import {
   I18nProvider,
   LANGUAGE_CODES,
@@ -2291,6 +2292,7 @@ export default function LandingPage() {
       <main className="min-h-screen overflow-x-clip bg-background text-foreground antialiased">
         <Navbar />
         <Hero />
+        <SourcingStarter />
         <AccioStats />
         <BusinessNeeds />
         <HowItWorks />
