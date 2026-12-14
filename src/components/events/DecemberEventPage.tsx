@@ -21,6 +21,22 @@ export function DecemberEventPage({ lang }: { lang: Lang }) {
         <p className="mt-4 text-xl text-foreground/70">{n.lede}</p>
         <p className="mt-3 text-sm text-foreground/50">{n.dateLabel}</p>
 
+        <section className="mt-8 rounded-2xl border border-primary/40 bg-primary/5 p-5 md:p-7">
+          <h2 className="text-[26px] font-bold leading-tight text-foreground">{n.latestTitle}</h2>
+          <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+            {n.latestFeatures.map((f) => (
+              <li key={f.t} className="min-w-0">
+                <h3 className="font-semibold text-foreground">{f.t}</h3>
+                <p className="mt-1 text-[16px] text-foreground/70">{f.b}</p>
+              </li>
+            ))}
+          </ul>
+          <h3 className="mt-6 font-semibold text-foreground">{n.latestTryTitle}</h3>
+          <p className="mt-2 text-[16px]">{n.latestTryText}</p>
+          <p className="mt-4 text-sm text-foreground/70">{n.latestLimits}</p>
+          <a href="https://www.accio.com/work/documents/en/changelog.html" target="_blank" rel="noopener noreferrer" className="mt-4 inline-block text-[16px] font-semibold text-primary underline underline-offset-4">{n.latestSource}</a>
+        </section>
+
         <H2>{n.statsTitle}</H2>
         <ul className="grid grid-cols-2 gap-3">
           {n.stats.map((s) => (

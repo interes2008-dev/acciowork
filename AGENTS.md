@@ -11,3 +11,5 @@
 - Keep homepage start-action translations and the referral destination in one browser-safe module so all localized entry buttons describe the same actual destination.
 
 - Keep the homepage sourcing task in a small localized component; explicitly distinguish task templates from verified product results and preserve the shared referral URL.
+
+- Preserve original publication dates when updating static news; pass a separate modification date to shared metadata so search engines can distinguish updates from new publications.

@@ -14,7 +14,8 @@ export type DecemberEvent = typeof en;
 export const DECEMBER_SLUG = "accio-december-2026";
 export const DECEMBER_PATH = `/events/${DECEMBER_SLUG}`;
 export const DECEMBER_PUBLISHED = "2026-12-09";
+export const DECEMBER_MODIFIED = "2026-12-14";
 const DATA: Record<string, DecemberEvent> = { en, ru, de, it, es, zh, pt, hi, fr, ar };
 export const decemberEvent = (lang: string): DecemberEvent => DATA[lang] ?? en;
 export const decemberHead = (lang: string) =>
-  newsHead(lang, DECEMBER_PATH, DECEMBER_PUBLISHED, decemberEvent(lang), "https://www.accio.com/wow/doc-changelog.html");
+  newsHead(lang, DECEMBER_PATH, DECEMBER_PUBLISHED, decemberEvent(lang), "https://www.accio.com/work/documents/en/changelog.html", DECEMBER_MODIFIED);

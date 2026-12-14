@@ -260,7 +260,7 @@ export const Route = createFileRoute("/sitemap.xml")({
             path: `${l}/events/accio-december-2026`,
             changefreq: "weekly",
             priority: "0.8",
-            lastmod: "2026-12-09",
+            lastmod: "2026-12-14",
             alternates: arAlts("/events/accio-december-2026"),
           });
         }
