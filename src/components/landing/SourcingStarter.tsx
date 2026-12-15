@@ -32,13 +32,30 @@ const SETUP: Record<Lang, string> = {
   ar: "للبحث عبر Alibaba.com، يوصي الدليل الرسمي بربط Accio Sourcing Toolkit وتفعيله للمهمة. يعتمد توفره على حسابك وإصدار Accio.",
 };
 
+type Task2 = { tab1: string; tab2: string; prompt: string };
+const TASK2: Record<Lang, Task2> = {
+  ru: { tab1: "Сравнить предложения", tab2: "Вопросы поставщику", prompt: "Я выбираю поставщика для товара на фото. Составь список вопросов перед заказом: точные характеристики и материалы, минимальная партия, цена за единицу при разных объёмах, сроки производства, образцы и их стоимость, упаковка, сертификаты, условия оплаты и доставки, гарантии при браке. Подготовь вежливое сообщение поставщику на английском. Не отправляй его без моего подтверждения." },
+  en: { tab1: "Compare quotes", tab2: "Questions for a supplier", prompt: "I am choosing a supplier for the product in the photo. List the questions to ask before ordering: exact specs and materials, minimum order, unit price at different volumes, production time, samples and their cost, packaging, certificates, payment and shipping terms, and what happens with defects. Draft a polite message to the supplier. Do not send it without my approval." },
+  zh: { tab1: "对比报价", tab2: "询问供应商", prompt: "我正在为图片中的商品选择供应商。请列出下单前要问的问题：具体规格和材质、起订量、不同数量的单价、生产周期、样品及费用、包装、认证、付款和运输条款、次品如何处理。起草一条礼貌的询盘消息。未经我确认不要发送。" },
+  de: { tab1: "Angebote vergleichen", tab2: "Fragen an Lieferanten", prompt: "Ich wähle einen Lieferanten für das Produkt auf dem Foto. Liste die Fragen vor einer Bestellung auf: genaue Spezifikationen und Materialien, Mindestmenge, Stückpreis je Menge, Produktionszeit, Muster und Kosten, Verpackung, Zertifikate, Zahlungs- und Versandbedingungen, Umgang mit Mängeln. Entwirf eine höfliche Nachricht an den Lieferanten. Sende sie nicht ohne meine Zustimmung." },
+  it: { tab1: "Confronta preventivi", tab2: "Domande al fornitore", prompt: "Sto scegliendo un fornitore per il prodotto in foto. Elenca le domande da fare prima dell’ordine: specifiche e materiali, ordine minimo, prezzo unitario per quantità, tempi di produzione, campioni e costi, imballaggio, certificati, pagamento e spedizione, gestione dei difetti. Scrivi un messaggio cortese al fornitore. Non inviarlo senza la mia conferma." },
+  es: { tab1: "Comparar presupuestos", tab2: "Preguntas al proveedor", prompt: "Estoy eligiendo proveedor para el producto de la foto. Enumera las preguntas antes de pedir: especificaciones y materiales, pedido mínimo, precio unitario por volumen, plazo de producción, muestras y su coste, embalaje, certificados, pago y envío, y qué pasa con defectos. Redacta un mensaje cordial al proveedor. No lo envíes sin mi confirmación." },
+  pt: { tab1: "Comparar cotações", tab2: "Perguntas ao fornecedor", prompt: "Estou escolhendo um fornecedor para o produto da foto. Liste as perguntas antes do pedido: especificações e materiais, pedido mínimo, preço unitário por volume, prazo de produção, amostras e custo, embalagem, certificados, pagamento e envio, e tratamento de defeitos. Redija uma mensagem educada ao fornecedor. Não envie sem minha confirmação." },
+  fr: { tab1: "Comparer les devis", tab2: "Questions au fournisseur", prompt: "Je choisis un fournisseur pour le produit de la photo. Liste les questions à poser avant de commander : spécifications et matériaux, commande minimale, prix unitaire selon le volume, délai de production, échantillons et coût, emballage, certificats, paiement et livraison, gestion des défauts. Rédige un message courtois au fournisseur. Ne l’envoie pas sans mon accord." },
+  hi: { tab1: "प्रस्तावों की तुलना", tab2: "सप्लायर से सवाल", prompt: "मैं तस्वीर वाले उत्पाद के लिए सप्लायर चुन रहा हूँ। ऑर्डर से पहले पूछने वाले सवालों की सूची बनाओ: सटीक विवरण और सामग्री, न्यूनतम ऑर्डर, मात्रा के अनुसार कीमत, उत्पादन समय, सैंपल और उनकी कीमत, पैकेजिंग, प्रमाणपत्र, भुगतान और शिपिंग, खराब माल पर क्या होगा। सप्लायर के लिए विनम्र संदेश लिखो। मेरी पुष्टि के बिना मत भेजो।" },
+  ar: { tab1: "مقارنة العروض", tab2: "أسئلة للمورد", prompt: "أختار موردًا للمنتج في الصورة. اكتب الأسئلة قبل الطلب: المواصفات والمواد، الحد الأدنى للطلب، سعر الوحدة حسب الكمية، مدة الإنتاج، العينات وتكلفتها، التغليف، الشهادات، شروط الدفع والشحن، والتعامل مع العيوب. صغ رسالة مهذبة للمورد. لا ترسلها دون موافقتي." },
+};
+
 export function SourcingStarter() {
   const { lang } = useI18n();
   const c = COPY[lang];
+  const t2 = TASK2[lang];
+  const [task, setTask] = useState<1 | 2>(1);
+  const prompt = task === 1 ? c.prompt : t2.prompt;
   const [status, setStatus] = useState<"idle" | "copied" | "error">("idle");
   async function copyTask() {
     try {
-      await navigator.clipboard.writeText(c.prompt);
+      await navigator.clipboard.writeText(prompt);
       setStatus("copied");
     } catch {
       setStatus("error");
@@ -49,7 +66,12 @@ export function SourcingStarter() {
       <div className="rounded-3xl border border-primary/25 bg-card p-6 shadow-sm sm:p-10">
         <h2 id="sourcing-starter-title" className="text-2xl font-bold tracking-tight sm:text-3xl">{c.title}</h2>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{c.note}</p>
-        <p className="mt-6 whitespace-pre-wrap rounded-2xl bg-muted/50 p-5 text-sm leading-relaxed" data-testid="sourcing-task">{c.prompt}</p>
+        <div role="tablist" className="mt-6 flex flex-wrap gap-2">
+          {([1, 2] as const).map((n) => (
+            <button key={n} type="button" role="tab" aria-selected={task === n} onClick={() => { setTask(n); setStatus("idle"); }} className={`rounded-full px-4 py-2 text-sm font-medium ${task === n ? "bg-primary text-primary-foreground" : "border border-border"}`}>{n === 1 ? t2.tab1 : t2.tab2}</button>
+          ))}
+        </div>
+        <p className="mt-4 whitespace-pre-wrap rounded-2xl bg-muted/50 p-5 text-sm leading-relaxed" data-testid="sourcing-task">{prompt}</p>
         <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <button type="button" onClick={copyTask} className="inline-flex items-center justify-center gap-2 rounded-full border border-border px-5 py-3 text-sm font-semibold"><Copy className="h-4 w-4 shrink-0" />{c.copy}</button>
           <a href={ACCIO_REFERRAL_URL} target="_blank" rel="noopener noreferrer" data-start-accio className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 text-center text-sm font-semibold text-primary-foreground">{startAccioCopy[lang].label}<ArrowRight className="h-4 w-4 shrink-0" /></a>
