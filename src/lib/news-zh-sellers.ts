@@ -40,6 +40,7 @@ export type ZhSellerArticle = {
 };
 
 export const ZH_SELLER_PUBLISHED = "2026-11-22";
+export const ZH_SELLER_ASSISTANT_MODIFIED = "2026-12-16";
 export const ZH_SELLER_ARTICLES: ZhSellerArticle[] = ([aiFriendly, assistant, zeroExp] as ZhSellerArticle[]).map((article) => articleSeo(article, "zh", "seller"));
 
 export const zhSellerArticle = (slug: string): ZhSellerArticle =>
@@ -53,7 +54,7 @@ export const ZH_SELLER_SERIES = {
   cta: "阅读系列",
 };
 
-export function zhSellerHead(slug: string) {
+export function zhSellerHead(slug: string, modified = ZH_SELLER_PUBLISHED) {
   const a = zhSellerArticle(slug);
   const url = `https://acciowork.pro${zhSellerPath(a.slug)}`;
   const img = ogImg("zh");
@@ -71,6 +72,7 @@ export function zhSellerHead(slug: string) {
       { property: "og:url", content: url },
       { property: "og:image", content: img },
       { property: "article:published_time", content: ZH_SELLER_PUBLISHED },
+      { property: "article:modified_time", content: modified },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: a.title },
       { name: "twitter:description", content: a.description },
@@ -91,7 +93,7 @@ export function zhSellerHead(slug: string) {
           inLanguage: "zh",
           image: img,
           datePublished: ZH_SELLER_PUBLISHED,
-          dateModified: ZH_SELLER_PUBLISHED,
+          dateModified: modified,
           keywords: a.keywords.join(", "),
           citation: a.sources.map((s) => s.url),
           isPartOf: { "@type": "CreativeWorkSeries", name: "工厂出海系列" },

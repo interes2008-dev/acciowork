@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 import { listAllPublishedForSitemap } from "@/lib/blog.functions";
 import { LANGUAGE_CODES, localizedPath } from "@/lib/i18n";
+import { ZH_SELLER_ASSISTANT_MODIFIED, ZH_SELLER_PUBLISHED } from "@/lib/news-zh-sellers";
 
 const BASE_URL = "https://acciowork.pro";
 
@@ -69,7 +70,12 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/hi/blog", changefreq: "daily", priority: "0.8", alternates: arAlts("/blog") },
           { path: "/fr/blog", changefreq: "daily", priority: "0.8", alternates: arAlts("/blog") },
           { path: "/ar/blog", changefreq: "daily", priority: "0.8", alternates: arAlts("/blog") },
-          ...["ai-friendly-supply-factory-guide", "alibaba-business-assistant-accio-work-5-scenarios", "1688-zero-experience-export-guide"].map((s) => ({ path: `/zh/blog/${s}`, changefreq: "monthly" as const, priority: "0.8", lastmod: "2026-11-22" })),
+          ...["ai-friendly-supply-factory-guide", "alibaba-business-assistant-accio-work-5-scenarios", "1688-zero-experience-export-guide"].map((s) => ({
+            path: `/zh/blog/${s}`,
+            changefreq: "monthly" as const,
+            priority: "0.8",
+            lastmod: s === "alibaba-business-assistant-accio-work-5-scenarios" ? ZH_SELLER_ASSISTANT_MODIFIED : ZH_SELLER_PUBLISHED,
+          })),
           ...["", "/ru", "/de", "/it", "/es", "/zh", "/pt", "/hi", "/fr", "/ar"].flatMap((l) => [
             { path: `${l}/blog/accio-work-december-2026-updates`, changefreq: "monthly" as const, priority: "0.8", lastmod: "2026-12-03", alternates: arAlts("/blog/accio-work-december-2026-updates") },
             { path: `${l}/blog/find-products-by-photo-china-compare-suppliers-accio`, changefreq: "monthly" as const, priority: "0.8", lastmod: "2026-12-02", alternates: arAlts("/blog/find-products-by-photo-china-compare-suppliers-accio") },
